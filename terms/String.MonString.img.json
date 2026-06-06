@@ -1,0 +1,1254 @@
+{
+  "MonString.img/Release/Place/78": {
+    "en": "Mirror Cave",
+    "zh": "이블아이의 굴"
+  },
+  "MonString.img/Release/VerbB/1": {
+    "en": "screaming compliments",
+    "zh": "칭찬받는"
+  },
+  "MonString.img/Release/Text/3": {
+    "en": "It must have gotten loose while its owner was",
+    "zh": "에게"
+  },
+  "MonString.img/Release/VerbA/16": {
+    "en": "leaving the office",
+    "zh": "퇴근했"
+  },
+  "MonString.img/022/name": {
+    "en": "Spirits & Sentinels",
+    "zh": "精灵"
+  },
+  "MonString.img/Release/Place/6": {
+    "en": "Golem's Temple",
+    "zh": "골렘의 사원"
+  },
+  "MonString.img/Release/adjective/44": {
+    "en": "tea-sipping",
+    "zh": "한가하게 차를 마시는"
+  },
+  "MonString.img/Release/Place/28": {
+    "en": "Cloud Park",
+    "zh": "구름 공원"
+  },
+  "MonString.img/Release/Noun/33": {
+    "en": "Baby Chickens",
+    "zh": "병아리"
+  },
+  "MonString.img/Release/adjective/21": {
+    "en": "begrudging",
+    "zh": "원한을 가진"
+  },
+  "MonString.img/Release/VerbA/4": {
+    "en": "shopping",
+    "zh": "쇼핑을 했"
+  },
+  "MonString.img/Release/adjective/32": {
+    "en": "devout",
+    "zh": "야망이 넘치는"
+  },
+  "MonString.img/Release/VerbB/46": {
+    "en": "pointing needles",
+    "zh": "괴롭힘을 당하는"
+  },
+  "MonString.img/Release/VerbA/25": {
+    "en": "having an out-of-body experience",
+    "zh": "유체이탈 했"
+  },
+  "MonString.img/Release/Place/45": {
+    "en": "Cave of Life",
+    "zh": "생명의 동굴"
+  },
+  "MonString.img/Release/VerbA/40": {
+    "en": "changing shoes",
+    "zh": "변신했"
+  },
+  "MonString.img/Release/VerbB/5": {
+    "en": "making false accusations",
+    "zh": "선물을 받은"
+  },
+  "MonString.img/Release/Place/75": {
+    "en": "Francis's Room",
+    "zh": "프란시스의 방"
+  },
+  "MonString.img/Release/VerbA/48": {
+    "en": "taking happy lessons",
+    "zh": "행복해 했"
+  },
+  "MonString.img/Release/adjective/42": {
+    "en": "scarred",
+    "zh": "얼굴에 흉터가 있는"
+  },
+  "MonString.img/Release/VerbA/27": {
+    "en": "regressing",
+    "zh": "퇴화했"
+  },
+  "MonString.img/Release/VerbA/43": {
+    "en": "time warping",
+    "zh": "시간 여행을 했"
+  },
+  "MonString.img/Release/VerbB/3": {
+    "en": "laughing",
+    "zh": "비웃음 당하는"
+  },
+  "MonString.img/Release/Text/0": {
+    "en": "was spotted",
+    "zh": "은(는)"
+  },
+  "MonString.img/Release/Noun/0": {
+    "en": "seniors",
+    "zh": "선배"
+  },
+  "MonString.img/Release/VerbB/18": {
+    "en": "reviewing pans",
+    "zh": "관심이 없는"
+  },
+  "MonString.img/Release/Place/37": {
+    "en": "Omega Sector",
+    "zh": "지구방위본부"
+  },
+  "MonString.img/Release/prologue/0": {
+    "en": "Fond farm leaving",
+    "zh": "정든 농장을 떠나 밖으로 나간"
+  },
+  "MonString.img/Release/adjective/47": {
+    "en": "cleanly",
+    "zh": "청소 중인"
+  },
+  "MonString.img/Release/Place/43": {
+    "en": "Cranky Forest",
+    "zh": "심술쟁이의 숲"
+  },
+  "MonString.img/Release/Noun/13": {
+    "en": "Arkarium",
+    "zh": "아카이럼"
+  },
+  "MonString.img/Release/Noun/3": {
+    "en": "some lady",
+    "zh": "여자"
+  },
+  "MonString.img/Release/VerbB/29": {
+    "en": "self-aggrandizing",
+    "zh": "아무 관심을 못 받는"
+  },
+  "MonString.img/Release/Place/19": {
+    "en": "Root Abyss",
+    "zh": "루타비스"
+  },
+  "MonString.img/017/name": {
+    "en": "Soldiers & Sailors",
+    "zh": "士兵"
+  },
+  "MonString.img/Release/Place/20": {
+    "en": "Nautilus",
+    "zh": "노틸러스"
+  },
+  "MonString.img/Release/VerbB/40": {
+    "en": "making bread",
+    "zh": "용서를 받은"
+  },
+  "MonString.img/Release/Place/14": {
+    "en": "Kerning Square",
+    "zh": "커닝 스퀘어"
+  },
+  "MonString.img/Release/Place/1": {
+    "en": "Knights' Chamber",
+    "zh": "기사의 전당"
+  },
+  "MonString.img/Release/Noun/28": {
+    "en": "Velderoth",
+    "zh": "벨데로스"
+  },
+  "MonString.img/Release/adjective/46": {
+    "en": "lady-chasing",
+    "zh": "병아리를 좋아하는"
+  },
+  "MonString.img/Release/adjective/34": {
+    "en": "world-dominating",
+    "zh": "세계정복이 목표인"
+  },
+  "MonString.img/Release/Noun/49": {
+    "en": "Cygnus Knights",
+    "zh": "希纳斯骑士团"
+  },
+  "MonString.img/Release/Noun/45": {
+    "en": "Luminous",
+    "zh": "루미너스"
+  },
+  "MonString.img/Release/VerbB/13": {
+    "en": "hurling insults",
+    "zh": "칭찬을 하는"
+  },
+  "MonString.img/Release/VerbB/12": {
+    "en": "lying on the ground",
+    "zh": "거짓말을 하는"
+  },
+  "MonString.img/Release/Noun/42": {
+    "en": "Edea",
+    "zh": "이데아"
+  },
+  "MonString.img/Release/Place/3": {
+    "en": "Henesys",
+    "zh": "헤네시스"
+  },
+  "MonString.img/Release/VerbA/17": {
+    "en": "drawing naughty pictures",
+    "zh": "그림을 그렸"
+  },
+  "MonString.img/Release/Place/73": {
+    "en": "Forest of Poison Haze",
+    "zh": "독안개의 숲"
+  },
+  "MonString.img/Release/Noun/18": {
+    "en": "Explorers",
+    "zh": "모험가"
+  },
+  "MonString.img/Release/VerbA/5": {
+    "en": "jumping",
+    "zh": "뛰어내렸"
+  },
+  "MonString.img/Release/Noun/20": {
+    "en": "Unidentified Assailant",
+    "zh": "괴한"
+  },
+  "MonString.img/Release/VerbA/7": {
+    "en": "breathing through its mouth",
+    "zh": "숨을 쉬었"
+  },
+  "MonString.img/Release/Place/30": {
+    "en": "Chief's Residence",
+    "zh": "장로의 관저"
+  },
+  "MonString.img/Release/VerbB/8": {
+    "en": "bumrushing",
+    "zh": "구애받는"
+  },
+  "MonString.img/Release/adjective/28": {
+    "en": "glutenous",
+    "zh": "가위바위보에 자신있는"
+  },
+  "MonString.img/Release/adjective/37": {
+    "en": "Angelic Buster's Fan",
+    "zh": "엔젤릭 버스터의 팬인"
+  },
+  "MonString.img/013/name": {
+    "en": "Reptiles",
+    "zh": "爬虫类"
+  },
+  "MonString.img/Release/VerbA/24": {
+    "en": "collecting toenails",
+    "zh": "채집을 했"
+  },
+  "MonString.img/Release/adjective/6": {
+    "en": "dejected",
+    "zh": "실의에 빠진"
+  },
+  "MonString.img/Release/adjective/18": {
+    "en": "dumber-than-nails",
+    "zh": "글자를 모르는"
+  },
+  "MonString.img/Release/Noun/41": {
+    "en": "Store Owner",
+    "zh": "상점 주인"
+  },
+  "MonString.img/Release/adjective/12": {
+    "en": "failing",
+    "zh": "강화에 실패한"
+  },
+  "MonString.img/Release/Noun/25": {
+    "en": "Slime",
+    "zh": "슬라임"
+  },
+  "MonString.img/Release/Place/69": {
+    "en": "Veritas",
+    "zh": "베리타스"
+  },
+  "MonString.img/Release/Noun/1": {
+    "en": "kids",
+    "zh": "아이들"
+  },
+  "MonString.img/Release/Place/60": {
+    "en": "Angelic Buster's Room",
+    "zh": "엔젤릭 버스터의 방"
+  },
+  "MonString.img/Release/VerbA/21": {
+    "en": "opening a small business",
+    "zh": "노점을 열었"
+  },
+  "MonString.img/Release/Place/72": {
+    "en": "Cheese Storage",
+    "zh": "치즈 창고"
+  },
+  "MonString.img/Release/adjective/50": {
+    "en": "filthy",
+    "zh": "씻기 싫어하는"
+  },
+  "MonString.img/Release/adjective/7": {
+    "en": "time-traveling",
+    "zh": "시간여행을 하던"
+  },
+  "MonString.img/Release/VerbB/28": {
+    "en": "being cute",
+    "zh": "귀여움을 받는"
+  },
+  "MonString.img/Release/Place/65": {
+    "en": "Treasure Vault",
+    "zh": "보물창고"
+  },
+  "MonString.img/Release/adjective/49": {
+    "en": "shady",
+    "zh": "의심이 많은"
+  },
+  "MonString.img/Release/Noun/43": {
+    "en": "Xenon",
+    "zh": "제논"
+  },
+  "MonString.img/009/name": {
+    "en": "Cats & Catlike",
+    "zh": "猫咪"
+  },
+  "MonString.img/Release/Noun/47": {
+    "en": "Kenta",
+    "zh": "켄타"
+  },
+  "MonString.img/Release/Place/55": {
+    "en": "Knight's Fortress",
+    "zh": "기사단의 요새"
+  },
+  "MonString.img/Release/Noun/46": {
+    "en": "Demon Slayer",
+    "zh": "데몬 슬레이어"
+  },
+  "MonString.img/010/name": {
+    "en": "Canids/Raccs./Ferrets",
+    "zh": "狗"
+  },
+  "MonString.img/Release/Place/22": {
+    "en": "Gold Beach",
+    "zh": "골드비치"
+  },
+  "MonString.img/Release/Place/7": {
+    "en": "Chief Stan's House",
+    "zh": "장로스탄의 집"
+  },
+  "MonString.img/Release/Place/39": {
+    "en": "Haunted House",
+    "zh": "깊은 산 흉가"
+  },
+  "MonString.img/Release/Noun/48": {
+    "en": "Romeo and Juliet",
+    "zh": "로미오와 줄리엣"
+  },
+  "MonString.img/Release/Place/4": {
+    "en": "Mushroom Park",
+    "zh": "버섯동산"
+  },
+  "MonString.img/Release/Text/2": {
+    "en": ".",
+    "zh": "습니다."
+  },
+  "MonString.img/Release/VerbB/45": {
+    "en": "tossing bread crumbs",
+    "zh": "빵을 먹이는"
+  },
+  "MonString.img/Release/Place/32": {
+    "en": "Carta's Cave",
+    "zh": "카르타의 동굴"
+  },
+  "MonString.img/Release/adjective/23": {
+    "en": "mysterious",
+    "zh": "알 수 없는"
+  },
+  "MonString.img/Release/VerbA/31": {
+    "en": "training penguins",
+    "zh": "수련을 했"
+  },
+  "MonString.img/Release/VerbA/11": {
+    "en": "proposing to rich old ladies",
+    "zh": "고백을 받았"
+  },
+  "MonString.img/Release/VerbB/21": {
+    "en": "proposing new game content",
+    "zh": "청혼을 한"
+  },
+  "MonString.img/Release/adjective/19": {
+    "en": "cute",
+    "zh": "귀여운"
+  },
+  "MonString.img/Release/VerbA/18": {
+    "en": "glaring at passersby",
+    "zh": "지나가던 사람을 노려보았"
+  },
+  "MonString.img/Release/VerbB/22": {
+    "en": "angrily huffing",
+    "zh": "화가 난"
+  },
+  "MonString.img/Release/Place/68": {
+    "en": "Korean Folk Town",
+    "zh": "아랫마을"
+  },
+  "MonString.img/Release/Noun/4": {
+    "en": "Friend",
+    "zh": "친구"
+  },
+  "MonString.img/Release/VerbA/47": {
+    "en": "living happily ever after",
+    "zh": "잘 먹고 잘 살았"
+  },
+  "MonString.img/Release/adjective/17": {
+    "en": "dress-wearing",
+    "zh": "인형옷을 입은"
+  },
+  "MonString.img/Release/adjective/40": {
+    "en": "shabby",
+    "zh": "허름한 옷을 입은"
+  },
+  "MonString.img/011/name": {
+    "en": "Birds",
+    "zh": "鸟类"
+  },
+  "MonString.img/Release/adjective/4": {
+    "en": "chipper",
+    "zh": "행복해하는"
+  },
+  "MonString.img/014/name": {
+    "en": "Monkey and Bear",
+    "zh": "猴子和熊"
+  },
+  "MonString.img/Release/Place/61": {
+    "en": "Heretic Temple",
+    "zh": "변절자의 기지"
+  },
+  "MonString.img/Release/Noun/8": {
+    "en": "Black Mage",
+    "zh": "검은 마법사"
+  },
+  "MonString.img/Release/VerbB/23": {
+    "en": "excitedly buffing",
+    "zh": "버프를 받는"
+  },
+  "MonString.img/Release/Place/27": {
+    "en": "Orbis Tower",
+    "zh": "오르비스 탑"
+  },
+  "MonString.img/Release/adjective/26": {
+    "en": "rich",
+    "zh": "복권에 당첨된"
+  },
+  "MonString.img/Release/Noun/38": {
+    "en": "Jules",
+    "zh": "율리앙"
+  },
+  "MonString.img/Release/VerbA/42": {
+    "en": "dimension hopping",
+    "zh": "차원 이동을 했"
+  },
+  "MonString.img/Release/Place/59": {
+    "en": "Suspicious Hideout",
+    "zh": "수상한 아지트"
+  },
+  "MonString.img/Release/Noun/14": {
+    "en": "middle-schoolers",
+    "zh": "후배"
+  },
+  "MonString.img/004/name": {
+    "en": "Oddities",
+    "zh": "人工生命体"
+  },
+  "MonString.img/Release/Place/46": {
+    "en": "Neo City",
+    "zh": "네오시티"
+  },
+  "MonString.img/Release/VerbA/44": {
+    "en": "painting model kits",
+    "zh": "자신의 피규어를 만들었"
+  },
+  "MonString.img/Release/adjective/8": {
+    "en": "sleepy",
+    "zh": "잠을 자던"
+  },
+  "MonString.img/Release/VerbA/39": {
+    "en": "separating couples",
+    "zh": "분리했"
+  },
+  "MonString.img/Release/Place/74": {
+    "en": "Suspicious Laboratory",
+    "zh": "수상한 실험실"
+  },
+  "MonString.img/Release/Noun/19": {
+    "en": "Magnus",
+    "zh": "매그너스"
+  },
+  "MonString.img/Release/adjective/39": {
+    "en": "well-adorned",
+    "zh": "머리에 꽃을 꽂은"
+  },
+  "MonString.img/Release/Noun/24": {
+    "en": "Bear",
+    "zh": "곰"
+  },
+  "MonString.img/Release/VerbB/20": {
+    "en": "badmouthing short people",
+    "zh": "주인 흉을 보는"
+  },
+  "MonString.img/Release/Noun/26": {
+    "en": "Inkwell",
+    "zh": "벼루"
+  },
+  "MonString.img/Release/adjective/35": {
+    "en": "desperate",
+    "zh": "화장실에 가고 싶은"
+  },
+  "MonString.img/Release/VerbB/27": {
+    "en": "making kissy faces",
+    "zh": "춤을 추자는 권유를 받은"
+  },
+  "MonString.img/Release/Place/34": {
+    "en": "The Hill of Christmas",
+    "zh": "크리스마스의 언덕"
+  },
+  "MonString.img/021/name": {
+    "en": "Ghosts & Goblins",
+    "zh": "幽灵"
+  },
+  "MonString.img/020/name": {
+    "en": "Undead",
+    "zh": "不死"
+  },
+  "MonString.img/Release/Place/18": {
+    "en": "Cursed Temple",
+    "zh": "저주받은 신전"
+  },
+  "MonString.img/Release/Place/11": {
+    "en": "Perion",
+    "zh": "페리온"
+  },
+  "MonString.img/Release/Place/25": {
+    "en": "Orbis",
+    "zh": "오르비스"
+  },
+  "MonString.img/Release/adjective/45": {
+    "en": "horse-riding",
+    "zh": "말을 탄"
+  },
+  "MonString.img/008/name": {
+    "en": "Dragons",
+    "zh": "龙"
+  },
+  "MonString.img/Release/Noun/2": {
+    "en": "some guy",
+    "zh": "남자"
+  },
+  "MonString.img/Release/adjective/0": {
+    "en": "passing",
+    "zh": "지나가던"
+  },
+  "MonString.img/Release/Place/31": {
+    "en": "Zakum's Altar",
+    "zh": "자쿰의 제단"
+  },
+  "MonString.img/Release/VerbA/20": {
+    "en": "getting swindled",
+    "zh": "사기를 당했"
+  },
+  "MonString.img/Release/VerbB/0": {
+    "en": "listing ice cream flavors",
+    "zh": "구박받는"
+  },
+  "MonString.img/Release/Place/71": {
+    "en": "Pyramid",
+    "zh": "피라미드"
+  },
+  "MonString.img/Release/Place/17": {
+    "en": "Sleepywood",
+    "zh": "슬리피우드"
+  },
+  "MonString.img/Release/VerbA/30": {
+    "en": "investment banking",
+    "zh": "부자가 되었"
+  },
+  "MonString.img/Release/Noun/32": {
+    "en": "Athena Pierce",
+    "zh": "헬레나"
+  },
+  "MonString.img/Release/VerbA/34": {
+    "en": "mob farming",
+    "zh": "전설의 아이템을 발견했"
+  },
+  "MonString.img/Release/VerbB/10": {
+    "en": "discoing",
+    "zh": "사기를 당한"
+  },
+  "MonString.img/Release/Noun/40": {
+    "en": "a Gray",
+    "zh": "그레이"
+  },
+  "MonString.img/Release/VerbB/30": {
+    "en": "lock-popping",
+    "zh": "박치기를 당한"
+  },
+  "MonString.img/Release/adjective/27": {
+    "en": "ravenous",
+    "zh": "몇 일 굶은"
+  },
+  "MonString.img/Release/Noun/37": {
+    "en": "Pink Bean",
+    "zh": "핑크빈"
+  },
+  "MonString.img/007/name": {
+    "en": "Golems",
+    "zh": "石头人"
+  },
+  "MonString.img/Release/Noun/11": {
+    "en": "Angelic Buster",
+    "zh": "엔젤릭 버스터"
+  },
+  "MonString.img/Release/VerbB/31": {
+    "en": "threatening lawsuits",
+    "zh": "고소를 당한"
+  },
+  "MonString.img/Release/adjective/5": {
+    "en": "pretty",
+    "zh": "예쁜"
+  },
+  "MonString.img/Release/VerbB/17": {
+    "en": "burning wallets",
+    "zh": "지갑을 빼앗긴"
+  },
+  "MonString.img/Release/VerbA/23": {
+    "en": "kill stealing",
+    "zh": "아이템을 주웠"
+  },
+  "MonString.img/Release/Noun/35": {
+    "en": "a chameleon",
+    "zh": "카멜레온"
+  },
+  "MonString.img/Release/Place/23": {
+    "en": "Training Forest",
+    "zh": "수련의 숲"
+  },
+  "MonString.img/Release/Place/24": {
+    "en": "The Lumiere",
+    "zh": "크리스탈 가든"
+  },
+  "MonString.img/Release/VerbA/1": {
+    "en": "stealing teeth",
+    "zh": "실종되었"
+  },
+  "MonString.img/Release/Noun/22": {
+    "en": "Chief Stan",
+    "zh": "장로스탄"
+  },
+  "MonString.img/Release/Place/76": {
+    "en": "Monster Carnival",
+    "zh": "몬스터 카니발"
+  },
+  "MonString.img/Release/VerbA/12": {
+    "en": "twerking",
+    "zh": "춤을 추었"
+  },
+  "MonString.img/Release/VerbB/26": {
+    "en": "making lewd gestures",
+    "zh": "뇌물을 받는"
+  },
+  "MonString.img/Release/Noun/7": {
+    "en": "Cygnus",
+    "zh": "시그너스"
+  },
+  "MonString.img/Release/VerbB/2": {
+    "en": "grabbing",
+    "zh": "사랑받는"
+  },
+  "MonString.img/Release/Place/33": {
+    "en": "Sakura Castle",
+    "zh": "벚꽃성"
+  },
+  "MonString.img/Release/Place/64": {
+    "en": "Maple Castle",
+    "zh": "메이플 캐슬"
+  },
+  "MonString.img/Release/Place/57": {
+    "en": "Ellin Forest",
+    "zh": "艾琳森林"
+  },
+  "MonString.img/015/name": {
+    "en": "Fairies & Sprites",
+    "zh": "精灵"
+  },
+  "MonString.img/Release/Noun/16": {
+    "en": "Von Leon",
+    "zh": "반 레온"
+  },
+  "MonString.img/Release/VerbB/47": {
+    "en": "flipping coins",
+    "zh": "돈을 뺏은"
+  },
+  "MonString.img/Release/adjective/31": {
+    "en": "snitching",
+    "zh": "계시를 받은"
+  },
+  "MonString.img/Release/Noun/10": {
+    "en": "Jake",
+    "zh": "웅이"
+  },
+  "MonString.img/Release/Noun/6": {
+    "en": "Orange Mushroom",
+    "zh": "주황 버섯"
+  },
+  "MonString.img/Release/Noun/15": {
+    "en": "Hilla",
+    "zh": "힐라"
+  },
+  "MonString.img/003/name": {
+    "en": "Yeti and Pepe",
+    "zh": "企鹅王与白雪人"
+  },
+  "MonString.img/Release/Place/70": {
+    "en": "Mu Lung Dojo",
+    "zh": "무릉 도장"
+  },
+  "MonString.img/Release/VerbB/19": {
+    "en": "training badgers",
+    "zh": "교육을 받는"
+  },
+  "MonString.img/Release/VerbA/19": {
+    "en": "picking fights",
+    "zh": "시비를 걸었"
+  },
+  "MonString.img/Release/Place/16": {
+    "en": "Lith Harbor",
+    "zh": "리스항구"
+  },
+  "MonString.img/Release/VerbB/33": {
+    "en": "hulking out",
+    "zh": "강매를 당한"
+  },
+  "MonString.img/Release/adjective/3": {
+    "en": "stat-maxing",
+    "zh": "강화를 하던"
+  },
+  "MonString.img/Release/Place/42": {
+    "en": "Haunted Mansion",
+    "zh": "헌티드 맨션"
+  },
+  "MonString.img/000/name": {
+    "en": "Special",
+    "zh": "特殊"
+  },
+  "MonString.img/Release/VerbA/49": {
+    "en": "finding love",
+    "zh": "이상형을 만났"
+  },
+  "MonString.img/Release/VerbB/39": {
+    "en": "autographing antiques",
+    "zh": "사인을 받은"
+  },
+  "MonString.img/Release/Place/29": {
+    "en": "Chryse",
+    "zh": "크리세"
+  },
+  "MonString.img/Release/Place/51": {
+    "en": "An Old, Empty House",
+    "zh": "허름한 빈집"
+  },
+  "MonString.img/Release/VerbB/42": {
+    "en": "writing letters",
+    "zh": "러브 레터를 받은"
+  },
+  "MonString.img/Release/Place/2": {
+    "en": "Pantheon",
+    "zh": "판테온"
+  },
+  "MonString.img/Release/VerbA/2": {
+    "en": "eating aluminum foil",
+    "zh": "식사를 했"
+  },
+  "MonString.img/Release/Place/52": {
+    "en": "Home of the Missing Alchemist",
+    "zh": "실종된 연금술사의 집"
+  },
+  "MonString.img/Release/VerbB/4": {
+    "en": "infuriating gnomes",
+    "zh": "놀림받는"
+  },
+  "MonString.img/Release/Place/49": {
+    "en": "Tae Gong's House",
+    "zh": "태공의 집"
+  },
+  "MonString.img/Release/Place/48": {
+    "en": "Red-Nose Pirate Den",
+    "zh": "빨간코 해적단 소굴"
+  },
+  "MonString.img/Release/Noun/34": {
+    "en": "a panda",
+    "zh": "팬더"
+  },
+  "MonString.img/Release/Place/35": {
+    "en": "Dead Mine",
+    "zh": "폐광"
+  },
+  "MonString.img/Release/VerbB/50": {
+    "en": "deadlifting",
+    "zh": "결투장을 받은"
+  },
+  "MonString.img/Release/Place/8": {
+    "en": "Ellinia",
+    "zh": "엘리니아"
+  },
+  "MonString.img/Release/VerbA/29": {
+    "en": "falling",
+    "zh": "넘어졌"
+  },
+  "MonString.img/Release/Place/12": {
+    "en": "Kerning City",
+    "zh": "커닝시티"
+  },
+  "MonString.img/Release/Place/41": {
+    "en": "Fantasy Theme World",
+    "zh": "판타스틱 테마파크"
+  },
+  "MonString.img/Release/VerbB/35": {
+    "en": "enhancing items",
+    "zh": "강화를 당한"
+  },
+  "MonString.img/Release/Place/53": {
+    "en": "Temple of Time",
+    "zh": "시간의 신전"
+  },
+  "MonString.img/Release/adjective/15": {
+    "en": "blanket-covered",
+    "zh": "이불을 덮어쓴"
+  },
+  "MonString.img/Release/Place/47": {
+    "en": "Golden Temple",
+    "zh": "황금 사원"
+  },
+  "MonString.img/Release/VerbB/7": {
+    "en": "lamenting gas prices",
+    "zh": "실험 당하는"
+  },
+  "MonString.img/Release/VerbA/33": {
+    "en": "sun bathing",
+    "zh": "일광욕을 했"
+  },
+  "MonString.img/Release/adjective/11": {
+    "en": "fish-mongering",
+    "zh": "고기를 굽던"
+  },
+  "MonString.img/012/name": {
+    "en": "Bovines",
+    "zh": "牛"
+  },
+  "MonString.img/Release/Place/58": {
+    "en": "Raccoon Nest",
+    "zh": "너구리 소굴"
+  },
+  "MonString.img/Release/Place/9": {
+    "en": "Lupin Forest",
+    "zh": "루팡의 숲"
+  },
+  "MonString.img/Release/VerbA/35": {
+    "en": "running for office",
+    "zh": "도망갔"
+  },
+  "MonString.img/Release/adjective/13": {
+    "en": "mangy",
+    "zh": "험상궃은"
+  },
+  "MonString.img/Release/Text/4": {
+    "en": "at",
+    "zh": "모양입니다."
+  },
+  "MonString.img/Release/Text/1": {
+    "en": "in",
+    "zh": "에(서)"
+  },
+  "MonString.img/Release/Noun/50": {
+    "en": "Pigs",
+    "zh": "돼지"
+  },
+  "MonString.img/Release/adjective/48": {
+    "en": "friendless",
+    "zh": "친구가 없는"
+  },
+  "MonString.img/Release/Noun/17": {
+    "en": "Lotus",
+    "zh": "스우"
+  },
+  "MonString.img/Release/VerbA/36": {
+    "en": "laughing hysterically",
+    "zh": "배꼽이 빠졌"
+  },
+  "MonString.img/Release/VerbA/45": {
+    "en": "logging out",
+    "zh": "로그아웃 했"
+  },
+  "MonString.img/Release/VerbA/26": {
+    "en": "evolving",
+    "zh": "진화했"
+  },
+  "MonString.img/Release/adjective/1": {
+    "en": "dancing",
+    "zh": "춤을 추던"
+  },
+  "MonString.img/Release/VerbB/25": {
+    "en": "making ugly faces",
+    "zh": "공격을 받는"
+  },
+  "MonString.img/Release/VerbA/15": {
+    "en": "waiting in traffic",
+    "zh": "출근했"
+  },
+  "MonString.img/Release/VerbB/49": {
+    "en": "power-napping",
+    "zh": "아무것도 하지 않은"
+  },
+  "MonString.img/Release/Noun/21": {
+    "en": "Admin",
+    "zh": "운영자"
+  },
+  "MonString.img/Release/VerbB/38": {
+    "en": "making promises",
+    "zh": "친구 목록에서 삭제당한"
+  },
+  "MonString.img/Release/adjective/33": {
+    "en": "four-eyed",
+    "zh": "안경을 쓴"
+  },
+  "MonString.img/Release/VerbB/24": {
+    "en": "consulting troubled teens",
+    "zh": "상담을 받는"
+  },
+  "MonString.img/Release/Place/50": {
+    "en": "Overlooked Area",
+    "zh": "인적 드문 곳"
+  },
+  "MonString.img/Release/adjective/2": {
+    "en": "masked",
+    "zh": "복면을 쓴"
+  },
+  "MonString.img/Release/Place/62": {
+    "en": "Tyrant's Castle",
+    "zh": "폭군의 성채"
+  },
+  "MonString.img/Release/adjective/9": {
+    "en": "beautiful",
+    "zh": "아름다운"
+  },
+  "MonString.img/Release/VerbA/10": {
+    "en": "falling in love",
+    "zh": "사랑에 빠졌"
+  },
+  "MonString.img/Release/Noun/5": {
+    "en": "Worms",
+    "zh": "지렁이"
+  },
+  "MonString.img/Release/adjective/25": {
+    "en": "poor",
+    "zh": "가난한"
+  },
+  "MonString.img/Release/VerbB/37": {
+    "en": "whistling melodies",
+    "zh": "아이템을 받은"
+  },
+  "MonString.img/Release/VerbA/8": {
+    "en": "losing a wallet",
+    "zh": "지갑을 잃어버렸"
+  },
+  "MonString.img/Release/VerbB/36": {
+    "en": "turning heads",
+    "zh": "무시당하는"
+  },
+  "MonString.img/Release/adjective/10": {
+    "en": "hat-wearing",
+    "zh": "모자를 쓴"
+  },
+  "MonString.img/Release/Place/0": {
+    "en": "Lion King's Castle",
+    "zh": "사자왕의 성"
+  },
+  "MonString.img/Release/Place/54": {
+    "en": "Memory Keeper's Room",
+    "zh": "관조자의 방"
+  },
+  "MonString.img/Release/VerbA/14": {
+    "en": "taking part-time jobs",
+    "zh": "아르바이트를 했"
+  },
+  "MonString.img/Release/Place/56": {
+    "en": "Dimensional Schism",
+    "zh": "차원의 틈"
+  },
+  "MonString.img/Release/VerbB/44": {
+    "en": "slinging berries",
+    "zh": "노여움을 산"
+  },
+  "MonString.img/Release/VerbA/32": {
+    "en": "digging holes",
+    "zh": "땅을 팠"
+  },
+  "MonString.img/Release/Noun/12": {
+    "en": "Orchid",
+    "zh": "오르카"
+  },
+  "MonString.img/006/name": {
+    "en": "Plants",
+    "zh": "植物"
+  },
+  "MonString.img/Release/VerbA/38": {
+    "en": "writing madlibs",
+    "zh": "합체했"
+  },
+  "MonString.img/Release/Noun/31": {
+    "en": "Dark Lord",
+    "zh": "다크 로드"
+  },
+  "MonString.img/002/name": {
+    "en": "Pigs",
+    "zh": "猪猪"
+  },
+  "MonString.img/018/name": {
+    "en": "Toy",
+    "zh": "玩具"
+  },
+  "MonString.img/019/name": {
+    "en": "Aliens & Humanoids",
+    "zh": "亚人种"
+  },
+  "MonString.img/Release/Place/44": {
+    "en": "Dragon Forest",
+    "zh": "용의 숲"
+  },
+  "MonString.img/Release/VerbA/13": {
+    "en": "hiding from tax collectors",
+    "zh": "두려움에 떨었"
+  },
+  "MonString.img/Release/adjective/30": {
+    "en": "marketable",
+    "zh": "운이 없는"
+  },
+  "MonString.img/Release/VerbA/9": {
+    "en": "stealing a wallet",
+    "zh": "강화를 했"
+  },
+  "MonString.img/Release/VerbA/6": {
+    "en": "flying",
+    "zh": "날아올랐"
+  },
+  "MonString.img/Release/Place/40": {
+    "en": "Goblin House",
+    "zh": "도깨비집"
+  },
+  "MonString.img/Release/adjective/43": {
+    "en": "fugitive",
+    "zh": "무엇인가에 쫓기는"
+  },
+  "MonString.img/Release/VerbB/6": {
+    "en": "playing mix tapes",
+    "zh": "따돌림 당하는"
+  },
+  "MonString.img/Release/VerbA/37": {
+    "en": "wearing lady wigs",
+    "zh": "인형옷을 입었"
+  },
+  "MonString.img/Release/Noun/27": {
+    "en": "Sweethearts",
+    "zh": "애인"
+  },
+  "MonString.img/Release/VerbA/46": {
+    "en": "wearing other peoples' glasses",
+    "zh": "안경을 썼"
+  },
+  "MonString.img/Release/adjective/29": {
+    "en": "lucky",
+    "zh": "운이 좋은"
+  },
+  "MonString.img/Release/Place/15": {
+    "en": "The Secret Garden",
+    "zh": "비화원"
+  },
+  "MonString.img/Release/VerbB/34": {
+    "en": "blowing kisses",
+    "zh": "키스를 받은"
+  },
+  "MonString.img/Release/adjective/16": {
+    "en": "fishing",
+    "zh": "낚시를 하던"
+  },
+  "MonString.img/Release/Noun/30": {
+    "en": "Phantom",
+    "zh": "팬텀"
+  },
+  "MonString.img/Release/VerbB/43": {
+    "en": "pointing fans",
+    "zh": "팬레터를 받은"
+  },
+  "MonString.img/Release/VerbB/32": {
+    "en": "preparing sushi",
+    "zh": "밥을 사준"
+  },
+  "MonString.img/Release/Noun/39": {
+    "en": "an ant",
+    "zh": "개미"
+  },
+  "MonString.img/Release/Place/10": {
+    "en": "Elluel",
+    "zh": "에우렐"
+  },
+  "MonString.img/Release/VerbA/0": {
+    "en": "getting a job",
+    "zh": "취업했"
+  },
+  "MonString.img/Release/Place/26": {
+    "en": "the Old Man's House",
+    "zh": "노파의 집"
+  },
+  "MonString.img/005/name": {
+    "en": "Slime and Snail",
+    "zh": "绿水灵和蜗牛"
+  },
+  "MonString.img/Release/Noun/44": {
+    "en": "Mercedes",
+    "zh": "메르세데스"
+  },
+  "MonString.img/Release/Noun/36": {
+    "en": "janitors",
+    "zh": "청소부"
+  },
+  "MonString.img/Release/Place/38": {
+    "en": "Toy Factory",
+    "zh": "장난감 공장"
+  },
+  "MonString.img/Release/VerbB/15": {
+    "en": "chasing dreams",
+    "zh": "쫓기는"
+  },
+  "MonString.img/Release/adjective/22": {
+    "en": "thieving",
+    "zh": "무엇인가를 가진"
+  },
+  "MonString.img/Release/adjective/41": {
+    "en": "quick-tempered",
+    "zh": "왠지 모르게 시비를 거는"
+  },
+  "MonString.img/Release/Noun/9": {
+    "en": "Man",
+    "zh": "아저씨"
+  },
+  "MonString.img/Release/VerbB/14": {
+    "en": "sleeping with the fishes",
+    "zh": "돈을 받은"
+  },
+  "MonString.img/Release/Place/63": {
+    "en": "Wedding Village",
+    "zh": "웨딩빌리지"
+  },
+  "MonString.img/001/name": {
+    "en": "Mushrooms",
+    "zh": "蘑菇"
+  },
+  "MonString.img/Release/adjective/36": {
+    "en": "clumsy",
+    "zh": "실수가 많은"
+  },
+  "MonString.img/Release/adjective/20": {
+    "en": "frightened",
+    "zh": "무서운"
+  },
+  "MonString.img/Release/Place/21": {
+    "en": "Florina Beach",
+    "zh": "플로리나 비치"
+  },
+  "MonString.img/Release/adjective/24": {
+    "en": "lunk-headed",
+    "zh": "건망증에 걸린"
+  },
+  "MonString.img/Release/Place/66": {
+    "en": "Tower of Goddess",
+    "zh": "여신의 탑"
+  },
+  "MonString.img/Release/VerbB/48": {
+    "en": "whipping cupcakes",
+    "zh": "트라우마가 생긴"
+  },
+  "MonString.img/Release/VerbB/41": {
+    "en": "jibber-jabbering",
+    "zh": "친구 초대를 받은"
+  },
+  "MonString.img/Release/VerbA/41": {
+    "en": "swiping skills",
+    "zh": "새로운 스킬을 배웠"
+  },
+  "MonString.img/Release/VerbB/16": {
+    "en": "reading a guest list",
+    "zh": "초대장을 준"
+  },
+  "MonString.img/Release/Place/79": {
+    "en": "Pig Park",
+    "zh": "거울 동굴"
+  },
+  "MonString.img/Release/Place/13": {
+    "en": "Swamp Region",
+    "zh": "늪지대"
+  },
+  "MonString.img/Release/adjective/38": {
+    "en": "cackling",
+    "zh": "기분 나쁘게 웃는"
+  },
+  "MonString.img/Release/Place/77": {
+    "en": "Ghost Ship",
+    "zh": "유령선"
+  },
+  "MonString.img/Release/Place/5": {
+    "en": "Coco Island",
+    "zh": "코코섬"
+  },
+  "MonString.img/Release/VerbA/28": {
+    "en": "getting homesick",
+    "zh": "향수병에 걸렸"
+  },
+  "MonString.img/Release/VerbB/9": {
+    "en": "bragging",
+    "zh": "청혼 받은"
+  },
+  "MonString.img/Release/VerbA/3": {
+    "en": "passing out fliers",
+    "zh": "정신을 잃었"
+  },
+  "MonString.img/Release/adjective/14": {
+    "en": "broken-hearted",
+    "zh": "마음에 상처가 있는"
+  },
+  "MonString.img/Release/Place/36": {
+    "en": "Helios Tower",
+    "zh": "赫丽奥斯塔"
+  },
+  "MonString.img/Release/VerbB/11": {
+    "en": "throwing rocks",
+    "zh": "돌을 던지는"
+  },
+  "MonString.img/Release/Place/67": {
+    "en": "Doll's House",
+    "zh": "인형의 집"
+  },
+  "MonString.img/Release/VerbA/22": {
+    "en": "power-napping",
+    "zh": "낮잠을 잤"
+  },
+  "MonString.img/016/name": {
+    "en": "Devilish",
+    "zh": "恶魔"
+  },
+  "MonString.img/Release/Noun/29": {
+    "en": "Aria",
+    "zh": "아리아"
+  },
+  "MonString.img/023/name": {
+    "en": "Erdas",
+    "zh": "艾尔达"
+  },
+  "MonString.img/Release/Noun/23": {
+    "en": "Gelimer",
+    "zh": "겔리메르"
+  }
+}

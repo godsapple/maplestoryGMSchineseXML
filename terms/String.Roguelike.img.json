@@ -1,0 +1,2338 @@
+{
+  "Roguelike.img/artifact/2693143/desc": {
+    "en": "A dagger with a sharp, curved blade and golden handle.\r\n\r\n#cEquipping more of the relic does not stack the effect#.",
+    "zh": "有着黄金刀柄的锋利的弯月型短刀.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/31000005/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693142/h": {
+    "en": "[Effect Details]\\nActivates a Flaming Aura that attacks #x nearby enemies #s times with #y% ATT.",
+    "zh": "[详细效果]\\n发动对周围#x个敌人以攻击力的#y%攻击#s次的火焰光环"
+  },
+  "Roguelike.img/artifact/2693164/desc": {
+    "en": "Shamaness's Magic Marble",
+    "zh": "蕴含坚毅魔女魔法的特别水晶球"
+  },
+  "Roguelike.img/artifact/2693104/desc": {
+    "en": "Light Twisted Bracelet",
+    "zh": "镶着复杂花纹的轻盈手镯"
+  },
+  "Roguelike.img/select_chapter/chapter2/reward/2": {
+    "en": "2637929",
+    "zh": "4036314"
+  },
+  "Roguelike.img/artifact/2693132/name": {
+    "en": "Boulder Shield",
+    "zh": "石盾"
+  },
+  "Roguelike.img/skill/21000006/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Cooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害造成#attackCount次攻击，冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/60000001/h": {
+    "en": "Upon starting, increases Attack Power by #attackPower1",
+    "zh": "开始后攻击力增加#attackPower1"
+  },
+  "Roguelike.img/skill/41000006/desc": {
+    "en": "Decide the fate of your opponents with a blinding flurry of blades.",
+    "zh": "凝聚执掌业报的神之力量，攻击周围的敌人。"
+  },
+  "Roguelike.img/skill/21000008/name": {
+    "en": "Bolt Barrage",
+    "zh": "雷霆破灭"
+  },
+  "Roguelike.img/artifact/2693107/name": {
+    "en": "Apprentice Hat",
+    "zh": "老旧的尖顶帽"
+  },
+  "Roguelike.img/artifact/2693110/desc": {
+    "en": "Worn Papyrus Document",
+    "zh": "写着古埃及象形文字的纸莎草纸"
+  },
+  "Roguelike.img/skill/61000003/h": {
+    "en": "Duration: #time sec., Attack Speed: +#attackSpeed, Cooldown: #cooltime sec.",
+    "zh": "#time秒内攻击速度提高#attackSpeed阶段，冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/skill/40000000/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Hits: #x3",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次"
+  },
+  "Roguelike.img/skill/41100002/desc": {
+    "en": "Vow to attack the enemy until death.",
+    "zh": "拼命痛击敌人。"
+  },
+  "Roguelike.img/skill/60000012/name": {
+    "en": "Two-handed Sword Enhancement",
+    "zh": "双手剑强化"
+  },
+  "Roguelike.img/skill/21000005/h": {
+    "en": "Defense: +#defenseRate% for #x sec, then the effect decreases rapidly. Entire Effect Duration: #time sec., Cooldown: #cooltime sec.",
+    "zh": "#x秒内防御率提高#defenseRate%，之后效果迅速降低，全体效果持续时间#time秒，冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/60000001/name": {
+    "en": "Attack Power Enhancement",
+    "zh": "攻击力强化"
+  },
+  "Roguelike.img/skill/60000010/h": {
+    "en": "Pyramid Coin Acquisition: +#coinIncomeRate%",
+    "zh": "金字塔铸币获得量增加#coinIncomeRate%"
+  },
+  "Roguelike.img/artifact/2693117/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP, ATT increases by #attackPower1Rate%",
+    "zh": "[详细效果]\\n最大体力增加#maxHP，攻击力提高#attackPower1Rate%"
+  },
+  "Roguelike.img/artifact/2693152/desc": {
+    "en": "Flashy earrings adorned with gold and emeralds.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "镶有黄金和翡翠的耳环.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/31000001/name": {
+    "en": "Fairy Spiral",
+    "zh": "仙灵回旋"
+  },
+  "Roguelike.img/skill/41000007/name": {
+    "en": "Last Resort",
+    "zh": "视死如归"
+  },
+  "Roguelike.img/skill/60000015/h": {
+    "en": "Automatically learn Lv. 2 Dagger Slash for Dagger characters.",
+    "zh": "短剑角色自动习得流雨飞剑Lv.2"
+  },
+  "Roguelike.img/systemMessage/Hotkey_Warning": {
+    "en": "1 or more hotkey settings from Jump, Pick Up, Interact/Harvest, or Items will overlap with the skill use key (Ctrl, A, S, D).\\nUses the Jump, Pick Up, Interact/Harvest, and Items hotkeys as the basic key settings.",
+    "zh": "跳跃、捡拾、Npc/采集、道具中，有1个以上的快捷键设置与技能使用键(Ctrl, A, S, D)重复。\\n按照基本键位设置使用跳跃、捡拾、Npc/采集、 道具快捷键。"
+  },
+  "Roguelike.img/skill/31000010/name": {
+    "en": "Scattering Shot",
+    "zh": "扫描射击"
+  },
+  "Roguelike.img/select_chapter/chapter1/str": {
+    "en": "The first gateway of the Pyramid Expedition welcomes you.\\nThe light shining through the pillars illuminates the dark interior, but reveals only danger.\\nWhat awaits you within the mysterious chambers ahead?",
+    "zh": "金字塔探险的第一个关卡正在等着你。\\n照在石柱间的光虽然驱散了室内的黑暗，但抬眼望去，除了破败的残骸就是可怕的陷阱，哪有什么宝藏呢。\\n神秘石室的那头，等待着你的会是什么呢？"
+  },
+  "Roguelike.img/skill/11000003/name": {
+    "en": "Charge",
+    "zh": "突进"
+  },
+  "Roguelike.img/skill/41000003/desc": {
+    "en": "The Secret Garden Ascension's secret technique. Rise up into the sky and slash enemies ahead of you.",
+    "zh": "飞花院冲天秘籍。升到空中后，斩击前方的敌人。"
+  },
+  "Roguelike.img/stat/jump": {
+    "en": "Jump",
+    "zh": "跳跃力"
+  },
+  "Roguelike.img/artifact/2693162/h": {
+    "en": "[Effect Details]\\nDefense increases by #defenseRate%, Attack Speed increases #x",
+    "zh": "[详细效果]\\n防御力增加#defenseRate%，攻击速度提高#x阶段"
+  },
+  "Roguelike.img/skill/41000008/h": {
+    "en": "Duration: #duration sec., Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "在#duration秒内发动#attackCount次攻击，给最多#mobCount名敌人造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693137/name": {
+    "en": "Gold Feather Fan",
+    "zh": "金羽扇"
+  },
+  "Roguelike.img/skill/51000001/h": {
+    "en": "Fire rapidly with damage equal to #attackPower1Rate% of Attack Power per shot. Can move while shooting, and can change the shooting direction by double-tapping the arrow key.",
+    "zh": "以每发攻击力#attackPower1Rate%的伤害持续射击，射击中可移动， 连按两次方向键，可变更射击方向"
+  },
+  "Roguelike.img/artifact/2693120/name": {
+    "en": "Gold Hippo Statue",
+    "zh": "黄金河马雕像"
+  },
+  "Roguelike.img/skill/61000004/name": {
+    "en": "Decent Hyper Body",
+    "zh": "好用的神圣之火"
+  },
+  "Roguelike.img/artifact/2693135/desc": {
+    "en": "An exquisitely shaped golden bracelet with ancient Egyptian hieroglyphics engraved.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "刻有古埃及象形文字的精致黄金手镯.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693127/name": {
+    "en": "Goldsmith Necklace",
+    "zh": "金项链"
+  },
+  "Roguelike.img/skill/51000004/desc": {
+    "en": "Fire a gigantic rocket from your cannon.",
+    "zh": "发射巨型炮弹。"
+  },
+  "Roguelike.img/skill/70000004/name": {
+    "en": "Burning Arrowhead",
+    "zh": "燃烧的箭镞"
+  },
+  "Roguelike.img/artifact/2693138/desc": {
+    "en": "A very heavy turtle shell.\r\n\r\n#cEquipping more of the same relic does not stack the effect#.",
+    "zh": "非常重的龟壳.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693103/h": {
+    "en": "[Effect Details]\\nCritical Rate increases by #criticalProb%",
+    "zh": "[详细效果]\\n暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/artifact/2693127/h": {
+    "en": "[Effect Details]\\nAvoidability increases by #x%.",
+    "zh": "[详细效果]\\n回避率增加#x%"
+  },
+  "Roguelike.img/artifact/2693142/desc": {
+    "en": "Armor decorated with fiery jewels.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "以宝石做装饰的盔甲，会引发不幸.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693155/h": {
+    "en": "[Effect Details]\\nJump decreases by #x,\\nbut Attack Power increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n跳跃力减少#x\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/artifact/2693149/h": {
+    "en": "[Effect Details]\\nAttack Power increases by #x% for each Advanced relic you have in your inventory.",
+    "zh": "[详细效果]\\n背包中每持有1个上级遗物，攻击力增加 #x%"
+  },
+  "Roguelike.img/artifact/2693102/desc": {
+    "en": "Torn Papyrus Fragment",
+    "zh": "被撕碎的纸莎草纸片"
+  },
+  "Roguelike.img/skill/10000001/h": {
+    "en": "The Slice attack attacks #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nAdditional Slice attacks attack #y1 enemy/enemies with damage equal to #y2% of Attack Power #y3 time(s).\\nThe Stab attack attacks #z1 enemy/enemies with damage equal to #z2% #z3 time(s) and pushes them out a short distance.",
+    "zh": "斩击对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\n追加斩击对#y1名敌人以攻击力#y2%的伤害攻击#y3次\\n刺击对#z1名敌人以攻击力#z2%的伤害攻击#z3次，短距离击退"
+  },
+  "Roguelike.img/skill/60000014/name": {
+    "en": "Bow Enhancement",
+    "zh": "弓箭强化"
+  },
+  "Roguelike.img/skill/20000000/h": {
+    "en": "Fires a Magic Orb that attacks up to #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nHold the key down to boost damage up to #x4% of Attack Power.\\nA Magic Orb at max boost attacks all enemies in a wider range #y3 time(s), with damage equal to #y2% of Attack Power.",
+    "zh": "发射对最多#x1名敌人以攻击力#x2%的伤害攻击#x3次的魔力球体\\n按住按键，可将伤害强化至攻击力的#x4%\\n强化至最大值的魔力球体对更广范围的所有敌人以攻击力#y2%的伤害攻击#y3次"
+  },
+  "Roguelike.img/skill/60000006/desc": {
+    "en": "Start off with a higher level of Dexterity.",
+    "zh": "开始之初会以更高阶段的敏捷性来开始."
+  },
+  "Roguelike.img/toolTip/Skill_Current_Level": {
+    "en": "[Current Level: {}]",
+    "zh": "[当前等级：{}]"
+  },
+  "Roguelike.img/artifact/2693163/desc": {
+    "en": "Flashy Egyptian Feather Fan",
+    "zh": "用埃及风格羽毛装饰的华美扇子"
+  },
+  "Roguelike.img/select_chapter/chapter5/reward/0": {
+    "en": "2710042",
+    "zh": "2614083"
+  },
+  "Roguelike.img/skill/60000019/name": {
+    "en": "Wealth",
+    "zh": "富有"
+  },
+  "Roguelike.img/skill/41000007/h": {
+    "en": "Duration: #time sec., Additional Avoidability: -#evasionProb%, Defense: -#defenseRate%, Attack Power: +#attackPower1Rate%\\nCooldown: #cooltime sec.",
+    "zh": "#time秒内额外回避率降低#evasionProb%，防御率降低#defenseRate%，攻击力提高#attackPower1Rate%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/toolTip/Skill_Next_Level": {
+    "en": "[Next Level: {}]",
+    "zh": "[下一等级：{}]"
+  },
+  "Roguelike.img/artifact/2693128/name": {
+    "en": "Pharaoh's Necklace",
+    "zh": "法老的项链"
+  },
+  "Roguelike.img/artifact/2693119/name": {
+    "en": "Marked Horn",
+    "zh": "带有刻印的角"
+  },
+  "Roguelike.img/skill/31000004/h": {
+    "en": "Duration: #duration sec., Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "#duration秒内对最多#mobCount个敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693151/name": {
+    "en": "Crystal Water Cup",
+    "zh": "水晶杯"
+  },
+  "Roguelike.img/skill/30000001/h": {
+    "en": "Enemies Penetrated With Key Down: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Periodic Mysterious Arrow Attacks: #attackCount\\nCan move and change directions during attack.\\nNumber of Guide Arrows: #x3, Periodic Damage: #x1% of Attack Power, Number of Attacks: #x2",
+    "zh": "按住按键，对#mobCount名敌人周期性地发射以攻击力#attackPower1Rate%的伤害攻击#attackCount次的神秘箭矢\\n攻击中可以移动、转换方向\\n周期性地发射#x3个以攻击力 #x1%的伤害攻击#x2次的引导箭矢"
+  },
+  "Roguelike.img/skill/51000011/desc": {
+    "en": "Order the Nautilus to attack multiple enemies at once.",
+    "zh": "向诺特勒斯战舰下达攻击命令，同时攻击多个敌人。"
+  },
+  "Roguelike.img/artifact/2693109/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/61000000/h": {
+    "en": "Duration: #time sec., Attack Power: +#attackPower1Rate%, Cooldown: #cooltime sec.",
+    "zh": "#time秒内攻击力提高#attackPower1Rate%，冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693149/desc": {
+    "en": "A rare ring made by a greedy master craftsman.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "贪心匠人打造的稀有戒指.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/40000002/name": {
+    "en": "Dagger Slash Lv. 3",
+    "zh": "流雨飞剑 Lv.3"
+  },
+  "Roguelike.img/artifact/2693141/h": {
+    "en": "[Effect Details]\\nRevives 1 time (only activates the first time after entry)",
+    "zh": "[详细效果]\\n复活1次（入场后，只在最初发动1次）"
+  },
+  "Roguelike.img/skill/10000000/h": {
+    "en": "The Slice attack attacks #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nAdditional Slice attacks attack #y1 enemy/enemies with damage equal to #y2% of Attack Power #y3 time(s).",
+    "zh": "斩击对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\n追加斩击对#y1名敌人以攻击力#y2%的伤害攻击#y3次"
+  },
+  "Roguelike.img/artifact/2693145/name": {
+    "en": "Ancient Harp",
+    "zh": "古代竖琴"
+  },
+  "Roguelike.img/skill/31000003/name": {
+    "en": "Gritty Gust",
+    "zh": "掠夺之风"
+  },
+  "Roguelike.img/toolTip/Install_Job": {
+    "en": "[Equippable By: {}]",
+    "zh": "[可装备职业：{}]"
+  },
+  "Roguelike.img/skill/61100012/name": {
+    "en": "Pharoh's Blessing of Endurance",
+    "zh": "法老之忍耐祝福"
+  },
+  "Roguelike.img/artifact/2693165/name": {
+    "en": "Burning Arrowhead",
+    "zh": "燃烧的箭镞"
+  },
+  "Roguelike.img/skill/60000005/desc": {
+    "en": "Start off with a higher Defense.",
+    "zh": "起初以更高数值的防御率开始。"
+  },
+  "Roguelike.img/artifact/2693145/desc": {
+    "en": "A harp imbued with ancient magical energy.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "从古代起一直使用的带有神灵气息的竖琴.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/41000011/desc": {
+    "en": "Call in a horde of friends to attack enemies.",
+    "zh": "动员所有隐蔽起来的同伴，攻击敌人。"
+  },
+  "Roguelike.img/artifact/2693119/desc": {
+    "en": "Engraved Gold-decked Animal Horn",
+    "zh": "刻在巨大的动物犄角上的象形文字及黄金装饰"
+  },
+  "Roguelike.img/artifact/2693134/desc": {
+    "en": "A decoration modeled after a ram's horn.\r\n\r\n#cEquipping more of the same relic does not stack the effect#.",
+    "zh": "模仿公羊角做的装饰.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/50000002/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Attacks: #x3\\nEnemies Hit By Additional Shots: #y1, Damage: #y2%, Number of Attacks: #y3\\nEnemies Hit By Final Shot: #z1, Damage: #z2%, Number of Attacks: #z3, Damage Boost With Key Down: #z4%\\nActivates enhanced Final Shot with Max Boost Enemies Hit: #zz1, Damage: #zz2%, Number of Hits: #zz3\\nOnce you've fired additional shots and the final shot, there's a set chance to throw an Enhanced Grenade to the front.\\nEnhanced Grenades explode when they come in contact with the target and terrain. Enemies Hit: #a1, Damage: #a2% of Attack Power, Number of Attacks: #a3\\nCharging the final shot increases chances of Enhanced Grenade Attacks.",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\追加射击对#y1名敌人以攻击力#y2%的伤害攻击#y3次\\n最终射击对#z1名敌人以攻击力#z2%的伤害攻击#z3次，按住按键，可将伤害强化至攻击力的#z4%\\n强化至最大值时，发动对#zz1名敌人以攻击力#zz2%的伤害攻击#zz3次的强化最终射击\\n追加射击和最终射击时，有一定概率追加投掷强化手榴弹攻击\\n强化手榴弹在接触攻击对象和地形时爆炸，对#a1名敌人以攻击力#a2%的伤害攻击#a3次\\n使用强化最终射击时，强化手榴弹攻击发动概率增加"
+  },
+  "Roguelike.img/systemMessage/Challenge_Not_Open": {
+    "en": "You can only do this mission after Challenge Mode is activated.",
+    "zh": "激活挑战模式后，可执行该任务。"
+  },
+  "Roguelike.img/skill/61100004/desc": {
+    "en": "Greatly increases Defense for a short time.",
+    "zh": "在一定时间内大幅提高防御率。"
+  },
+  "Roguelike.img/skill/61000000/name": {
+    "en": "Decent Advanced Blessing",
+    "zh": "强化进阶祝福"
+  },
+  "Roguelike.img/artifact/2693135/h": {
+    "en": "[Effect Details]\\nATT decreases by #x%,\\nbut max HP increases by #y and Defense increases by #s%.",
+    "zh": "[详细效果]\\n攻击力减少#x%\\n最大体力增加#y，防御率增加#s%"
+  },
+  "Roguelike.img/skill/31000010/desc": {
+    "en": "Scatter arrows across a wide arc.",
+    "zh": "向多个方向发射箭矢，可攻击更大范围。"
+  },
+  "Roguelike.img/skill/60000008/name": {
+    "en": "Avoidability Enhancement",
+    "zh": "回避率强化"
+  },
+  "Roguelike.img/skill/31000008/h": {
+    "en": "Delivers a Critical attack. Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount\\nEnemy DEF: -#y%, Duration: #time sec.\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人发动#attackCount次暴击攻击，造成攻击力#attackPower1Rate%的伤害\\n#time秒内赋予目标防御力减少#y%效果\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693110/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/41000002/h": {
+    "en": "Duration: 2.5 sec., Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Consecutive Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "2.5秒内，每隔一定时间对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害连续攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693164/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Defense increases by #defenseRate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，防御力增加#defenseRate%"
+  },
+  "Roguelike.img/skill/50000002/name": {
+    "en": "Shotgun Fire Lv. 3",
+    "zh": "霰弹枪射击Lv.3"
+  },
+  "Roguelike.img/artifact/2693130/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Critical Rate increases by #criticalProb%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/skill/11000005/desc": {
+    "en": "Arm the weapon with a powerful shockwave and fire.",
+    "zh": "向武器注入强劲的波动力量并发射。"
+  },
+  "Roguelike.img/skill/21000011/name": {
+    "en": "Divine Punishment",
+    "zh": "神明惩戒"
+  },
+  "Roguelike.img/skill/21000007/desc": {
+    "en": "Summon the devastating frosts of the El Nath Mountains.",
+    "zh": "召唤冰峰雪域山脉冷傲的冰雪精灵"
+  },
+  "Roguelike.img/artifact/2693122/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Avoidability increases by #x%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，回避率增加 #x%"
+  },
+  "Roguelike.img/artifact/2693146/h": {
+    "en": "[Effect Details]\\nmax HP decreases by #x%, but ATT increases by #y%",
+    "zh": "[详细效果]\\n最大体力减少#x%，攻击力提高#y%"
+  },
+  "Roguelike.img/skill/20000001/name": {
+    "en": "Magic Orb Lv. 2",
+    "zh": "魔力球Lv.2"
+  },
+  "Roguelike.img/skill/20000001/desc": {
+    "en": "Fire an orb containing explosive Magic ATT. \r\nHold the key down to boost its power and fire a stronger orb.",
+    "zh": "向前方发射带有爆炸性魔力的球体。\r\n长按键盘可强化威力，充能达到最大值后，将发射更加强大的魔力球。"
+  },
+  "Roguelike.img/skill/41000009/name": {
+    "en": "Tornado Spin",
+    "zh": "龙卷风"
+  },
+  "Roguelike.img/artifact/2693103/desc": {
+    "en": "Copper Material Dagger",
+    "zh": "铜制短刀"
+  },
+  "Roguelike.img/skill/60000000/desc": {
+    "en": "Start off with a higher Max HP.",
+    "zh": "起初以更高数值的最大体力开始。"
+  },
+  "Roguelike.img/skill/60000015/desc": {
+    "en": "Start off with Lv. 2 Dagger Slash if using Dagger ability.",
+    "zh": "使用短剑能力时，起初以习得流雨飞剑Lv.2的状态开始。"
+  },
+  "Roguelike.img/systemMessage/Interaction_Too_Far": {
+    "en": "You are too far.",
+    "zh": "离得太远了."
+  },
+  "Roguelike.img/artifact/2693155/desc": {
+    "en": "A hammer mainly used by the Hippos inside the pyramid.",
+    "zh": "栖息在金字塔某处的河马主要使用的锤子"
+  },
+  "Roguelike.img/skill/21000002/name": {
+    "en": "Sweeping Staff",
+    "zh": "如意棒"
+  },
+  "Roguelike.img/artifact/2693143/name": {
+    "en": "Sunset Dagger",
+    "zh": "夕阳短刀"
+  },
+  "Roguelike.img/skill/60000001/desc": {
+    "en": "Start off with a higher Attack Power.",
+    "zh": "起初以更高数值的攻击力开始。"
+  },
+  "Roguelike.img/skill/31000000/name": {
+    "en": "Covering Fire",
+    "zh": "后撤跳疾射"
+  },
+  "Roguelike.img/skill/21100002/name": {
+    "en": "Holy Magic Shell",
+    "zh": "神圣魔法盾"
+  },
+  "Roguelike.img/select_chapter/chapter1/reward/1": {
+    "en": "2710042",
+    "zh": "2710027"
+  },
+  "Roguelike.img/skill/31000008/name": {
+    "en": "Spikes Royale",
+    "zh": "传说之矛"
+  },
+  "Roguelike.img/toolTip/Artifact_Grade_rare": {
+    "en": "Intermediate",
+    "zh": "中"
+  },
+  "Roguelike.img/artifact/2693126/name": {
+    "en": "Scout Boots",
+    "zh": "侦察兵的长靴"
+  },
+  "Roguelike.img/artifact/2693112/name": {
+    "en": "Warrior's Mace",
+    "zh": "战士的铁锤"
+  },
+  "Roguelike.img/skill/11000004/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "用攻击力#attackPower1Rate%的伤害对最多#mobCount名敌人攻击#attackCount次.\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693158/desc": {
+    "en": "A golden jeweled staff with Egyptian hieroglyphics.",
+    "zh": "刻着埃及象形文字的黄金宝石手杖"
+  },
+  "Roguelike.img/skill/51000007/h": {
+    "en": "Launches #emitCount micro missiles at up to #mobCount enemies.\\nMicro missiles deal damage equal to #attackPower1Rate% of Attack Power #attackCount times.\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount个敌人喷射出可发射#emitCount枚微型导弹的箱子\\n微型导弹以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/skill/21000008/h": {
+    "en": "Conjures #w lightning bolts that attack up to #mobCount enemies, dealing #attackPower1Rate% damage #attackCount times.\\nThe lightning moves forward as it strikes, but will continue to strike the same place if its path is blocked.\\nCooldown: #cooltime sec.",
+    "zh": "发动#w次闪电，攻击最多#mobCount名敌人#attackCount次，造成攻击力#attackPower1Rate%的伤害\\n闪电的落点逐渐前移，如果无法落下或无法前进，将重复落于此前攻击过的位置\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/61100003/name": {
+    "en": "Decent Speed Infusion",
+    "zh": "强化极速领域"
+  },
+  "Roguelike.img/artifact/2693150/name": {
+    "en": "Burning Arrowhead",
+    "zh": "燃烧的箭镞"
+  },
+  "Roguelike.img/stat/defenseRate": {
+    "en": "Defense",
+    "zh": "防御率"
+  },
+  "Roguelike.img/artifact/2693124/desc": {
+    "en": "Sharp Blue-jeweled Knife",
+    "zh": "用蓝色宝石作装饰的锋利小刀"
+  },
+  "Roguelike.img/skill/41000008/desc": {
+    "en": "Summon a powerful vortex that absorbs the enemies' energy.",
+    "zh": "展开卷轴召唤旋涡，吸收敌人的精气。"
+  },
+  "Roguelike.img/artifact/2693158/h": {
+    "en": "[Effect Details]\\nAvoidability decreases by #x%,\\nbut Attack Power increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n回避率减少#x%\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/select_chapter/chapter5/str": {
+    "en": "You have reached the final gateway of the Pyramid Expedition.\\nHere, in this place of shining glory, your greatest trial awaits. Witness pain that no golden hoard could ever bury, and bring it to an end if you can.\\nWill the Pharaoh find eternal rest at last?",
+    "zh": "你已经来到了金字塔探险的最后一道关卡。\\n在这片被华丽宝藏填满的地方，等待着你的将是非同一般的试炼。亿万的金银财宝也无法掩盖深埋在内心的痛苦，现在你该面对那份痛苦的结局了。\\n法老可以得到永远的安息吗？"
+  },
+  "Roguelike.img/artifact/2693100/desc": {
+    "en": "Reddish Ore",
+    "zh": "红色原石"
+  },
+  "Roguelike.img/skill/21000002/desc": {
+    "en": "Summon a magic staff to sweep away the enemy.",
+    "zh": "召唤可以自如伸缩的神秘的棒，在前方猛烈横扫。（在致命冲击后使用）"
+  },
+  "Roguelike.img/artifact/2693141/name": {
+    "en": "Mask of Osiris",
+    "zh": "欧西里斯的面具"
+  },
+  "Roguelike.img/skill/40000000/desc": {
+    "en": "Quickly wield a dagger in front to inflict consecutive damage.",
+    "zh": "用短剑快速朝前方挥砍，并造成连续伤害。"
+  },
+  "Roguelike.img/artifact/2693115/name": {
+    "en": "Mithril Bracelet",
+    "zh": "锂制手镯"
+  },
+  "Roguelike.img/skill/31000001/h": {
+    "en": "Number of Enemies Pushed Back: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "将#mobCount个敌人击退，以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693116/desc": {
+    "en": "Light Feather",
+    "zh": "轻盈的羽毛"
+  },
+  "Roguelike.img/skill/41000008/name": {
+    "en": "Scroll: Star Vortex",
+    "zh": "卷术：吸星涡流"
+  },
+  "Roguelike.img/artifact/2693132/desc": {
+    "en": "Heavy Stone Shield",
+    "zh": "使用坚固的岩石铸造的盾牌，虽然不够精美，但防御性极佳"
+  },
+  "Roguelike.img/artifact/2693113/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/81000004/name": {
+    "en": "Poison",
+    "zh": "毒"
+  },
+  "Roguelike.img/artifact/2693147/desc": {
+    "en": "Black leather gloves adorned with red jewels.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "装饰有红宝石的黑色皮手套.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/select_chapter/chapter2/reward/0": {
+    "en": "2634440",
+    "zh": "2049626"
+  },
+  "Roguelike.img/skill/41100001/desc": {
+    "en": "Detonate a smoke bomb at your feet. Your Critical Rate is increased while inside the Smokescreen, and enemies take more damage while in the Smokescreen.",
+    "zh": "在自己的周围投掷烟幕弹。烟幕弹范围内，自身的暴击率增加，进入烟幕弹内的敌人受到的伤害增加。"
+  },
+  "Roguelike.img/skill/51000007/desc": {
+    "en": "Launch a barrage of micro-missiles.",
+    "zh": "喷射出可发射多枚微型导弹的箱子。"
+  },
+  "Roguelike.img/skill/41000005/desc": {
+    "en": "Detonate a Smokescreen at your feet. Your Critical Rate is increased while inside the Smokescreen, and enemies inside the Smokescreen take more damage.",
+    "zh": "在自己的周围投掷烟幕弹。烟幕弹范围内，自身的暴击率增加，进入烟幕弹内的敌人受到的伤害增加。"
+  },
+  "Roguelike.img/artifact/2693114/h": {
+    "en": "[Effect Details]\\nCritical Rate increases by #criticalProb%",
+    "zh": "[详细效果]\\n暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/skill/11000000/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000010/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power, Arrows Fired: #bulletCount, Number of Attacks per Arrow: #attackCount, Enemies Hit per Arrow: #q\\nCooldown: #cooltime sec.",
+    "zh": "发射#bulletCount支箭矢攻击#attackCount次，造成#attackCount攻击力#attackPower1Rate%的伤害，每支箭最多可攻击#q名敌人\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/70000005/name": {
+    "en": "Crystal Water Cup",
+    "zh": "水晶杯"
+  },
+  "Roguelike.img/skill/50000002/desc": {
+    "en": "Wreak havoc to the front with explosively powerful shooting. \r\nConsecutively hit the button to link additional shots, leading up to a final shot.\r\nHold the key down to charge the final shot before letting it go.\r\nOnce you've fired additional shots and the final shot, there's a set chance to throw an even more powerful bomb to the front.",
+    "zh": "通过威力惊人的射击横扫前方的敌人。\r\n连击按钮，可衔接追加射击、可另外衔接最终射击。\r\n最终射击可通过按住按键强化、发射。\r\n追加射击和最终射击时，有一定概率向前方投掷更强的炸弹。"
+  },
+  "Roguelike.img/skill/21000010/desc": {
+    "en": "Create a fiery explosion near you, hitting nearby enemies.",
+    "zh": "在自己周围引爆火焰，同时攻击多名敌人。"
+  },
+  "Roguelike.img/skill/21000008/desc": {
+    "en": "Summon a wall of lightning that pulses forward, electrocuting enemies in its path. Unaffected by attack reflection.",
+    "zh": "以向前推进的闪电墙攻击前方的敌人。闪电攻击带有攻击反射状态的敌人时不会受到伤害。"
+  },
+  "Roguelike.img/artifact/2693115/desc": {
+    "en": "Sturdy Mithril Bracelet",
+    "zh": "由坚固的锂矿石加工而成的手镯"
+  },
+  "Roguelike.img/skill/11000010/name": {
+    "en": "Magnum Cannon",
+    "zh": "麦林火炮"
+  },
+  "Roguelike.img/artifact/2693165/desc": {
+    "en": "An arrowhead with a red tip.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "尖端染上红色的箭头\r\n\r\n#c即使重复装备相同遗物，效果也不会叠加#"
+  },
+  "Roguelike.img/artifact/2693126/desc": {
+    "en": "Black Leather Boots",
+    "zh": "以黑色皮革制成的帅气长靴"
+  },
+  "Roguelike.img/skill/51000003/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Duration: #time sec\\nCooldown: #cooltime sec.",
+    "zh": "对范围内#mobCount名敌人，以攻击力#attackPower1Rate%的伤害攻击#attackCount次，攻击持续#time秒\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693109/name": {
+    "en": "Lapis Lazuli Marble",
+    "zh": "青金石珠"
+  },
+  "Roguelike.img/skill/51000002/name": {
+    "en": "Cannon Jump",
+    "zh": "炮击跳跃"
+  },
+  "Roguelike.img/artifact/2693147/h": {
+    "en": "[Effect Details]\\nWhen a Critical Hit Attack successfully lands on an enemy, it activates a buff that increases ATT by #y% for #x sec. The buff accumulates up to #s stacks, and the increase is additive. The buff stack decreases by 1 stack every time the buff ends.",
+    "zh": "[详细效果]\\n暴击命中敌人后，#x秒内发动攻击力提高#y%的增益，增益最多累积#s层，增加量应用和值, 每当增益持续时间到期时会减少1层增益."
+  },
+  "Roguelike.img/skill/60000014/desc": {
+    "en": "Start off with Lv. 2 Mysterious Arrow if using Bow ability.",
+    "zh": "使用弓箭能力时，起初以习得神秘箭矢Lv.2的状态开始。"
+  },
+  "Roguelike.img/toolTip/Artifact_ShopDesc": {
+    "en": "<style fontsize=\"15\">Purchase Quantity: </><style fontsize=\"15\" color=\"orange\">{}</>",
+    "zh": "<style fontsize=\"15\">购买数量： </><style fontsize=\"15\" color=\"orange\">{}个</>"
+  },
+  "Roguelike.img/skill/50000000/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Attacks: #x3\\nEnemies Hit By Additional Shots: #y1, Damage: #y2% of Attack Power, Number of Attacks: #y3",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\追加射击对#y1名敌人以攻击力#y2%的伤害攻击#y3次"
+  },
+  "Roguelike.img/skill/51000004/h": {
+    "en": "Fire a giant rocket. Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "发射对最多对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次的巨型炮弹\\n冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/skill/60000011/desc": {
+    "en": "Increases the amount of HP restored when using HP Recovery Spring and Blessed Sanctuary.",
+    "zh": "增加使用体力恢复泉以及祝福圣所时的体力恢复量。"
+  },
+  "Roguelike.img/skill/30000001/name": {
+    "en": "Mysterious Arrow Lv. 2",
+    "zh": "神秘弓箭Lv.2"
+  },
+  "Roguelike.img/artifact/2693122/desc": {
+    "en": "A head accessory worn by the Ibis that reside somewhere in the pyramid.\\n\\n#cEffects do not stack when you equip the same relic or another Avoidability Boost relic. Only the relic effect with the highest value is applied#.",
+    "zh": "栖息在金字塔某处的红鹤佩戴的头饰\\n\\n#c装备相同的遗物或者装备增加回避率的遗物时效果不会叠加,仅应用其中的最高数值#"
+  },
+  "Roguelike.img/skill/41000002/desc": {
+    "en": "Move faster than the speed of sound, dealing consecutive attacks along the way.",
+    "zh": "以无法捕捉的速度迅速移动，并发起连续攻击。"
+  },
+  "Roguelike.img/artifact/2693112/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/11000010/desc": {
+    "en": "The Arm Cannon fires an explosive shell forward.",
+    "zh": "利用机甲手枪内的火炮向前方发射子弹，用纯粹的爆发力攻击敌人。"
+  },
+  "Roguelike.img/skill/21000004/name": {
+    "en": "Blizzard",
+    "zh": "落霜冰破"
+  },
+  "Roguelike.img/artifact/2693152/name": {
+    "en": "Emerald Earrings",
+    "zh": "翡翠耳环"
+  },
+  "Roguelike.img/artifact/2693129/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/51000009/desc": {
+    "en": "Fire a powerful cannon, full of compressed gunpowder, to incinerate enemies ahead of you.",
+    "zh": "发射装有高浓缩火药的炮弹，将前方夷为平地。"
+  },
+  "Roguelike.img/skill/70000003/name": {
+    "en": "Bowman Gloves",
+    "zh": "弓箭手的手套"
+  },
+  "Roguelike.img/artifact/2693113/desc": {
+    "en": "Ancient Book of Mysterious Magic",
+    "zh": "年代久远的古书，里面记录着神秘的咒语"
+  },
+  "Roguelike.img/skill/21000009/name": {
+    "en": "Flame Vortex",
+    "zh": "火焰漩涡"
+  },
+  "Roguelike.img/skill/61100000/desc": {
+    "en": "Greatly enhances your Attack Power for a short time.",
+    "zh": "在一定时间内大幅提高自身攻击力。"
+  },
+  "Roguelike.img/skill/41000000/h": {
+    "en": "1st hit - Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount\\n2nd hit - Damage: #y% of Attack Power, Max Enemies Hit: #w, Number of Attacks: #u, Slow Chance: #prop%, Slow Duration: #time sec\\nCooldown: #cooltime sec.",
+    "zh": "第一击 : 以攻击力 #attackPower1Rate%的伤害对最多#mobCount名敌人攻击#attackCount次\\n第二击 : 以攻击力的 #y%伤害对最多#w个敌人造成#u次攻击,攻击时#prop%几率造成#time秒的减速\\n冷却时间 #cooltime秒"
+  },
+  "Roguelike.img/select_chapter/challenge/str": {
+    "en": "Pharaoh is resting now, but the Pyramid still holds many mysteries. Challenge the unknown! Challenge your limits!\r\nUntil all falls back to the desert sands...",
+    "zh": "法老虽然已经安息，但金字塔的神秘面纱还未被完全揭开。探险家们还将继续他们的挑战。\r\n展现你超越极限的挑战吧。直到最后的风沙降临沙漠的那天……"
+  },
+  "Roguelike.img/artifact/2693106/h": {
+    "en": "[Effect Details]\\nSpeed increases by #speed.",
+    "zh": "[详细效果]\\n移动速度提升#speed"
+  },
+  "Roguelike.img/skill/41100000/desc": {
+    "en": "Massively increases Attack Power for a short time.",
+    "zh": "短时间内攻击力大幅增加。"
+  },
+  "Roguelike.img/skill/61000004/desc": {
+    "en": "Greatly increases Defense for a short time.",
+    "zh": "在一定时间内大幅提高防御率。"
+  },
+  "Roguelike.img/artifact/2693118/name": {
+    "en": "Hearty Shamaness Marble",
+    "zh": "坚毅魔女的水晶球"
+  },
+  "Roguelike.img/artifact/2693139/h": {
+    "en": "[Effect Details]\\nDefense decreases by #x%,\\nbut ATT increases by #y%",
+    "zh": "[详细效果]\\n防御率减少#x%\\n攻击力增加#y%"
+  },
+  "Roguelike.img/artifact/2693125/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP. Speed increases by #speed.",
+    "zh": "[详细效果]\\n最大体力增加#maxHP，移动速度增加#speed"
+  },
+  "Roguelike.img/skill/31000004/name": {
+    "en": "Howling Gale",
+    "zh": "呼啸暴风"
+  },
+  "Roguelike.img/artifact/2693111/name": {
+    "en": "Ruby Key",
+    "zh": "红宝石钥匙"
+  },
+  "Roguelike.img/skill/20000002/h": {
+    "en": "Fires a Magic Orb that attacks up to #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nHold the key down to boost damage up to #x4% of Attack Power.\\nA Magic Orb at max boost attacks all enemies in a wider range #y3 time(s), with damage equal to #y2% of Attack Power.",
+    "zh": "发射对最多#x1名敌人以攻击力#x2%的伤害攻击#x3次的魔力球体\\n按住按键，可将伤害强化至攻击力的#x4%\\n强化至最大值的魔力球体对更广范围的所有敌人以攻击力#y2%的伤害攻击#y3次"
+  },
+  "Roguelike.img/skill/31000006/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Defense Debuff Chance: #prop%, Defense Debuff Duration: #time sec, Defense Debuff: -#defenseRate%\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次，被击中后会以#prop%概率对敌人附上#time秒内降低#defenseRate%防御率的减益效果\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/21000011/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCan continue to attack for up to #x sec. while the key is held down. The damage increases as the attack continues, up to #y%.\\nCooldown: #cooltime sec.",
+    "zh": "向前方#mobCount名敌人发动连续攻击，造成攻击力#attackPower1Rate%的伤害\\n长按技能键使攻击持续最多#x秒，期间造成伤害持续增加，最多增至攻击力的#y%\\n冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693139/name": {
+    "en": "Slate",
+    "zh": "石板"
+  },
+  "Roguelike.img/skill/51000011/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount发动#attackCount次攻击，造成#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693104/name": {
+    "en": "Bronze Bracelet",
+    "zh": "青铜手镯"
+  },
+  "Roguelike.img/skill/60000010/name": {
+    "en": "Gold Chaser",
+    "zh": "黄金追击者"
+  },
+  "Roguelike.img/skill/11000003/desc": {
+    "en": "Dash forward and push back multiple monsters. Can be resisted by some monsters.",
+    "zh": "向前方狂猛突击，将自身前方的多个敌人击退。部分怪物会抵抗，无法击退。"
+  },
+  "Roguelike.img/skill/10000001/desc": {
+    "en": "Attack enemies by swinging the sword in front. \r\nLink additional Slice and Stab attacks by hitting the button consecutively.",
+    "zh": "挥剑攻击前方的敌人。\r\n连击按钮可额外衔接斩击和戳刺攻击。"
+  },
+  "Roguelike.img/skill/61000000/desc": {
+    "en": "Greatly enhances your Attack Power for a short time.",
+    "zh": "在一定时间内大幅提高自身攻击力。"
+  },
+  "Roguelike.img/skill/61000002/h": {
+    "en": "Duration: #time sec., Critical Rate: +#criticalProb%, Cooldown: #cooltime sec.",
+    "zh": "#time秒内暴击率提高#criticalProb%，冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/skill/60000006/h": {
+    "en": "Upon starting, increases Speed by #speed\\nUpon starting, increases Jump by #jump\\nUpon starting, enhances double jump / upward jump by #skillLevel",
+    "zh": "开始时移动速度增加#speed\\n开始时跳跃力增加#jump\\n开始时提升双段跳 / 向上跳性能#skillLevel阶"
+  },
+  "Roguelike.img/skill/30000002/desc": {
+    "en": "Imbue a mysterious energy to the bow and fires forward in the form of an arrow. \r\nHold the key down to shoot repeatedly. You can move while shooting, and can also change the direction of your shots by hitting the arrow key twice.\r\nWhile shooting continuously, you will occasionally fire a homing shot.",
+    "zh": "在弓上注入神秘气息，并以箭的形态向前方射出去。\r\n长按键盘可持续射击，玩家可在持续射击过程中移动。连按两次方向键可改变射击方向。\r\n连续攻击时，将按一定周期发射强化的引导箭矢，自动追击敌人。"
+  },
+  "Roguelike.img/skill/41000002/name": {
+    "en": "Sonic Blow",
+    "zh": "音速暴击"
+  },
+  "Roguelike.img/skill/20000002/name": {
+    "en": "Magic Orb Lv.3",
+    "zh": "魔力球Lv.3"
+  },
+  "Roguelike.img/artifact/2693148/desc": {
+    "en": "An ankh made of gold.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "黄金打造的永生十字架.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/41000004/desc": {
+    "en": "Inflicts a brutal stab with the dagger, then greatly increases Attack Power for a short time.",
+    "zh": "使用短剑对前方敌人深入贯穿,之后短时间内大福增加攻击力."
+  },
+  "Roguelike.img/skill/61100004/name": {
+    "en": "Decent Hyper Body",
+    "zh": "好用的神圣之火"
+  },
+  "Roguelike.img/artifact/2693106/desc": {
+    "en": "Rustic Leather Boots",
+    "zh": "以皮革制成的粗苯的长靴"
+  },
+  "Roguelike.img/skill/70000007/desc": {
+    "en": "Chance to increase Attack Power for a short time every time you hit.",
+    "zh": "击中目标时一定几率，一定时间内增加攻击力"
+  },
+  "Roguelike.img/artifact/2693161/name": {
+    "en": "Feather",
+    "zh": "羽毛"
+  },
+  "Roguelike.img/skill/11000006/name": {
+    "en": "Rising Rage",
+    "zh": "狂怒连爆"
+  },
+  "Roguelike.img/artifact/2693148/h": {
+    "en": "[Effect Details]\\nEvery time mobs that are hit are Knocked Back, an additional hit that attacks #y times with #x% ATT activates",
+    "zh": "[详细效果]\\n当击中的怪物被击退时，发动以攻击力的#x%攻击#y次的追加打击"
+  },
+  "Roguelike.img/skill/70000006/desc": {
+    "en": "Chance to increase Attack Power for a short time every time you hit.",
+    "zh": "每次击中目标时有几率一定时间内增加攻击力"
+  },
+  "Roguelike.img/select_chapter/chapter5/reward/1": {
+    "en": "2637932",
+    "zh": "2636360"
+  },
+  "Roguelike.img/select_chapter/chapter1/reward/0": {
+    "en": "2634439",
+    "zh": "2634443"
+  },
+  "Roguelike.img/skill/40000001/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Attacks: #x3\\nEnemies Hit By Additional Consecutive Attacks: #y1, Damage: #y2% of Attack Power, Number of Attacks: #y3. Grants increased attack speed effect of #y5 level(s) for #y4 sec., max stack: #y6.",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\追加连击对#y1名敌人以攻击力#y2%的伤害攻击#y3次，赋予自身#y4秒内攻击速度提高#y5阶段的效果，最多叠加#y6次"
+  },
+  "Roguelike.img/skill/61100003/desc": {
+    "en": "Greatly increases your Attack Speed for a short time.",
+    "zh": "在一定时间内大幅提高自身攻击速度。"
+  },
+  "Roguelike.img/artifact/2693130/desc": {
+    "en": "Flashy Lapis Lazuli Brooch",
+    "zh": "镶嵌着蓝色青金石的华丽胸针"
+  },
+  "Roguelike.img/skill/11000007/h": {
+    "en": "Territory Duration: #time sec., Max Enemies Hit: #mobCount, Damage: #attackPower1Rate%, Number of Attacks: #attackCount\\nThe sword turns when duration ends, attacking an additional #u times dealing #selfDestruction% damage up to #v enemies.\\nCooldown: #cooltime sec.",
+    "zh": "#time秒内，生成按一定间隔对最多#mobCount个敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次的领域\\n持续时间结束时，剑反转，对最多#v名敌人以#selfDestruction%的伤害追加攻击#u次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693129/desc": {
+    "en": "A belt worn by the male Lions who dwell in the pyramid",
+    "zh": "栖息在金字塔某处的雄狮佩戴的腰带"
+  },
+  "Roguelike.img/skill/30000001/desc": {
+    "en": "Imbue a mysterious energy to the bow and fires forward in the form of an arrow. \r\nHold the key down to shoot repeatedly. You can move while shooting, and can also change the direction of your shots by hitting the arrow key twice.\r\nWhile shooting continuously, you will occasionally fire a homing shot.",
+    "zh": "在弓上注入神秘气息，并以箭的形态向前方射出去。 \r\n长按按键可持续射击，玩家可在持续射击过程中移动。连按两次方向键可改变射击方向。 \r\n持续攻击时，周期性地发射引导箭矢，自动追踪敌人。"
+  },
+  "Roguelike.img/skill/21000004/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate%, Number of Attacks: #attackCount. Speed Reduction Duration: #time sec., Speed: -#speedMinus, Cooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以#attackPower1Rate%伤害攻击#attackCount次，遭到攻击的敌人在#time秒内移动速度降低#speedMinus 冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/21000007/h": {
+    "en": "Duration: #duration sec., Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "#duration秒内对最多 #mobCount个敌人以攻击力#attackPower1Rate%伤害攻击#attackCount次\\n冷却时间 #cooltime秒"
+  },
+  "Roguelike.img/skill/60000006/name": {
+    "en": "Dexterity Enhancement",
+    "zh": "强化敏捷性"
+  },
+  "Roguelike.img/skill/10000099/h": {
+    "en": "Skill Info #attackPower1",
+    "zh": "技能信息#attackPower1"
+  },
+  "Roguelike.img/skill/40000002/desc": {
+    "en": "Quickly wield a dagger in front to inflict consecutive damage.\r\nLink with additional consecutive attacks and final attack by consecutively hitting the button.\r\nAdditional linked attacks briefly increase Attack Speed.\r\nBriefly increases damage taken by any enemies hit by the final attack.",
+    "zh": "用短剑快速朝前方挥砍，并造成连续伤害。\r\n连击按钮，可衔接追加连击和最后一击。\r\n进行额外连续攻击时，可短暂应用攻击速度提升效果。\r\n被最后一击命中的敌人，在短时间内受到的伤害增加。"
+  },
+  "Roguelike.img/skill/50000001/name": {
+    "en": "Shotgun Fire Lv. 2",
+    "zh": "霰弹枪射击Lv.2"
+  },
+  "Roguelike.img/skill/41000006/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Number of Chase Cuts: #w\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次，该斩击会发动#w次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/51000009/name": {
+    "en": "Cannon Bazooka",
+    "zh": "加农火箭炮"
+  },
+  "Roguelike.img/skill/31000005/name": {
+    "en": "White Heat Rush",
+    "zh": "白炽冲撞"
+  },
+  "Roguelike.img/skill/51000011/name": {
+    "en": "Nautilus Strike",
+    "zh": "诺特勒斯战舰"
+  },
+  "Roguelike.img/artifact/2693109/desc": {
+    "en": "Lapis Lazuli Marble",
+    "zh": "由青金石加工而成的蓝色圆珠"
+  },
+  "Roguelike.img/stat/criticalProb": {
+    "en": "Critical Rate",
+    "zh": "暴击率"
+  },
+  "Roguelike.img/skill/70000003/desc": {
+    "en": "Increases Attack Power for a short time when landing a critical hit. Accumulates up to a certain stack.",
+    "zh": "暴击命中目标时一定时间内增加攻击力,增加的属性只能累积到一定值."
+  },
+  "Roguelike.img/artifact/2693139/desc": {
+    "en": "An ancient slate shrouded in mysterious energy.\r\n\r\n#cEquipping more of the same relic does not stack the effect#.",
+    "zh": "神秘的古代石板.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/31000003/desc": {
+    "en": "Blast nearby enemies with a gust of wind, tearing them apart.",
+    "zh": "借助风势，发射可将周围一切撕碎的冲击波。"
+  },
+  "Roguelike.img/skill/11000001/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/11000002/h": {
+    "en": "Nearby Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对周围#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次。\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693121/name": {
+    "en": "Steel Hawk Statue",
+    "zh": "铁鹰雕像"
+  },
+  "Roguelike.img/skill/11000008/name": {
+    "en": "Sacrosanctity",
+    "zh": "至圣领域"
+  },
+  "Roguelike.img/artifact/2693101/name": {
+    "en": "Lapis Lazuli Ore",
+    "zh": "青金石原石"
+  },
+  "Roguelike.img/skill/10000099/desc": {
+    "en": "Skill Description",
+    "zh": "技能说明"
+  },
+  "Roguelike.img/skill/60000004/h": {
+    "en": "Upon starting, increases Attack Speed by #attackSpeedStr",
+    "zh": "开始后攻击速度提升#attackSpeedStr个阶段"
+  },
+  "Roguelike.img/skill/11000008/h": {
+    "en": "Duration: #time sec., Defense: +#defenseRate%,\\nCooldown: #cooltime sec.",
+    "zh": "#time秒内防御力增加#defenseRate%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/20000001/h": {
+    "en": "Fires a Magic Orb that attacks up to #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nHold the key down to boost damage up to #x4% of Attack Power.\\nA Magic Orb at max boost attacks all enemies in a wider range #y3 time(s), with damage equal to #y2% of Attack Power.",
+    "zh": "发射对最多#x1名敌人以攻击力#x2%的伤害攻击#x3次的魔力球体\\n按住按键，可将伤害强化至攻击力的#x4%\\n强化至最大值的魔力球体对更广范围的所有敌人以攻击力#y2%的伤害攻击#y3次"
+  },
+  "Roguelike.img/artifact/2693117/desc": {
+    "en": "Purplish Heart-shaped Jewel",
+    "zh": "泛着红蓝两种色泽的心形宝石"
+  },
+  "Roguelike.img/artifact/2693146/desc": {
+    "en": "A cursed forbidden book, with an Egyptian cover, that gives off an eerie aura.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "被诅咒的禁书，以埃及风装饰作封皮，散发着不祥的光芒.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/21100002/desc": {
+    "en": "Raise a holy shield that will absorb hits for for a short time. The shield's effect decreases as time passes.",
+    "zh": "在一定时间内获得防御伤害的神圣保护膜效果。保护膜持续一定时间，随着时间流逝，效果衰减。"
+  },
+  "Roguelike.img/artifact/2693146/name": {
+    "en": "Cursed Forbidden Book",
+    "zh": "被诅咒的禁书"
+  },
+  "Roguelike.img/skill/21000005/name": {
+    "en": "Holy Magic Shell",
+    "zh": "神圣魔法盾"
+  },
+  "Roguelike.img/artifact/2693122/name": {
+    "en": "Ibis Head Decoration",
+    "zh": "红鹤头饰"
+  },
+  "Roguelike.img/skill/41000007/desc": {
+    "en": "Vow to attack the enemy until death.",
+    "zh": "拼命痛击敌人。"
+  },
+  "Roguelike.img/toolTip/Skill_ShopDesc": {
+    "en": "<style fontsize=\"15\">Purchase Quantity: </><style fontsize=\"15\" color=\"orange\">Lv. {}</>",
+    "zh": "<style fontsize=\"15\">购买数量： </><style fontsize=\"15\" color=\"orange\">{}级</>"
+  },
+  "Roguelike.img/skill/40000002/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Attacks: #x3\\nEnemies Hit By Additional Consecutive Attacks: #y1, Damage: #y2% of Attack Power, Number of Attacks: #y3. Grants increased attack speed effect of #y5 level(s) for #y4 sec., max stack: #y6\\nEnemies Hit By Final Attack: #z1, Damage: #z2% of Attack Power, Number of Attacks: #z3, increases damage taken by #z5% for #z4 sec.",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\追加连击对#y1名敌人以攻击力#y2%的伤害攻击#y3次，赋予自身#y4秒内攻击速度提高#y5阶段的效果，最多叠加#y6次\\最后一击对#z1名敌人以攻击力#z2%的伤害攻击#z3次，遭到攻击的敌人身上产生#z4秒内受到的伤害提高#z5%的效果"
+  },
+  "Roguelike.img/skill/41100002/name": {
+    "en": "Last Resort",
+    "zh": "视死如归"
+  },
+  "Roguelike.img/skill/51000008/name": {
+    "en": "Zhen Qi: Shen Xian Wuji",
+    "zh": "真气：神现无极"
+  },
+  "Roguelike.img/artifact/2693161/h": {
+    "en": "[Effect Details]\\nAttack Speed increases by #x.",
+    "zh": "[详细效果]\\n攻击速度提高#x阶段"
+  },
+  "Roguelike.img/artifact/2693144/name": {
+    "en": "Wild Beast's Resentment",
+    "zh": "猛兽的怨恨"
+  },
+  "Roguelike.img/skill/41000000/name": {
+    "en": "Chain Arts: Thrash",
+    "zh": "锁链术：鞭打"
+  },
+  "Roguelike.img/stat/agility": {
+    "en": "Dexterity",
+    "zh": "敏捷"
+  },
+  "Roguelike.img/skill/51000001/desc": {
+    "en": "Fire a hail of energy bolts. Hold down the skill key to keep shooting. You can move while attacking. Double-tap the arrow key to fire in a different direction.",
+    "zh": "以非常快的速度发射飞弹。按住技能键时，可以持续发射飞弹，发射过程中可以移动。连按两次方向键可变更发射方向。"
+  },
+  "Roguelike.img/artifact/2693160/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Defense increases by #defenseRate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，防御率增加 #defenseRate%"
+  },
+  "Roguelike.img/skill/60000010/desc": {
+    "en": "Increases the amount of Pyramid Coins acquired.",
+    "zh": "金字塔铸币获得量增加。"
+  },
+  "Roguelike.img/skill/21000010/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动#attackCount次攻击，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/60000016/h": {
+    "en": "Automatically learn Lv. 2 Shotgun Fire for Shotgun characters.",
+    "zh": "霰弹枪角色自动习得霰弹枪射击Lv.2"
+  },
+  "Roguelike.img/artifact/2693144/desc": {
+    "en": "An amulet with the face of a beast with large fangs.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "露着巨大獠牙的兽面符咒.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693158/name": {
+    "en": "Pharaoh's Staff",
+    "zh": "法老的手杖"
+  },
+  "Roguelike.img/skill/51000008/h": {
+    "en": "Perform 4 attacks, each of which delivers #w shockwaves, which in turn each hit #mobCount nearby enemies #attackCount times for #attackPower1Rate% damage. Then deliver a final blow, creating #q powerful explosions, which each deal #s% damage #s2 times. Grants invincibility during skill casting.\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动#attackCount次攻击，造成#attackPower1Rate%的伤害，在周围引发#w次冲击。重复4轮上述攻击后，再发动#s2次攻击，造成#s%的伤害。最后发动#q次最强力的爆炸，结束攻击。技能施展期间处于无敌状态。\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000002/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693157/desc": {
+    "en": "A flashy decorated bow that exudes an ominous aura.",
+    "zh": "流动着不祥气息的华丽弓箭"
+  },
+  "Roguelike.img/skill/51000004/name": {
+    "en": "Cannon of Mass Destruction",
+    "zh": "宇宙无敌火炮弹"
+  },
+  "Roguelike.img/artifact/2693132/h": {
+    "en": "[Effect Details]\\nDefense increases by #defenseRate%.",
+    "zh": "[详细效果]\\n防御率增加#defenseRate%"
+  },
+  "Roguelike.img/artifact/2693127/desc": {
+    "en": "A necklace made by wrapping gold, adorned with bluish jewels.\\n\\n#cEffects do not stack when you equip the same relic or another Avoidability Boost relic. Only the relic effect with the highest value is applied#.",
+    "zh": "用蓝色宝石做装饰的金项链.\\n\\n#c装备相同的遗物或者装备增加回避率的遗物时效果不会叠加,仅应用其中的最高数值#"
+  },
+  "Roguelike.img/skill/41000011/h": {
+    "en": "Damage: #attackPower1Rate%, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount, Damage Over Time: #dot% damage every #dotInterval sec. for #dotTime sec,\\nCooldown: #cooltime sec.",
+    "zh": "向#mobCount名敌人发动#attackCount次攻击，造成#attackPower1Rate%的伤害，在#dotTime秒内造成每#dotInterval秒#dot%的持续伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693120/h": {
+    "en": "[Effect Details]\\nCritical Rate increases by #criticalProb%, Defense increases by #defenseRate%",
+    "zh": "[详细效果]\\n暴击率增加#criticalProb%，防御率增加#defenseRate%"
+  },
+  "Roguelike.img/skill/21000006/desc": {
+    "en": "Create an ice explosion near you.",
+    "zh": "在自己周围召唤冰风暴，同时攻击多个敌人。"
+  },
+  "Roguelike.img/skill/61000002/desc": {
+    "en": "Allows you to locate an enemy's weak spot and deal fatal damage to that enemy.",
+    "zh": "赋予找到敌人弱点，造成致命伤的能力。"
+  },
+  "Roguelike.img/skill/11000009/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "攻击最多#mobCount名敌人，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒。"
+  },
+  "Roguelike.img/artifact/2693113/name": {
+    "en": "Ancient Tome",
+    "zh": "古书"
+  },
+  "Roguelike.img/skill/21000001/name": {
+    "en": "Battle Burst",
+    "zh": "斗战突击"
+  },
+  "Roguelike.img/skill/11000008/desc": {
+    "en": "Call upon the heavens to protect you from all attacks for a short time.",
+    "zh": "得到神的庇佑，暂时进入了绝对神圣不可侵犯的领域。"
+  },
+  "Roguelike.img/artifact/2693119/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Critical Rate increases by #criticalProb%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/skill/60000016/desc": {
+    "en": "Start off with Lv. 2 Shotgun Fire if using Shotgun ability.",
+    "zh": "使用霰弹枪能力时，起初以习得霰弹枪射击Lv.2的状态开始。"
+  },
+  "Roguelike.img/skill/41000011/name": {
+    "en": "Sudden Raid",
+    "zh": "突然袭击"
+  },
+  "Roguelike.img/skill/11000006/desc": {
+    "en": "Manifest the rage of the ancients to wipe out the enemy in front of you.",
+    "zh": "呈现古代战士的愤怒，踏平前方的敌人."
+  },
+  "Roguelike.img/artifact/2693134/h": {
+    "en": "[Effect Details]\\nMax HP decreases by #x%,\\nbut ATT increases by #y% and Critical Rate increases by #s%.",
+    "zh": "[详细效果]\\n最大体力减少 #x% \\n攻击力增加#y% ，暴击率增加 #s%"
+  },
+  "Roguelike.img/skill/60000013/name": {
+    "en": "Staff Enhancement",
+    "zh": "强化手杖"
+  },
+  "Roguelike.img/skill/60000011/name": {
+    "en": "Vitality Recovery",
+    "zh": "恢复元气"
+  },
+  "Roguelike.img/artifact/2693114/name": {
+    "en": "Guard's Spear",
+    "zh": "近卫兵的矛"
+  },
+  "Roguelike.img/skill/31000009/name": {
+    "en": "Piercing Arrow",
+    "zh": "穿透箭"
+  },
+  "Roguelike.img/skill/40100000/desc": {
+    "en": "Fall into a trance to temporarily increase Attack Speed.",
+    "zh": "陷入无我之境，攻击速度瞬间提升。"
+  },
+  "Roguelike.img/artifact/2693111/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP.",
+    "zh": "[详细效果]\\n最大体力增加#maxHP"
+  },
+  "Roguelike.img/skill/40000000/name": {
+    "en": "Dagger Slash Lv. 1",
+    "zh": "流雨飞剑 Lv.1"
+  },
+  "Roguelike.img/skill/41000010/desc": {
+    "en": "Throw a flash dagger to temporarily blind multiple enemies. Blinded enemies are stunned for a set duration and receive extra damage.",
+    "zh": "投掷闪光短剑，暂时屏蔽多名敌人的视野。视野被屏蔽的敌人会眩晕一段时间，此时攻击可以给敌人造成额外伤害。"
+  },
+  "Roguelike.img/skill/31000007/name": {
+    "en": "Triple Impact",
+    "zh": "黑暗三重奏"
+  },
+  "Roguelike.img/skill/10000000/desc": {
+    "en": "Attack enemies by swinging the sword in front. \r\nLink additional Slice attacks by hitting the button consecutively.",
+    "zh": "挥剑攻击前方的敌人。\r\n连击按钮可衔接额外砍杀攻击。"
+  },
+  "Roguelike.img/artifact/2693125/name": {
+    "en": "Ruby Decoration Boots",
+    "zh": "红宝石装饰长靴"
+  },
+  "Roguelike.img/skill/31000006/desc": {
+    "en": "Summon a sacred unicorn to blast through enemies and weaken them for a short time. Reduces the defense of weakened enemies.",
+    "zh": "召唤神圣的独角兽，同时攻击前方的多个敌人，在一定时间内弱化敌人。弱化的对象防御率降低。"
+  },
+  "Roguelike.img/skill/31000001/desc": {
+    "en": "Swing the bow lightly in place, as if dancing with the wind, to create a strong gale that attacks enemies. Can be resisted by some enemies.",
+    "zh": "像随风起舞一般原地转动弓身,召唤狂风击退敌人。部分怪物会进行抵抗，不会被击退。"
+  },
+  "Roguelike.img/skill/51000010/desc": {
+    "en": "Summon a wind spirit to claw at multiple enemies.",
+    "zh": "召唤风精灵，用爪子快速攻击前方的多个敌人。"
+  },
+  "Roguelike.img/artifact/2693115/h": {
+    "en": "[Effect Details]\\nDefense increases by #defenseRate%",
+    "zh": "[详细效果]\\n防御率增加#defenseRate%"
+  },
+  "Roguelike.img/skill/11100000/desc": {
+    "en": "Call upon the heavens to protect you from all attacks for a short time.",
+    "zh": "得到神的庇佑，暂时进入了绝对神圣不可侵犯的领域。"
+  },
+  "Roguelike.img/skill/21000000/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks of Ice Fragments Created: #attackCount, Cooldown: #cooltime sec.",
+    "zh": "生成以攻击力的#attackPower1Rate%伤害对 #mobCount名敌人攻击#attackCount次的冰块, 冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693107/h": {
+    "en": "[Effect Details]\\nJump increases by #jump",
+    "zh": "[详细效果]\\n跳跃力增加#jump"
+  },
+  "Roguelike.img/artifact/2693120/desc": {
+    "en": "Gold Open-mouthed Hippo Statue",
+    "zh": "张着大嘴的黄金河马雕像"
+  },
+  "Roguelike.img/artifact/2693163/name": {
+    "en": "Feather Decorated Fan",
+    "zh": "羽饰扇"
+  },
+  "Roguelike.img/systemMessage/Skill_Destroy_Forbidden": {
+    "en": "This skill cannot be deleted.",
+    "zh": "无法破坏此技能。"
+  },
+  "Roguelike.img/skill/60000003/name": {
+    "en": "Critical Rate Enhancement",
+    "zh": "暴击率强化"
+  },
+  "Roguelike.img/toolTip/Artifact_Grade_epic": {
+    "en": "High",
+    "zh": "上"
+  },
+  "Roguelike.img/artifact/2693131/desc": {
+    "en": "A dagger primarily used by the Leopards who dwell in the pyramid",
+    "zh": "栖息在金字塔某处的猎豹主要使用的短刀"
+  },
+  "Roguelike.img/skill/20000002/desc": {
+    "en": "Fire an orb containing explosive Magic ATT. \r\nHold the key down to boost its power and fire a stronger orb.",
+    "zh": "向前方发射带有爆炸性魔力的球体。\r\n长按键盘可强化威力，充能达到最大值后，将发射更加强大的魔力球。"
+  },
+  "Roguelike.img/skill/21000011/desc": {
+    "en": "Punish the wicked in the name of Heaven.",
+    "zh": "以神的名义惩戒邪恶之人。"
+  },
+  "Roguelike.img/skill/60000013/desc": {
+    "en": "Start off with Lv. 2 Magic Orb if using Staff ability.",
+    "zh": "使用手杖能力时，起初以习得魔力球Lv.2开始。"
+  },
+  "Roguelike.img/artifact/2693117/name": {
+    "en": "Jewel-studded Heart",
+    "zh": "宝石精工心脏"
+  },
+  "Roguelike.img/skill/60000003/h": {
+    "en": "Upon starting, increases Critical Rate by #criticalProb%",
+    "zh": "开始后暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/skill/61000002/name": {
+    "en": "Decent Sharp Eyes",
+    "zh": "好用的火眼晶晶"
+  },
+  "Roguelike.img/skill/50000001/h": {
+    "en": "Enemies Hit: #x1, Damage: #x2% of Attack Power, Number of Attacks: #x3\\nEnemies Hit By Additional Shots: #y1, Damage: #y2%, Number of Attacks: #y3\\nEnemies Hit By Final Shot: #z1, Damage: #z2%, Number of Attacks: #z3\\nOnce you've fired additional shots and the final shot, there's a set chance to throw a Grenade to the front.\\nGrenades explode when they come in contact with the target and terrain. Enemies Hit: #a1, Damage: #a2% of Attack Power, Number of Attacks: #a3.",
+    "zh": "对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\追加射击对#y1名敌人以攻击力#y2%的伤害攻击#y3次\\n最终射击对#z1名敌人以攻击力#z2%的伤害攻击#z3次\\n追加射击和最终射击时，有一定概率追加投掷手榴弹攻击\\n手榴弹在接触攻击对象和地形时爆炸，对#a1名敌人以攻击力#a2%的伤害攻击#a3次"
+  },
+  "Roguelike.img/artifact/2693129/name": {
+    "en": "Male Lion's Belt",
+    "zh": "雄狮腰带"
+  },
+  "Roguelike.img/skill/41000003/h": {
+    "en": "Attack #mobCount enemies in front #attackCount times, dealing damage equal to #attackPower1Rate% of Attack Power, then rise up into the sky.\\nCooldown: #cooltime sec.",
+    "zh": "以攻击力#attackPower1Rate%的伤害攻击前方#mobCount名敌人#attackCount次，并且升空。\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000004/desc": {
+    "en": "Summon a ferocious gust to punish your enemies.",
+    "zh": "召唤出可严惩敌人的可怕暴风。"
+  },
+  "Roguelike.img/skill/41000009/desc": {
+    "en": "Quickly dash forward to spin attack multiple enemies in your way.",
+    "zh": "快速冲刺，向前方多名敌人发动强力旋转攻击。"
+  },
+  "Roguelike.img/skill/21000003/desc": {
+    "en": "Sweep the area in front of you with a powerful flame. Enemies struck by the flame are burned and take continuous damage.",
+    "zh": "用火焰席卷前方多个敌人，被火焰波及的敌人会受到火伤,并受到持续伤害."
+  },
+  "Roguelike.img/skill/60000019/desc": {
+    "en": "Start off with a certain amount of Pyramid Coins.",
+    "zh": "最初开始时，持有一定量的金字塔铸币。"
+  },
+  "Roguelike.img/skill/11000002/name": {
+    "en": "Nightshade Explosion",
+    "zh": "黑暗融合"
+  },
+  "Roguelike.img/artifact/2693112/desc": {
+    "en": "Heavy Iron Mace",
+    "zh": "沉甸甸的铁锤"
+  },
+  "Roguelike.img/skill/11000010/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "向#mobCount名敌人发动#attackCount次攻击，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒。"
+  },
+  "Roguelike.img/skill/41000005/name": {
+    "en": "Smokescreen",
+    "zh": "烟幕弹"
+  },
+  "Roguelike.img/artifact/2693121/h": {
+    "en": "[Effect Details]\\nDefense increases by #defenseRate%, Attack Speed increases #x",
+    "zh": "[详细效果]\\n防御率增加#defenseRate%，攻击速度上升#x阶段"
+  },
+  "Roguelike.img/skill/31000003/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nDecreases Speed of hit enemies as much as #s for #time sec.\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/stat/maxHP": {
+    "en": "Max HP",
+    "zh": "最大体力"
+  },
+  "Roguelike.img/skill/61100011/desc": {
+    "en": "Dramatically increases Attack Speed, Speed, and Jump for 3 minutes.",
+    "zh": "3分钟内大幅提升攻击速度、移动速度和跳跃力。"
+  },
+  "Roguelike.img/artifact/2693133/desc": {
+    "en": "Flashy Egyptian Feather Fan",
+    "zh": "用埃及风格羽毛装饰的华美扇子"
+  },
+  "Roguelike.img/artifact/2693103/name": {
+    "en": "Ceremonial Dagger",
+    "zh": "仪式专用短刀"
+  },
+  "Roguelike.img/skill/50000000/name": {
+    "en": "Shotgun Fire Lv. 1",
+    "zh": "霰弹枪射击Lv.1"
+  },
+  "Roguelike.img/skill/20000000/desc": {
+    "en": "Fire an orb containing explosive Magic ATT. \r\nHold the key down to boost its power and fire a stronger orb.",
+    "zh": "向前方发射带有爆炸性魔力的球体。\r\n长按键盘可强化威力，充能达到最大值后，将发射更加强大的魔力球。"
+  },
+  "Roguelike.img/skill/60000009/h": {
+    "en": "HP Recovery per Stage Cleared: #stageClearHeal",
+    "zh": "每通过一个关卡时，体力恢复#stageClearHeal"
+  },
+  "Roguelike.img/skill/61100000/name": {
+    "en": "Decent Advanced Blessing",
+    "zh": "强化进阶祝福"
+  },
+  "Roguelike.img/skill/60000016/name": {
+    "en": "Shotgun Enhancement",
+    "zh": "霰弹枪强化"
+  },
+  "Roguelike.img/artifact/2693157/name": {
+    "en": "Cursed Bow",
+    "zh": "被诅咒的弓箭"
+  },
+  "Roguelike.img/skill/60000013/h": {
+    "en": "Automatically learn Lv. 2 Magic Orb for Staff characters",
+    "zh": "手杖角色自动习得魔力球Lv.2"
+  },
+  "Roguelike.img/skill/41000004/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate%, Number of Attacks: #attackCount. Attack Power: +#x% for #time sec.\\nCooldown: #cooltime .sec",
+    "zh": "对#mobCount名敌人以#attackPower1Rate%的伤害攻击#attackCount次，之后#time秒内攻击力增加#x%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/50000001/desc": {
+    "en": "Wreak havoc to the front with explosively powerful shooting. \r\nConsecutively hit the button to link additional shots, leading up to a final shot.\r\nOnce you've fired additional shots and the final shot, there's a set chance to throw an even more powerful bomb to the front.",
+    "zh": "通过威力惊人的射击横扫前方的敌人。\r\n连击按钮，可衔接追加射击、可另外衔接最终射击。\r\n追加射击和最终射击时，有一定概率向前方投掷强力炸弹。"
+  },
+  "Roguelike.img/artifact/2693142/name": {
+    "en": "Flaming Armor",
+    "zh": "火焰盔甲"
+  },
+  "Roguelike.img/skill/51000005/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power at once, Max Enemies Hit: #mobCount\\nCooldown: #cooltime sec.",
+    "zh": "用攻击力#attackPower1Rate%的伤害同时瞄准打击最多#mobCount名敌人\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/21000009/desc": {
+    "en": "Burn enemies and push them back with swirling flames. Can be resisted by some enemies.",
+    "zh": "制造漩涡一样的火焰，将敌人击退一定距离，并造成伤害。 部分怪物会抵抗，无法击退。"
+  },
+  "Roguelike.img/skill/60000011/h": {
+    "en": "HP Recovery Spring and Blessed Sanctuary Recovery: +#healRateBonus%",
+    "zh": "体力恢复泉以及祝福圣所的恢复量增加#healRateBonus%"
+  },
+  "Roguelike.img/toolTip/Artifact_Grade": {
+    "en": "[Relic Grade: {}]",
+    "zh": "[遗物等级： {}]"
+  },
+  "Roguelike.img/skill/51000006/name": {
+    "en": "Scarlet Charge Drive",
+    "zh": "火焰冲锋拳"
+  },
+  "Roguelike.img/skill/21100003/desc": {
+    "en": "Hurl the embodiment of divine power directly at your enemies. The power attacks enemies that come into contact, then becomes a divine light to attack nearby enemies again in a wide range.",
+    "zh": "向前方发出含有神圣力量的物体。物体会攻击接触的敌人，消失时，变为神圣之光，再次攻击周围大范围敌人。"
+  },
+  "Roguelike.img/artifact/2693121/desc": {
+    "en": "Steel Statue of Rising Hawk",
+    "zh": "铁鹰展翅雕像"
+  },
+  "Roguelike.img/skill/60000017/name": {
+    "en": "Blessed Beginning",
+    "zh": "幸运的开始"
+  },
+  "Roguelike.img/artifact/2693162/desc": {
+    "en": "Steel Statue of Rising Hawk",
+    "zh": "铁鹰展翅雕像"
+  },
+  "Roguelike.img/skill/11000011/h": {
+    "en": "Max Enemies Hit: #mobCount\\nAn attack that deals #attackPower1Rate% damage #attackCount times when summoned and activates #x times.\\nAfter it's summoned, an additional sword deals #w% damage #z times and activates #y times.\\n#cCooldown: #cooltime sec.",
+    "zh": "攻击最多#mobCount名敌人\\n召唤剑发动#x轮攻击，每轮造成#attackCount次攻击力#attackPower1Rate%的伤害\\n召唤后剑插入地面，发动#z轮攻击，每轮造成#y次攻击力#w%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/60000017/h": {
+    "en": "Increases the number of altars that appear in the preparation stage by #altarCount.",
+    "zh": "准备关卡中，登场的祭坛个数增加#altarCount个"
+  },
+  "Roguelike.img/select_chapter/chapter4/reward/1": {
+    "en": "2633349",
+    "zh": "2048343"
+  },
+  "Roguelike.img/artifact/2693101/desc": {
+    "en": "Bluish Ore",
+    "zh": "蓝色的原石"
+  },
+  "Roguelike.img/stat/attackPower1": {
+    "en": "Attack Power",
+    "zh": "攻击力"
+  },
+  "Roguelike.img/artifact/2693128/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP.",
+    "zh": "[详细效果]\\n最大体力增加#maxHP"
+  },
+  "Roguelike.img/artifact/2693137/h": {
+    "en": "[Effect Details]\\nDefense decreases by #x%,\\nbut Speed increases by #y and Jump increases by #s.",
+    "zh": "[详细效果]\\n防御率减少#x%\\n移动速度增加#y,跳跃力增加 #s"
+  },
+  "Roguelike.img/artifact/2693100/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP.",
+    "zh": "[详细效果]\\n最大体力增加#maxHP"
+  },
+  "Roguelike.img/skill/60000008/desc": {
+    "en": "Start off with a higher Avoidability.",
+    "zh": "起初以更高数值的回避率开始。"
+  },
+  "Roguelike.img/skill/60000009/desc": {
+    "en": "Restores a small amount of HP every time a stage is cleared.",
+    "zh": "每通关一个关卡时，恢复少量体力。"
+  },
+  "Roguelike.img/skill/60000012/desc": {
+    "en": "Start off with Lv. 2 Two-handed Sword Multistrike, if using Two-handed Sword ability.",
+    "zh": "使用双手剑时，起初以习得双手剑连击Lv.2的状态开始。"
+  },
+  "Roguelike.img/skill/70000006/name": {
+    "en": "Emerald Earrings",
+    "zh": "翡翠耳环"
+  },
+  "Roguelike.img/artifact/2693159/desc": {
+    "en": "A helmet made in the appearance of a canine animal, Set.",
+    "zh": "模仿犬科动物（套装）外形制作的头盔"
+  },
+  "Roguelike.img/artifact/2693165/h": {
+    "en": "[Effect Details]\\n#x% chance that Critical Rate increases by #y% with each hit. Stacks up to #s times, and decreases by 1 stack per #z sec. Buff resets when unequipped.",
+    "zh": "[详细效果]\\n每次打击有#x%的概率提高#y%暴击率，效果最多叠加#s层，每#z秒减少1层，解除装备后初始化增益"
+  },
+  "Roguelike.img/skill/30000002/h": {
+    "en": "Enemies Penetrated With Key Down: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Periodic Mysterious Arrow Attacks: #attackCount\\nCan move and change directions during attack.\\nNumber of Guide Arrows: #x3, Periodic Damage: #x1% of Attack Power, Number of Attacks: #x2",
+    "zh": "按住按键，对#mobCount名敌人周期性地发射以攻击力#attackPower1Rate%的伤害，攻击#attackCount次的神秘箭矢\\n攻击中可以移动、转换方向\\n周期性地发射#x3个以攻击力#x1%的伤害攻击#x2次的引导箭矢"
+  },
+  "Roguelike.img/artifact/2693140/h": {
+    "en": "[Effect Details]\\nAvoidability increases by #x%.",
+    "zh": "[详细效果]\\n回避率增加#x%"
+  },
+  "Roguelike.img/skill/40100000/h": {
+    "en": "Duration: #time sec., Attack Speed: +#attackSpeed, Max Stacks: #stackLimitCount",
+    "zh": "#time秒内攻击速度增加#attackSpeed，最多重叠#stackLimitCount次"
+  },
+  "Roguelike.img/skill/41000003/name": {
+    "en": "Blade Ascension",
+    "zh": "奔腾之刃"
+  },
+  "Roguelike.img/skill/51000003/desc": {
+    "en": "Summon three cannons and mercilessly roast enemies ahead of you.",
+    "zh": "召唤三座大炮，集中火力向前方发射。"
+  },
+  "Roguelike.img/skill/11000005/name": {
+    "en": "Weapon Aura",
+    "zh": "灵气武器"
+  },
+  "Roguelike.img/skill/61100002/name": {
+    "en": "Decent Sharp Eyes",
+    "zh": "好用的火眼晶晶"
+  },
+  "Roguelike.img/skill/40000001/name": {
+    "en": "Dagger Slash Lv. 2",
+    "zh": "流雨飞剑 Lv.2"
+  },
+  "Roguelike.img/skill/41000006/name": {
+    "en": "Blades of Destiny",
+    "zh": "业火"
+  },
+  "Roguelike.img/stat/evasionProb": {
+    "en": "Avoidability",
+    "zh": "回避率"
+  },
+  "Roguelike.img/artifact/2693141/desc": {
+    "en": "This green mask emits mysterious energy.\r\n\r\n#cEquipping more of the same relic does not stack the effect#.",
+    "zh": "神秘的绿色面具.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/11000000/desc": {
+    "en": "Consecutively attack enemies in front multiple times.",
+    "zh": "对前方的敌人连续攻击多次。"
+  },
+  "Roguelike.img/skill/61000003/name": {
+    "en": "Decent Speed Infusion",
+    "zh": "强化极速领域"
+  },
+  "Roguelike.img/skill/31000000/desc": {
+    "en": "Jump backwards and fire arrows rapidly while in mid-air.",
+    "zh": "向后跳，在浮空状态下连续向敌人射箭。"
+  },
+  "Roguelike.img/artifact/2693102/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/51000005/name": {
+    "en": "Homing Beacon",
+    "zh": "辅助导弹"
+  },
+  "Roguelike.img/select_chapter/chapter2/str": {
+    "en": "You approach the second gateway of the pyramid expedition.\\nThe desert sands glitter like treasure -- and they flow like empty dust.\\nWhat lurks in these remains of long-gone glory?",
+    "zh": "在你面前的是金字塔探险的第二个关卡。\\n席卷着石室的大漠狂沙，好似荣耀与欲望，来势汹汹，不知停歇，却最终什么也没能填满，只能落入那幽深的无底洞。\\n在那衰落的荣光深处，等待着你的会是什么呢？"
+  },
+  "Roguelike.img/skill/21000002/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Number of Blown Strikes: #x3, Enemies Hit After Attack: #x1, Damage of Attack After First Attack: #x2% of Attack Power\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次后,对 #x1名敌人以攻击力的#x2%伤害造成#x3次的强力一击.\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000011/desc": {
+    "en": "Borrow the power of the spirits to raise a water barrier around you for a short time. The barrier blocks all attacks.",
+    "zh": "借助精灵之力，生成持续一定时间的水之保护膜，为自身防御所有攻击。"
+  },
+  "Roguelike.img/skill/40000001/desc": {
+    "en": "Quickly wield a dagger in front to inflict consecutive damage.\r\nLink with additional consecutive attacks by consecutively hitting the button.\r\nAdditional linked attacks briefly increase Attack Speed.",
+    "zh": "用短剑快速朝前方挥砍，并造成持续伤害。\r\n连击按钮，可衔接额外连续攻击。\r\n进行额外连续攻击时，可短暂应用攻击速度提升效果。"
+  },
+  "Roguelike.img/artifact/2693133/name": {
+    "en": "Feather Decorated Fan",
+    "zh": "羽饰扇"
+  },
+  "Roguelike.img/artifact/2693107/desc": {
+    "en": "Magical Apprentice Hat",
+    "zh": "老旧的魔法尖顶帽"
+  },
+  "Roguelike.img/artifact/2693144/h": {
+    "en": "[Effect Details]\\nThe Ancient Curse debuff activated every time you attack the same enemy. If Ancient Curse attacks a target that has accumulated up to #x times, it activates an additional hit that attacks #y nearby enemies #v times with #s% ATT\\nAncient Curse debuff duration is #w sec",
+    "zh": "[详细效果]\\n每当攻击同一敌人时，发动古代诅咒减益，攻击古代诅咒最多累积#x次的对象时，发动对周围#y个敌人以攻击力的#s%攻击#v次的追加打击\\n古代诅咒减益持续#w秒"
+  },
+  "Roguelike.img/artifact/2693151/desc": {
+    "en": "A special water cup crafted with ancient crystal.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "用古代水晶制成的特别水杯.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693164/name": {
+    "en": "Hearty Shamaness Marble",
+    "zh": "坚毅魔女的水晶球"
+  },
+  "Roguelike.img/skill/21000000/name": {
+    "en": "Frozen Orb",
+    "zh": "寒霜爆晶"
+  },
+  "Roguelike.img/skill/61100011/name": {
+    "en": "Pharoh's Blessing of Agility",
+    "zh": "法老之速度祝福"
+  },
+  "Roguelike.img/skill/60000000/h": {
+    "en": "Upon starting, increases Max HP by #maxHP",
+    "zh": "开始后最大体力增加#maxHP"
+  },
+  "Roguelike.img/skill/11000001/desc": {
+    "en": "Launch rapid spear thrusts on multiple enemies.",
+    "zh": "以极快的速度用枪向前方多个敌人发动连续刺击."
+  },
+  "Roguelike.img/artifact/2693128/desc": {
+    "en": "Golden Hawk-shaped Necklace",
+    "zh": "老鹰样式的金项链"
+  },
+  "Roguelike.img/skill/31100005/desc": {
+    "en": "Borrow the power of the spirits to raise a water barrier around you for a short time. The barrier blocks all attacks.",
+    "zh": "借助精灵之力，生成持续一定时间的水之保护膜，为自身防御所有攻击。"
+  },
+  "Roguelike.img/skill/21000003/name": {
+    "en": "Flame Sweep",
+    "zh": "烈焰旋涡"
+  },
+  "Roguelike.img/skill/41000010/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Stun Chance: #prop%, Stun Duration: #stunDuration sec., Blinded Enemies receive #x% more damage for #time sec\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动攻击力#attackPower1Rate%的伤害，有#prop%的概率使敌人眩晕#stunDuration秒，在#time秒内所受伤害增加#x%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/51000000/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/10000002/name": {
+    "en": "Two-handed Sword Multistrike Lv. 3",
+    "zh": "双手剑连击Lv.3"
+  },
+  "Roguelike.img/skill/41100001/name": {
+    "en": "Smokescreen",
+    "zh": "烟幕弹"
+  },
+  "Roguelike.img/skill/41000001/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, Enemies Hit by Explosion: #x1, Explosion Damage: #x2% of Attack Power, Number of Explosions: #x3\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害进行攻击 #attackCount次，爆炸时对#x1名敌人以攻击力的#x2%进行攻击#x3次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000006/name": {
+    "en": "Unicorn Spike",
+    "zh": "独角兽之角"
+  },
+  "Roguelike.img/artifact/2693145/h": {
+    "en": "[Effect Details]\\nATT increases by a value equal to #x% of max HP.",
+    "zh": "[详细效果]\\n按照最大体力#x%增加攻击力，增加的攻击力会按百分比应用."
+  },
+  "Roguelike.img/artifact/2693137/desc": {
+    "en": "A gold-adorned Egyptian style fan, decorated with feathers.\r\n\r\n#cEquipping more of the same relic does not stack the effect#",
+    "zh": "饰以埃及风格羽毛的黄金的扇子.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/artifact/2693108/name": {
+    "en": "Ruby",
+    "zh": "红宝石"
+  },
+  "Roguelike.img/artifact/2693110/name": {
+    "en": "Papyrus Scroll",
+    "zh": "纸莎草卷轴"
+  },
+  "Roguelike.img/select_chapter/chapter4/reward/2": {
+    "en": "2637929",
+    "zh": "2636360"
+  },
+  "Roguelike.img/artifact/2693143/h": {
+    "en": "[Effect Details]\\nEvery time a Critical Hit Attack successfully lands on an enemy, ATT increases by #y% for #x sec. Cooldown: #s sec.",
+    "zh": "[详细效果]\\n每当暴击命中敌人时，#x秒内攻击力提高#y%，冷却时间 #s秒"
+  },
+  "Roguelike.img/skill/11000002/desc": {
+    "en": "Release your inner power to lay waste to nearby enemies.",
+    "zh": "释放出内部沉睡的黑暗力量，席卷周围。"
+  },
+  "Roguelike.img/skill/61000004/h": {
+    "en": "Duration: #time sec., Defense: +#defenseRate%, Cooldown: #cooltime sec.",
+    "zh": "#time秒内防御率提高#defenseRate%，冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693148/name": {
+    "en": "Ankh",
+    "zh": "永生十字架"
+  },
+  "Roguelike.img/skill/60000014/h": {
+    "en": "Automatically learn Lv. 2 Mysterious Arrow for Bow characters.",
+    "zh": "弓箭角色自动获得神秘箭矢Lv.2"
+  },
+  "Roguelike.img/artifact/2693150/h": {
+    "en": "[Effect Details]\\n#x% chance that Critical Rate increases by #y% with each hit. Stacks up to #s times, and decreases by 1 stack per #z sec. Buff resets when unequipped.",
+    "zh": "[详细效果]\\n每当攻击时，有#x%概率使暴击率提高#y%，最多累积#s层，每#z秒减少一层, 卸下装备时初始化增益"
+  },
+  "Roguelike.img/systemMessage/Skill_Destroy_Confirm": {
+    "en": "Are you sure you want to delete this skill?",
+    "zh": "确定要破坏此技能吗？"
+  },
+  "Roguelike.img/artifact/2693152/h": {
+    "en": "[Effect Details]\\n#x% chance that Attack Power increases by #s%, for #y sec., with each hit.",
+    "zh": "[详细效果]\\n击中目标时#x%几率#y秒内增加攻击力#s%"
+  },
+  "Roguelike.img/skill/21000003/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate%, Number of Attacks: #attackCount,\\nBurn Duration: #time sec., Damage Over Time: #dot% damage every #dotInterval sec.\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以#attackPower1Rate%伤害攻击#attackCount次，\\n被攻击的敌人会在#time秒内收到火伤,每#dotInterval秒受到#dot%的伤害\\n冷却时间 #cooltime秒"
+  },
+  "Roguelike.img/skill/51000002/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount个敌人以攻击力#attackPower1Rate%的伤害攻击 #attackCount次并跳跃\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/70000000/name": {
+    "en": "Sunset Dagger",
+    "zh": "夕阳短刀"
+  },
+  "Roguelike.img/artifact/2693126/h": {
+    "en": "[Effect Details]\\nSpeed increases by #speed. Jump increases by #jump.",
+    "zh": "[详细效果]\\n移动速度提升#speed，跳跃力增加#jump"
+  },
+  "Roguelike.img/artifact/2693153/desc": {
+    "en": "A mask made of gold and adorned with jewels.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "用宝石做装饰的黄金面具.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/51000002/desc": {
+    "en": "Fire your cannon at the ground, damaging nearby enemies, and use the recoil to launch you high into the air.",
+    "zh": "向地面发射大炮，依靠后坐力跳到高处。跳起的瞬间，可以给周围的敌人造成伤害。"
+  },
+  "Roguelike.img/skill/31000007/desc": {
+    "en": "Leap up and fire 3 explosive arrows downward. These arrows will explode either when they come in contact with an enemy, or when they reach their maximum range. If you are already airborne, the arrows will be fired immediately without the leap.",
+    "zh": "向上方瞬间跳起, 之后用爆炸箭矢向下方连射3箭. 发射的箭矢达到最大距离或者命中敌人后爆炸. 若身处空中时会直接射出箭矢."
+  },
+  "Roguelike.img/artifact/2693134/name": {
+    "en": "Ram Horn",
+    "zh": "公羊的角"
+  },
+  "Roguelike.img/skill/10000001/name": {
+    "en": "Two-handed Sword Multistrike Lv. 2",
+    "zh": "双手剑连击Lv.2"
+  },
+  "Roguelike.img/skill/31000007/h": {
+    "en": "Max Enemies Hit: #mobCount, Explosion Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "箭矢爆炸时对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000009/desc": {
+    "en": "Fire an arrow. Its effect increases with each enemy it hits.",
+    "zh": "发射每次穿透敌人时，伤害会增加的箭矢。"
+  },
+  "Roguelike.img/skill/11000000/name": {
+    "en": "Raging Blow",
+    "zh": "终极打击"
+  },
+  "Roguelike.img/skill/31000008/desc": {
+    "en": "Jump into the air while raining down legendary spears, dealing damage to multiple enemies. Decreases enemy DEF, and makes all attacks critical hits.",
+    "zh": "跳跃同时投下传说之枪，攻击前方多名敌人。一定程度上削弱对方的防御力，同时100%判定为暴击。"
+  },
+  "Roguelike.img/skill/11000011/desc": {
+    "en": "Summon an ancient sword of destruction to cause a massive collapse.",
+    "zh": "召唤古代灭亡之剑，使周围崩溃。"
+  },
+  "Roguelike.img/skill/41100000/name": {
+    "en": "Cruel Stab",
+    "zh": "残酷捅刺"
+  },
+  "Roguelike.img/artifact/2693136/name": {
+    "en": "Magic Scroll",
+    "zh": "魔法卷轴"
+  },
+  "Roguelike.img/systemMessage/Skill_No_Empty_Slot": {
+    "en": "There are no empty skill slots.",
+    "zh": "技能栏中无多余空间。"
+  },
+  "Roguelike.img/artifact/2693140/desc": {
+    "en": "A necklace that grandly recreates the iconic eye of the god Horus.\r\n\r\n#cEffects do not stack, whether you equip the same relic or another Avoidability Boost relic. Only the relic effect with the highest value is applied#.",
+    "zh": "完美再现荷鲁斯之眼的项链\r\n#c装备相同的遗物或者装备增加回避率的遗物时效果不会叠加,仅应用其中的最高数值#"
+  },
+  "Roguelike.img/artifact/2693140/name": {
+    "en": "Eye of Horus",
+    "zh": "荷鲁斯之眼"
+  },
+  "Roguelike.img/select_chapter/chapter4/reward/0": {
+    "en": "2634442",
+    "zh": "2614083"
+  },
+  "Roguelike.img/skill/21000001/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power\\nCooldown: #cooltime sec.",
+    "zh": "对最多#mobCount名敌人以攻击力#attackPower1Rate%的伤害进行攻击。\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693118/desc": {
+    "en": "Shamaness's Magic Marble",
+    "zh": "蕴含坚毅魔女魔法的特别水晶球"
+  },
+  "Roguelike.img/skill/60000015/name": {
+    "en": "Dagger Enhancement",
+    "zh": "短剑强化"
+  },
+  "Roguelike.img/skill/60000019/h": {
+    "en": "Start off with #InitialCoin Pyramid Coins.",
+    "zh": "开始时，持有金字塔铸币#InitialCoin"
+  },
+  "Roguelike.img/select_chapter/chapter3/reward/0": {
+    "en": "2634441",
+    "zh": "2048759"
+  },
+  "Roguelike.img/artifact/2693133/h": {
+    "en": "[Effect Details]\\nAttack Speed increases by #x.",
+    "zh": "[详细效果]\\n攻击速度上升#x个阶段"
+  },
+  "Roguelike.img/skill/11000004/name": {
+    "en": "La Mancha Spear",
+    "zh": "拉曼查之枪"
+  },
+  "Roguelike.img/skill/51000005/desc": {
+    "en": "Launch a Homing Beacon to attack multiple enemies. The beacon is programmed to chase the targeted enemy.",
+    "zh": "发射多个攻击用的辅助导弹。辅助导弹会按照设定的程序，追踪并攻击瞄准的敌人。"
+  },
+  "Roguelike.img/skill/40100000/name": {
+    "en": "Dagger Slash",
+    "zh": "流雨飞剑"
+  },
+  "Roguelike.img/skill/30000000/name": {
+    "en": "Mysterious Arrow Lv. 1",
+    "zh": "神秘弓箭Lv.1"
+  },
+  "Roguelike.img/skill/51000000/desc": {
+    "en": "Launch a really weird-looking bomb that you... where did you buy this thing?",
+    "zh": "用未知技术制造的大型炸弹飞向前方，引起爆炸。"
+  },
+  "Roguelike.img/artifact/2693106/name": {
+    "en": "Leather Boots",
+    "zh": "皮靴"
+  },
+  "Roguelike.img/skill/50000000/desc": {
+    "en": "Wreak havoc to the front with explosively powerful shooting. \r\nConsecutively hit the button to link additional shots, leading up to a final shot.",
+    "zh": "通过威力惊人的射击横扫前方的敌人。\r\n连击按钮可衔接额外射击。"
+  },
+  "Roguelike.img/skill/61100010/name": {
+    "en": "Pharoh's Blessing of Power",
+    "zh": "法老之力量祝福"
+  },
+  "Roguelike.img/skill/11000005/h": {
+    "en": "Damage:#attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Number of Aura Shockwave Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "发射以攻击力#attackPower1Rate%的伤害对最多#mobCount人攻击#attackCount次的光环波动\\n冷却时间：#cooltime秒"
+  },
+  "Roguelike.img/skill/51000000/name": {
+    "en": "Ugly Bomb",
+    "zh": "奇异炸弹"
+  },
+  "Roguelike.img/artifact/2693136/desc": {
+    "en": "A scroll gleaming with an unknown magic.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "发光的神秘魔法卷轴.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/81000004/desc": {
+    "en": "A toxic liquid spills out, poisoning the target.",
+    "zh": "罐子里的毒喷了出来,令目标中毒."
+  },
+  "Roguelike.img/skill/21000005/desc": {
+    "en": "Raise a holy shield that will absorb hits for for a short time. The shield's effect decreases as time passes.",
+    "zh": "在一定时间内获得防御伤害的神圣保护膜效果。保护膜持续一定时间，随着时间流逝，效果衰减。"
+  },
+  "Roguelike.img/artifact/2693124/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Critical Rate increases by #criticalProb%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/artifact/2693149/name": {
+    "en": "Ring of Greed",
+    "zh": "贪欲之戒"
+  },
+  "Roguelike.img/artifact/2693124/name": {
+    "en": "Swift Knight Knife",
+    "zh": "灵巧的骑士之刀"
+  },
+  "Roguelike.img/skill/10000002/desc": {
+    "en": "Attack enemies by swinging the sword in front. \r\nLink additional Slices, Stabs, and Downward Strikes by hitting the button consecutively.",
+    "zh": "挥剑攻击前方的敌人。\r\n连击按钮可额外衔接斩击、戳刺、下劈攻击。"
+  },
+  "Roguelike.img/skill/21000010/name": {
+    "en": "Explosion",
+    "zh": "末日烈焰"
+  },
+  "Roguelike.img/artifact/2693116/h": {
+    "en": "[Effect Details]\\nAttack Speed increases by #x",
+    "zh": "[详细效果]\\n攻击速度上升#x个阶段"
+  },
+  "Roguelike.img/skill/70000004/desc": {
+    "en": "Critical hit chances increase every time you hit. Accumulates up to a certain stack.",
+    "zh": "击中目标时一定几率增加暴击率,增加的属性只能累积到特定值."
+  },
+  "Roguelike.img/artifact/2693105/name": {
+    "en": "Golden Arrowhead",
+    "zh": "金色箭镞"
+  },
+  "Roguelike.img/artifact/2693101/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/21000004/desc": {
+    "en": "Summon spears of ice from the sky, showering multiple enemies with a nasty blizzard to freeze them.",
+    "zh": "从天空中落下寒冰枪，对多个敌人施以强力冰属性攻击，将其冻结。"
+  },
+  "Roguelike.img/artifact/2693157/h": {
+    "en": "[Effect Details]\\nSpeed decreases by #x%,\\nbut Attack Power increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n移动速度减少#x%\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/skill/31000000/h": {
+    "en": "Jump backward and attack enemies while in mid-air #emitCount times, dealing damage equal to #attackPower1Rate% of your Attack Power.\\nCooldown: #cooltime sec.",
+    "zh": "向后跳跃一定距离后，以攻击力#attackPower1Rate%的伤害在空中攻击敌人#emitCount次\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693161/desc": {
+    "en": "Light Feather",
+    "zh": "轻盈的羽毛"
+  },
+  "Roguelike.img/skill/51000006/desc": {
+    "en": "Harness fire magic and charge forward, leaving a trail of fire.",
+    "zh": "在体内注入火焰魔力后，向前方发动突进。在行经的轨迹上留下魔力，另外生成火焰。"
+  },
+  "Roguelike.img/artifact/2693159/name": {
+    "en": "Set Helmet",
+    "zh": "塞特的头盔"
+  },
+  "Roguelike.img/toolTip/Artifact_Grade_normal": {
+    "en": "Low",
+    "zh": "下"
+  },
+  "Roguelike.img/artifact/2693159/h": {
+    "en": "[Effect Details]\\nAttack Power increases by #attackPower1Rate%. Attack Speed increases #x level(s).",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，攻击速度提升#x阶段"
+  },
+  "Roguelike.img/select_chapter/chapter4/str": {
+    "en": "You break through the abyss and come to the fourth gateway. At the unknown end of the Magma Dungeon's abyss, you face the darkness deep within yourself, the darkness of desire and temptation. Will your wisdom and courage persevere, or will you join the past's remains in the pit of darkness?",
+    "zh": "穿过深渊，进入探险的第三道关卡。\\n在深不见底的岩浆副本深渊中，你将直面自己内心深处的黑暗。翻滚沸腾的岩浆里，有多少的欲望和叹息，如果不想被烧得尸骨无存，那就要小心走好你脚下的每一步。\\n结局是否就在深渊的尽头呢？"
+  },
+  "Roguelike.img/skill/61100002/desc": {
+    "en": "Allows you to locate an enemy's weak spot and deal fatal damage to that enemy.",
+    "zh": "赋予找到敌人弱点，造成致命伤的能力。"
+  },
+  "Roguelike.img/skill/41000005/h": {
+    "en": "Critical Rate within the Smokescreen: +#criticalProb%, Damage Taken by Enemy within the Smokescreen: +#x% \\nDuration: #duration sec., Cooldown: #cooltime sec.",
+    "zh": "在烟幕弹内部，暴击率提高#criticalProb%，烟幕弹内部的敌人受到的伤害提高#x%，\\n持续#duration秒，冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/41000009/h": {
+    "en": "Enemies Hit: #mobCount, Spin Attack Damage: #attackPower1Rate% of Attack Power\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动旋转攻击，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000005/desc": {
+    "en": "Your Jaguar coils and pounces to push away enemies and deal damage. Can be resisted by some enemies.",
+    "zh": "美洲豹用力高高跃起，将敌人推开并造成伤害。部分怪物会抵抗，无法击退。"
+  },
+  "Roguelike.img/skill/51000003/name": {
+    "en": "Rolling Rainbow",
+    "zh": "旋转彩虹炮"
+  },
+  "Roguelike.img/artifact/2693135/name": {
+    "en": "Exquisite Bracelet",
+    "zh": "精致的手镯"
+  },
+  "Roguelike.img/skill/21000001/desc": {
+    "en": "Charge through enemies with Dark Chain. Can be resisted by some enemies.",
+    "zh": "使用黑色链条击退多个敌人，并向前方突进。部分怪物因抵抗不会被击退。"
+  },
+  "Roguelike.img/artifact/2693125/desc": {
+    "en": "Flashy Red-jeweled Boots",
+    "zh": "用华丽的红宝石做装饰的长靴"
+  },
+  "Roguelike.img/skill/60000003/desc": {
+    "en": "Start off with a higher Critical Rate.",
+    "zh": "起初以更高数值的暴击率开始。"
+  },
+  "Roguelike.img/skill/41000004/name": {
+    "en": "Cruel Stab",
+    "zh": "残酷捅刺"
+  },
+  "Roguelike.img/stat/speed": {
+    "en": "Speed",
+    "zh": "移动速度"
+  },
+  "Roguelike.img/select_chapter/chapter3/reward/1": {
+    "en": "2637929",
+    "zh": "2730004"
+  },
+  "Roguelike.img/skill/31000002/name": {
+    "en": "Monsoon",
+    "zh": "季候风"
+  },
+  "Roguelike.img/skill/41100002/h": {
+    "en": "Duration: #time sec., Additional Avoidability: -#x%, Defense: -#z%, Final Damage: +#y%\\nCooldown: #cooltime sec.",
+    "zh": "#time秒内额外回避率降低#x%，防御率降低#z%，最终伤害提高#y%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/30000000/h": {
+    "en": "Enemies Penetrated With Key Down: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Periodic Mysterious Arrow Attacks: #attackCount\\nCan move and change directions during attack.",
+    "zh": "按住按键，周期性地发射以攻击力#attackPower1Rate%的伤害攻击#mobCount敌人并造成#attackCount次伤害的神秘箭矢\\n攻击中可以移动、转换方向"
+  },
+  "Roguelike.img/skill/60000008/h": {
+    "en": "Upon starting, increases Avoidability by #evasionProb%",
+    "zh": "开始后回避率增加#evasionProb%"
+  },
+  "Roguelike.img/artifact/2693138/name": {
+    "en": "Turtle Shell",
+    "zh": "龟壳"
+  },
+  "Roguelike.img/select_chapter/chapter2/reward/1": {
+    "en": "2633349",
+    "zh": "2730004"
+  },
+  "Roguelike.img/artifact/2693114/desc": {
+    "en": "Cloth-decorated Spear",
+    "zh": "绑着布的矛"
+  },
+  "Roguelike.img/skill/41000001/name": {
+    "en": "Shadow Spark",
+    "zh": "钻石星尘"
+  },
+  "Roguelike.img/select_chapter/chapter3/reward/2": {
+    "en": "4036314",
+    "zh": "2633349"
+  },
+  "Roguelike.img/artifact/2693153/h": {
+    "en": "[Effect Details]\\n#x% chance that Attack Power increases by #s% and Critical Rate increases by #v% for #y sec.",
+    "zh": "[详细效果]\\n击中目标时#x%几率#y秒内攻击力增加#s%, 暴击率增加 #v%"
+  },
+  "Roguelike.img/skill/21100003/name": {
+    "en": "Peacemaker",
+    "zh": "圣光普照"
+  },
+  "Roguelike.img/stat/attackSpeed": {
+    "en": "Attack Speed",
+    "zh": "攻击速度"
+  },
+  "Roguelike.img/skill/10000000/name": {
+    "en": "Two-handed Sword Multistrike Lv. 1",
+    "zh": "双手剑连击Lv.1"
+  },
+  "Roguelike.img/skill/11000006/h": {
+    "en": "Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "对#mobCount名敌人以攻击力#attackPower1Rate%的伤害攻击#attackCount次。\\n冷却时间#cooltime秒."
+  },
+  "Roguelike.img/skill/51000001/name": {
+    "en": "Rapid Fire",
+    "zh": "金属风暴"
+  },
+  "Roguelike.img/skill/31000011/h": {
+    "en": "Duration: #time sec., Defense: +#defenseRate%,\\nCooldown: #cooltime sec.",
+    "zh": "#time秒内防御力增加#defenseRate%\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693131/h": {
+    "en": "[Effect Details]\\nCritical Rate increases by #criticalProb%.",
+    "zh": "[详细效果]\\n暴击率增加#criticalProb%"
+  },
+  "Roguelike.img/select_chapter/chapter5/reward/2": {
+    "en": "2635888",
+    "zh": "2049626"
+  },
+  "Roguelike.img/skill/20000000/name": {
+    "en": "Magic Orb Lv. 1",
+    "zh": "魔力球Lv.1"
+  },
+  "Roguelike.img/skill/11000007/name": {
+    "en": "Reign of Destruction",
+    "zh": "剑域"
+  },
+  "Roguelike.img/skill/51000010/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动#attackCount次攻击，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/70000000/desc": {
+    "en": "Increases Attack Power for a short time when landing a critical hit.",
+    "zh": "暴击命中时一定时间内增加攻击力"
+  },
+  "Roguelike.img/artifact/2693123/name": {
+    "en": "Magic Cape",
+    "zh": "魔法披风"
+  },
+  "Roguelike.img/skill/60000004/name": {
+    "en": "Attack Speed Enhancement",
+    "zh": "攻击速度强化"
+  },
+  "Roguelike.img/skill/21000000/desc": {
+    "en": "Throw ice fragments, and create and throw a Frozen Orb that inflicts damage.",
+    "zh": "撒下冰块，生成给周围敌人造成伤害的寒霜爆晶，并向前方投掷出去。"
+  },
+  "Roguelike.img/artifact/2693130/name": {
+    "en": "Lapis Lazuli Brooch",
+    "zh": "青金石胸针"
+  },
+  "Roguelike.img/skill/61000003/desc": {
+    "en": "Greatly increases your Attack Speed for a short time.",
+    "zh": "在一定时间内大幅提高自身攻击速度。"
+  },
+  "Roguelike.img/skill/41000001/desc": {
+    "en": "Throw penetrating Throwing Stars, imbued with the power of darkness. At max range, the stars explode, dealing extra damage to all enemies in range.",
+    "zh": "注入黑暗力量，射出可以穿透敌人的强力飞镖。飞镖会在飞到最大射程距离时或者击中可以攻击的最大敌人数量后爆炸，造成额外大范围伤害。"
+  },
+  "Roguelike.img/skill/60000004/desc": {
+    "en": "Start off with a higher Attack Speed.",
+    "zh": "起初以更快数值的攻击速度开始。"
+  },
+  "Roguelike.img/artifact/2693105/h": {
+    "en": "[Effect Details]\\nAttack Speed increases by #x",
+    "zh": "[详细效果]\\n攻击速度上升#x个阶段"
+  },
+  "Roguelike.img/skill/61100012/desc": {
+    "en": "Dramatically increases Defense and Avoidability for 3 minutes.",
+    "zh": "3分钟内大幅提升防御率和回避率。"
+  },
+  "Roguelike.img/skill/41000000/desc": {
+    "en": "Whip your chain forward, then bring it crashing down. Enemies hit by the 2nd strike are pushed back. Foes struck by the chain are slowed for a short time.",
+    "zh": "造成连续两次攻击，将锁链握成鞭子一般，接着回旋一次,然后向下连续甩击,这种攻击会瞬间扫荡敌人,被击中的敌人会被击退，且被击中后还会被减速."
+  },
+  "Roguelike.img/skill/11000004/desc": {
+    "en": "Spin your spear to attack enemies in front of you.",
+    "zh": "旋转枪身,攻击前方敌人."
+  },
+  "Roguelike.img/artifact/2693156/name": {
+    "en": "Goddess's Mercy",
+    "zh": "女神的慈悲"
+  },
+  "Roguelike.img/skill/60000017/desc": {
+    "en": "Even more altar rewards appear in the preparation stage when you first start.",
+    "zh": "最初开始时，准备关卡中，出现更多的祭坛奖励。"
+  },
+  "Roguelike.img/artifact/2693153/name": {
+    "en": "Pharaoh's Golden Mask",
+    "zh": "法老的金面具"
+  },
+  "Roguelike.img/artifact/2693162/name": {
+    "en": "Steel Hawk Statue",
+    "zh": "铁鹰雕像"
+  },
+  "Roguelike.img/artifact/2693163/h": {
+    "en": "[Effect Details]\\nAttack Speed increases by #x.",
+    "zh": "[详细效果]\\n攻击速度提高#x阶段"
+  },
+  "Roguelike.img/skill/11000003/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit While Moving: #mobCount\\nCooldown: #cooltime sec.",
+    "zh": "用攻击力#attackPower1Rate%的伤害攻击最多#mobCount名敌人并移动\\n冷却时间 #cooltime秒"
+  },
+  "Roguelike.img/systemMessage/EternalForce_Quest_Condition": {
+    "en": "You haven't met the quest requirement(s) to further enhance this skill.",
+    "zh": "尚未满足将该技能进一步强化所需的任务条件。"
+  },
+  "Roguelike.img/skill/51000006/h": {
+    "en": "Damage: #attackPower1Rate% of Attack Power, Max Enemies Hit: #mobCount, Number of Attacks: #attackCount\\nGenerates flames upon charging. Damage: #x%, Max Enemies Hit: #y, Number of Attacks: #z\\nCooldown: #cooltime sec.",
+    "zh": "用攻击力#attackPower1Rate%的伤害攻击最多#mobCount名敌人#attackCount次\\n突进后生成以#x%的伤害攻击最多#y名敌人#z次的火焰\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693108/desc": {
+    "en": "Simple Red Jewel",
+    "zh": "简单加工过的红色宝石"
+  },
+  "Roguelike.img/artifact/2693154/h": {
+    "en": "[Effect Details]\\nDefense decreases by #x%,\\nbut Attack Power increases by #attackPower1Rate%.",
+    "zh": "[详细效果]\\n防御率减少#x%\\n攻击力增加#attackPower1Rate%"
+  },
+  "Roguelike.img/artifact/2693147/name": {
+    "en": "Bowman Gloves",
+    "zh": "弓箭手的手套"
+  },
+  "Roguelike.img/select_chapter/chapter5/reward/4": {
+    "en": "4036314",
+    "zh": "2635888"
+  },
+  "Roguelike.img/skill/70000007/name": {
+    "en": "Pharaoh's Golden Mask",
+    "zh": "法老的金面具"
+  },
+  "Roguelike.img/skill/51000008/desc": {
+    "en": "Deliver a fatal blow like the God of Martial Arts.",
+    "zh": "借助武神之力，调动全身的力量，发动强力必杀攻击。"
+  },
+  "Roguelike.img/skill/31000011/name": {
+    "en": "Water Shield",
+    "zh": "水盾"
+  },
+  "Roguelike.img/artifact/2693105/desc": {
+    "en": "Shiny Damaged Golden Arrowhead",
+    "zh": "打磨面散发光芒的黄金箭镞"
+  },
+  "Roguelike.img/skill/11000009/desc": {
+    "en": "Charge into the air and attack enemies.",
+    "zh": "冲向空中，攻击敌人。"
+  },
+  "Roguelike.img/artifact/2693154/name": {
+    "en": "Moonlight Knife",
+    "zh": "月光刀"
+  },
+  "Roguelike.img/skill/21000009/h": {
+    "en": "Max Enemies Hit and Knocked Back: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount, \\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动 #attackCount次攻击，造成攻击力#attackPower1Rate%的伤害并推开敌人\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/artifact/2693154/desc": {
+    "en": "A large sword with a blue glowing blade.",
+    "zh": "剑刃闪着蓝色光芒的巨剑"
+  },
+  "Roguelike.img/artifact/2693118/h": {
+    "en": "[Effect Details]\\nATT increases by #attackPower1Rate%. Defense increases by #defenseRate%.",
+    "zh": "[详细效果]\\n攻击力增加#attackPower1Rate%，防御率增加 #defenseRate%"
+  },
+  "Roguelike.img/artifact/2693155/name": {
+    "en": "Hippo Hammer",
+    "zh": "河马之锤"
+  },
+  "Roguelike.img/skill/11100000/name": {
+    "en": "Sacrosanctity",
+    "zh": "至圣领域"
+  },
+  "Roguelike.img/artifact/2693150/desc": {
+    "en": "An arrowhead with a red tip.\r\n\r\n#cEquipping more copies of the relic does not stack the effect#.",
+    "zh": "红色的箭镞.\r\n#c相同遗物重复装备时效果仅发动一个#"
+  },
+  "Roguelike.img/skill/51000010/name": {
+    "en": "Spirit Claw",
+    "zh": "鬼斩"
+  },
+  "Roguelike.img/artifact/2693160/name": {
+    "en": "Crystal Pyramid",
+    "zh": "水晶金字塔"
+  },
+  "Roguelike.img/artifact/2693104/h": {
+    "en": "[Effect Details]\\nDefense increases by #defenseRate%",
+    "zh": "[详细效果]\\n防御率增加#defenseRate%"
+  },
+  "Roguelike.img/skill/61100010/desc": {
+    "en": "Dramatically increases Attack Power and Critical Rate for 3 minutes.",
+    "zh": "3分钟内大幅提升攻击力和暴击率。"
+  },
+  "Roguelike.img/skill/11000001/name": {
+    "en": "Dark Impale",
+    "zh": "黑暗穿刺"
+  },
+  "Roguelike.img/skill/21000006/name": {
+    "en": "Ice Strike",
+    "zh": "冰咆哮"
+  },
+  "Roguelike.img/skill/41000010/name": {
+    "en": "Flashbang",
+    "zh": "闪光弹"
+  },
+  "Roguelike.img/skill/31000009/h": {
+    "en": "Max Enemies Pierced: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nDamage increased by #x% additively every time the arrow pierces an enemy.\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动#attackCount次贯穿攻击，造成攻击力#attackPower1Rate%的伤害\\n箭矢每次贯穿敌人，攻击力就会增加#x%，增加的攻击力适用增加幅度总和\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/31000002/desc": {
+    "en": "Summon the seasonal winds from all over the world.",
+    "zh": "召唤出能席卷天地的季候风。"
+  },
+  "Roguelike.img/artifact/2693102/name": {
+    "en": "Papyrus Fragment",
+    "zh": "纸莎草纸片"
+  },
+  "Roguelike.img/skill/60000005/h": {
+    "en": "Upon starting, increases Defense by #defenseRate%",
+    "zh": "开始后防御力增加#defenseRate%"
+  },
+  "Roguelike.img/skill/11000007/desc": {
+    "en": "Summon countless swords across a large area.",
+    "zh": "创造出由无数柄剑形成的专属领域。"
+  },
+  "Roguelike.img/artifact/2693136/h": {
+    "en": "[Effect Details]\\nAttack Speed decreases by #x,\\nbut ATT increases by #y%.",
+    "zh": "[详细效果]\\n攻击速度下降#x阶段\\n攻击力增加#y%"
+  },
+  "Roguelike.img/select_chapter/chapter3/str": {
+    "en": "The pyramid expedition's third gateway leads you to a new abyss.\\nA pit of heat and darkness, which has swallowed the glory -- and the mistakes -- of the past.\\nCan you endure the heat and push forward?",
+    "zh": "金字塔探险的第三道关卡，将你引向了新的深渊。\\n有人的财宝被滚烫的岩浆焚毁，只残留了痕迹。可怕的深渊象征着无法挽回的过去。\\n你必须冲破这片炙热，继续向前。"
+  },
+  "Roguelike.img/skill/21000007/name": {
+    "en": "Spirit of Snow",
+    "zh": "冰雪精灵"
+  },
+  "Roguelike.img/artifact/2693131/name": {
+    "en": "Leopard Dagger",
+    "zh": "猎豹短剑"
+  },
+  "Roguelike.img/toolTip/Skill_Master_Level": {
+    "en": "[Max Level: {}]",
+    "zh": "[最大等级：{}]"
+  },
+  "Roguelike.img/skill/30000002/name": {
+    "en": "Mysterious Arrow Lv. 3",
+    "zh": "神秘弓箭Lv.3"
+  },
+  "Roguelike.img/artifact/2693151/h": {
+    "en": "[Effect Details]\\nDecreases Max HP by #x%, but has a #y% chance to increase Defense by #v% for #s sec upon attacking.",
+    "zh": "[详细效果]\\n最大体力减少#x%, 每次命中目标,按#y% 几率 #s秒内增加防御率#v%"
+  },
+  "Roguelike.img/artifact/2693160/desc": {
+    "en": "A crystal pyramid glistening in rainbow colors.",
+    "zh": "散发着七彩光芒的水晶金字塔"
+  },
+  "Roguelike.img/artifact/2693123/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP, Defense increases by #defenseRate%",
+    "zh": "[详细效果]\\n最大体力增加#maxHP，防御率增加 #defenseRate%"
+  },
+  "Roguelike.img/artifact/2693138/h": {
+    "en": "[Effect Details]\\nSpeed decreases by #x,\\nbut Defense increases by #y%.",
+    "zh": "[详细效果]\\n移动速度下降#x，\\n但防御率增加#y%"
+  },
+  "Roguelike.img/artifact/2693156/desc": {
+    "en": "A golden statue in the form of the goddess Hathor.",
+    "zh": "哈托尔女神的金像"
+  },
+  "Roguelike.img/skill/11000011/name": {
+    "en": "Ruin",
+    "zh": "毁灭之剑"
+  },
+  "Roguelike.img/skill/30000000/desc": {
+    "en": "Imbue a mysterious energy to the bow and fires forward in the form of an arrow. \r\nHold the key down to shoot repeatedly. You can move while shooting, and can also change the direction of your shots by hitting the arrow key twice.",
+    "zh": "在弓上注入神秘气息，并以箭的形态向前方射出去。 \r\n长按按键可持续射击，玩家可在持续射击过程中移动。连按两次方向键可改变射击方向。"
+  },
+  "Roguelike.img/skill/31100005/name": {
+    "en": "Water Shield",
+    "zh": "水盾"
+  },
+  "Roguelike.img/skill/51000007/name": {
+    "en": "Mobile Missile Battery",
+    "zh": "微型导弹箱"
+  },
+  "Roguelike.img/systemMessage/Inventory_Full": {
+    "en": "You cannot have any more relics.",
+    "zh": "无法携带更多的遗物."
+  },
+  "Roguelike.img/skill/60000000/name": {
+    "en": "Max HP Enhancement",
+    "zh": "最大体力强化"
+  },
+  "Roguelike.img/artifact/2693123/desc": {
+    "en": "Purplish Fantastic Cape",
+    "zh": "紫色的梦幻披风"
+  },
+  "Roguelike.img/skill/10000002/h": {
+    "en": "The Slice attack attacks #x1 enemy/enemies with damage equal to #x2% of Attack Power #x3 time(s).\\nAdditional Slice attacks attack #y1 enemy/enemies with damage equal to #y2% of Attack Power #y3 time(s).\\nThe Stab attack attacks #z1 enemy/enemies with damage equal to #z2% #z3 time(s) and pushes them out a short distance.\\nDownward Strikes attack #a1 enemy/enemies with damage equal to #a2% of Attack Power #a3 time(s) and stun them for #a4 sec.",
+    "zh": "斩击对#x1名敌人以攻击力#x2%的伤害攻击#x3次\\n追加斩击对#y1名敌人以攻击力#y2%的伤害攻击#y3次\\n刺击对#z1名敌人以攻击力#z2%的伤害攻击#z3次，短距离击退\\n下劈攻击对#a1名敌人以攻击力#a2%的伤害攻击#a3次，使对方在#a4秒内眩晕"
+  },
+  "Roguelike.img/artifact/2693108/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP.",
+    "zh": "[详细效果]\\n最大体力增加#maxHP"
+  },
+  "Roguelike.img/skill/51000009/h": {
+    "en": "Max Enemies Hit: #mobCount, Damage: #attackPower1Rate% of Attack Power, Number of Attacks: #attackCount\\nCooldown: #cooltime sec.",
+    "zh": "向最多#mobCount名敌人发动#attackCount次攻击，造成攻击力#attackPower1Rate%的伤害\\n冷却时间#cooltime秒"
+  },
+  "Roguelike.img/skill/11000009/name": {
+    "en": "Upward Charge",
+    "zh": "冲天击"
+  },
+  "Roguelike.img/skill/60000012/h": {
+    "en": "Automatically learn Lv. 2 Two-handed Sword Multistrike for Two-handed Sword characters",
+    "zh": "双手剑角色自动习得双手剑连击Lv.2"
+  },
+  "Roguelike.img/skill/60000005/name": {
+    "en": "Defense Enhancement",
+    "zh": "防御率强化"
+  },
+  "Roguelike.img/artifact/2693100/name": {
+    "en": "Ruby Ore",
+    "zh": "红宝石原石"
+  },
+  "Roguelike.img/artifact/2693111/desc": {
+    "en": "Unique Red-jeweled Key",
+    "zh": "装饰着红宝石的特殊钥匙"
+  },
+  "Roguelike.img/artifact/2693116/name": {
+    "en": "Feather",
+    "zh": "羽毛"
+  },
+  "Roguelike.img/skill/10000099/name": {
+    "en": "Back Slash",
+    "zh": "反斜杠"
+  },
+  "Roguelike.img/skill/60000009/name": {
+    "en": "Indomitable Will",
+    "zh": "不屈斗志"
+  },
+  "Roguelike.img/skill/70000005/desc": {
+    "en": "Chance to increase Defense for a short time every time you hit, but Max HP decreases.",
+    "zh": "减少最大体力,但击中目标时会以一定几率,一定时间内增加自身防御率."
+  },
+  "Roguelike.img/toolTip/Etc_ShopDesc": {
+    "en": "<style fontsize=\"15\">Purchase Quantity: </><style fontsize=\"15\" color=\"orange\">{}</>",
+    "zh": "<style fontsize=\"15\">购买数量： </><style fontsize=\"15\" color=\"orange\">{}</>"
+  },
+  "Roguelike.img/artifact/2693156/h": {
+    "en": "[Effect Details]\\nMax HP increases by #maxHP, Critical Rate increases by #criticalProb%",
+    "zh": "[详细效果]\\n最大体力增加#maxHP, 暴击几率增加 #criticalProb%"
+  }
+}

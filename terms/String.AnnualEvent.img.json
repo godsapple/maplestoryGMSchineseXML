@@ -1,0 +1,86 @@
+{
+  "AnnualEvent.img/Skill/1": {
+    "en": "You need Troupe Coin x{} to learn the skill.\\n[Required Troupe Coins: {}]",
+    "zh": "获得技能缺少{}个幻想币。\\n[需要幻想币：{}]"
+  },
+  "AnnualEvent.img/mainEvent/5": {
+    "en": "The event has ended.",
+    "zh": "活動已結束。"
+  },
+  "AnnualEvent.img/Skill/4": {
+    "en": "You haven't completed the prerequisite skill.",
+    "zh": "不修行前置技能。"
+  },
+  "AnnualEvent.img/grade/4": {
+    "en": "Master Designer",
+    "zh": "大师设计师"
+  },
+  "AnnualEvent.img/annual2024/MagicPot/NotEnough": {
+    "en": "You don't have enough medicines.",
+    "zh": "拥有药材数量不足。"
+  },
+  "AnnualEvent.img/annual2023/Candy_Mesasge": {
+    "en": "{} Obtained",
+    "zh": "获得{}"
+  },
+  "AnnualEvent.img/Skill/6": {
+    "en": "This skill will be available after reaching Rank {}\\nstarting {}/{}/{}.",
+    "zh": "达到{}级后，\\n{}年{}月{}日开始可获得该技能。"
+  },
+  "AnnualEvent.img/grade/2": {
+    "en": "Senior Designer",
+    "zh": "高级设计师"
+  },
+  "AnnualEvent.img/Skill/5": {
+    "en": "This skill will be available starting {}/{}/{}.",
+    "zh": "{}年{}月{}日开始可获得该技能。"
+  },
+  "AnnualEvent.img/mainEvent/3": {
+    "en": "You can use this week's ticket from 9/10/2025 to 9/16/2025!",
+    "zh": "本周的票可以使用到 24年 11月13号 ~ 11月19号为止!"
+  },
+  "AnnualEvent.img/Skill/3": {
+    "en": "Only {} and up\\ncan learn this skill.",
+    "zh": "达到{}级后可获得该技能。"
+  },
+  "AnnualEvent.img/grade/3": {
+    "en": "Veteran Designer",
+    "zh": "资深设计师"
+  },
+  "AnnualEvent.img/Skill/0": {
+    "en": "Spend Troupe Coin x{} on {}?",
+    "zh": "是否使用{}幻想币获得{}技能？"
+  },
+  "AnnualEvent.img/grade/1": {
+    "en": "Junior Designer",
+    "zh": "初级设计师"
+  },
+  "AnnualEvent.img/Skill/2": {
+    "en": "This skill is at max level.",
+    "zh": "该技能目前已达到最高级。"
+  },
+  "AnnualEvent.img/mainEvent/4": {
+    "en": "You can use this week's ticket from 9/17/2025 to 9/23/2025!",
+    "zh": "本周的票可以使用到 24年 11月20号 ~ 11月26号为止!"
+  },
+  "AnnualEvent.img/annual2024/MagicPot/NoEmptySlot": {
+    "en": "You can't add any more medicines.",
+    "zh": "该药材无法继续添加。"
+  },
+  "AnnualEvent.img/annual2024/LuckyDraw/ItemGet": {
+    "en": "{} Obtained",
+    "zh": "{}获得"
+  },
+  "AnnualEvent.img/mainEvent/1": {
+    "en": "You can use this week's ticket from 8/27/2025 to 9/2/2025!",
+    "zh": "本周的票可以使用到 24年 10月30号 ~ 11月 5号为止!"
+  },
+  "AnnualEvent.img/grade/0": {
+    "en": "Beginner Designer",
+    "zh": "新手设计师"
+  },
+  "AnnualEvent.img/mainEvent/2": {
+    "en": "You can use this week's ticket from 9/3/2025 to 9/9/2025!",
+    "zh": "本周的票可以使用到 24年 11月6号 ~ 11月12号为止!"
+  }
+}

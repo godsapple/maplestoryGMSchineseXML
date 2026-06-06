@@ -1,0 +1,42 @@
+{
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_InvalidJob": {
+    "en": "Only Kanna characters can convert equipment.",
+    "zh": "仅限神那职业可变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_ExchangeFailed": {
+    "en": "Conversion failed.",
+    "zh": "发放失败"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/AskConfirm_Tradable": {
+    "en": "This equipment is tradable. It will change to <style color=\"red\" fontStyle=\"bold\">untradable</> upon conversion. Are you sure you want to convert it?",
+    "zh": "该装备现在可交换。变换后，将变为<style color=\"red\" fontStyle=\"bold\">无法交换</>状态。确定要变换吗？"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/AskConfirm": {
+    "en": "Are you sure you want to convert the following equipment?\\r\\nConversion Target:<style color=\"orange\" fontStyle=\"bold\">{}</>\\r\\nConversion Results: <style color=\"green\" fontStyle=\"bold\">{}</>\\r\\n<style color=\"red\" fontStyle=\"bold\">* Note: The converted equipment will be changed permanently.</>",
+    "zh": "确定要变换以下装备吗？\\r\\n变换对象：<style color=\"orange\" fontStyle=\"bold\">{}</>\\r\\n变换结果：<style color=\"green\" fontStyle=\"bold\">{}</>\\r\\n<style color=\"red\" fontStyle=\"bold\">※ 注意：变换对象装备将永久消失。</>"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_AlreadyDone": {
+    "en": "A conversion has already occurred.",
+    "zh": "已进行变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_OnlyInventory": {
+    "en": "Equipped weapons cannot be converted.",
+    "zh": "解除装备后可变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_Protected": {
+    "en": "Locked items cannot be converted.",
+    "zh": "锁定状态的道具无法变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_CantReplaceEquip": {
+    "en": "This equipment cannot be converted.",
+    "zh": "该装备无法变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceFailed_IsNotKannaEquip": {
+    "en": "Only Spirit Walker Fans can be converted.",
+    "zh": "仅限阴阳扇武器可变换。"
+  },
+  "StringPoolWz2.img/Kanna/EquipReplacement/ReplaceSuccess": {
+    "en": "Equipment conversion successful!",
+    "zh": "装备变换成功。"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "AbyssExpedition.img/toolTip/MovementSpeed": {
+    "en": "Speed: +{}",
+    "zh": "移动速度：+ {}"
+  },
+  "AbyssExpedition.img/popupMessage/DeleteItem_Fail1": {
+    "en": "Please remove after unequipping.",
+    "zh": "请在解除装备后删除。"
+  },
+  "AbyssExpedition.img/attackSpeed/7": {
+    "en": "Slightly Slow",
+    "zh": "3段"
+  },
+  "AbyssExpedition.img/attackSpeed/12": {
+    "en": "Slowest",
+    "zh": "-2段"
+  },
+  "AbyssExpedition.img/popupMessage/confirmExcludeMercenary": {
+    "en": "Do you want to exclude {} from the expedition?",
+    "zh": "要将{}排除在远征队之外吗？"
+  },
+  "AbyssExpedition.img/popupMessage/mercenaryChangeLimit": {
+    "en": "You can't change an Expedition ally while battling within the Abyss.",
+    "zh": "深渊内无法变更出战中的远征队队员。"
+  },
+  "AbyssExpedition.img/attackSpeed/8": {
+    "en": "Slow",
+    "zh": "2段"
+  },
+  "AbyssExpedition.img/attackSpeed/3": {
+    "en": "Fast +",
+    "zh": "7段"
+  },
+  "AbyssExpedition.img/areaWarningMessage/boss2": {
+    "en": "Abyss Dark Master Birk is about cast an AoE skill.",
+    "zh": "深渊沙漠巨人即将发动致命的范围攻击。"
+  },
+  "AbyssExpedition.img/notice/giveitem_InvenCheck": {
+    "en": "You cannot add items because the Expedition Inventory is full. Please empty at least one slot and try again.",
+    "zh": "远征队背包已经装满，无法添加道具了。请将背包清理出1个以上空格，然后再次使用。"
+  },
+  "AbyssExpedition.img/attackSpeed/6": {
+    "en": "Normal",
+    "zh": "4段"
+  },
+  "AbyssExpedition.img/toolTip/Damage": {
+    "en": "Attack Power: +{}",
+    "zh": "攻击力：+ {}"
+  },
+  "AbyssExpedition.img/attackSpeed/11": {
+    "en": "Very Slow +",
+    "zh": "-1段"
+  },
+  "AbyssExpedition.img/popupMessage/DeleteItem_Fail2": {
+    "en": "Failed to remove the item. Please try again later.",
+    "zh": "删除道具失败。请稍后再试。"
+  },
+  "AbyssExpedition.img/attackSpeed/5": {
+    "en": "Slightly Fast",
+    "zh": "5段"
+  },
+  "AbyssExpedition.img/toolTip/EquipType": {
+    "en": "[Equipment Type: {}]",
+    "zh": "[装备分类：{}]"
+  },
+  "AbyssExpedition.img/attackSpeed/2": {
+    "en": "Very Fast",
+    "zh": "8段"
+  },
+  "AbyssExpedition.img/areaWarningMessage/boss1": {
+    "en": "Abyss Master Birk is about to cast an AoE skill.",
+    "zh": "深渊沙漠巨人即将发动致命的范围攻击。"
+  },
+  "AbyssExpedition.img/attackSpeed/4": {
+    "en": "Fast",
+    "zh": "6段"
+  },
+  "AbyssExpedition.img/toolTip/Skill_Master_Level": {
+    "en": "[Max Level: {}]",
+    "zh": "[最高等级：{}]"
+  },
+  "AbyssExpedition.img/toolTip/MercenaryPlayTime": {
+    "en": "{} / {} min",
+    "zh": "{} / {}分"
+  },
+  "AbyssExpedition.img/popupMessage/noticeMercenarySlotIsFull": {
+    "en": "You can no longer add expedition allies. Please try again after removing another ally from battle.",
+    "zh": "无法添加远征队队员。请删除正在作战的队员后重新添加。"
+  },
+  "AbyssExpedition.img/toolTip/Install_Job": {
+    "en": "[Equippable Job: {}]",
+    "zh": "[可装备职业：{}]"
+  },
+  "AbyssExpedition.img/notice/giveitem_Failed": {
+    "en": "You can't add the item right now. Please try again later.",
+    "zh": "当前无法添加道具。请稍后再试。"
+  },
+  "AbyssExpedition.img/areaWarningMessage/boss4": {
+    "en": "Abyss Dark Master Harp is about to cast an AoE skill.",
+    "zh": "深渊沙漠巨人即将发动致命的范围攻击。"
+  },
+  "AbyssExpedition.img/areaWarningMessage/boss5": {
+    "en": "Abyss Master Hoblin is about to cast an AoE skill.",
+    "zh": "深渊沙漠巨人即将发动致命的范围攻击。"
+  },
+  "AbyssExpedition.img/toolTip/Ownership": {
+    "en": "[Equipped: {}]",
+    "zh": "[佩戴者：{}]"
+  },
+  "AbyssExpedition.img/areaWarningMessage/boss3": {
+    "en": "Abyss Master Harp is about to cast an AoE skill.",
+    "zh": "深渊沙漠巨人即将发动致命的范围攻击。"
+  },
+  "AbyssExpedition.img/toolTip/MercenaryTooltip": {
+    "en": "Name: {} \\nJob: {} \\nAttack Power: {} \\nAttack Speed: {} \\nSpeed: {}",
+    "zh": "名字 : {} \\n职业 : {} \\n攻击力 : {} \\n攻击速度 : {} \\n移动速度 : {}"
+  },
+  "AbyssExpedition.img/toolTip/All_Job": {
+    "en": "All Jobs",
+    "zh": "全职业"
+  },
+  "AbyssExpedition.img/popupMessage/confirmDeleteItem": {
+    "en": "This item cannot be recovered once it has been discarded. Do you still wish to discard it?",
+    "zh": "丢弃该道具后将无法回收。确认丢弃吗？"
+  },
+  "AbyssExpedition.img/attackSpeed/0": {
+    "en": "Fastest",
+    "zh": "10段"
+  },
+  "AbyssExpedition.img/popupMessage/lockedSkillSlot": {
+    "en": "You can't equip that skill yet. Please unlock the skill slot by leveling up the ally.",
+    "zh": "目前还无法装备技能。请升级队员等级，解锁技能栏。"
+  },
+  "AbyssExpedition.img/toolTip/AttackSpeed": {
+    "en": "Attack Speed: +{}",
+    "zh": "攻击速度：+ {}段"
+  },
+  "AbyssExpedition.img/attackSpeed/10": {
+    "en": "Very Slow",
+    "zh": "0段"
+  },
+  "AbyssExpedition.img/notice/giveitem_Success": {
+    "en": "You added an item to the Expedition Inventory.",
+    "zh": "已将道具放入远征队背包。"
+  },
+  "AbyssExpedition.img/attackSpeed/9": {
+    "en": "Slow +",
+    "zh": "1段"
+  },
+  "AbyssExpedition.img/attackSpeed/1": {
+    "en": "Very Fast +",
+    "zh": "9段"
+  },
+  "AbyssExpedition.img/toolTip/Install_Slot": {
+    "en": "[Equippable Slot: {}]",
+    "zh": "[可装备栏位：{}栏]"
+  },
+  "AbyssExpedition.img/toolTip/Skill_Current_Level": {
+    "en": "[Current Level: {}]",
+    "zh": "[当前等级：{}]"
+  },
+  "AbyssExpedition.img/popupMessage/confirmUninstallAllItem": {
+    "en": "Do you want to unequip all the equipment and skills on the mercenary?",
+    "zh": "要解除佣兵所有穿戴的装备和技能吗？"
+  },
+  "AbyssExpedition.img/notice/CommandRankLevel": {
+    "en": "{} (Expedition Level: {})",
+    "zh": "{}"
+  }
+}

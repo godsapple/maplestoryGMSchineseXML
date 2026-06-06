@@ -1,0 +1,50 @@
+{
+  "MobSkill.img/249/2/desc": {
+    "en": "The Transcendent of Light's authority over the power of destruction brings about this curse. Your final damage count increases, but you also receive more damage from hits, and you cannot use consumables. You'll receive a large penalty if you're afflicted by both the Creative Curse and the Destructive Curse at the same time.",
+    "zh": "光明超越者的权能中，因破坏之力而产生的诅咒。最终伤害增加的同时，受到的伤害增加，且无法使用消耗品。如果一次性受到创造和破坏之诅咒，将遭到严重惩罚。"
+  },
+  "MobSkill.img/123/147/desc": {
+    "en": "アウフヘーベンは足止め攻撃を受けたりするたびに\r\nプレイヤーを行動不可にします。",
+    "zh": "欧啦啦每次受到束缚攻击时，使玩家陷入无法行动状态。"
+  },
+  "MobSkill.img/270/10/name": {
+    "en": "Power of Life",
+    "zh": "生命力量"
+  },
+  "MobSkill.img/270/2/name": {
+    "en": "Antithesis",
+    "zh": "反命题"
+  },
+  "MobSkill.img/270/1/desc": {
+    "en": "You have been declared part of the existing world. If you want to survive when Aufheben accelerates the destruction of the world, you have to pair yourself with your opposite.",
+    "zh": "你被宣称为世界的一部分，是构成原有世界的存在。想在欧啦啦加速世界破灭的时候生存下来，就需要和相反的存在组成一对。"
+  },
+  "MobSkill.img/249/1/desc": {
+    "en": "The Transcendent of Light's authority over the power of creation brings about this curse. You will slowly recover HP, but there is a reduction to your final damage count. Flames erupt around you periodically, dealing damage. You'll receive a large penalty if you're afflicted by both the Creative Curse and the Destructive Curse at the same time.",
+    "zh": "光明超越者的权能中，因创造之力而产生的诅咒。虽然血量会慢慢恢复，但最终伤害减少，每隔一定时间在周围创造出火焰，给敌人造成伤害。如果一次性受到创造和破坏之诅咒，将遭到严重惩罚。"
+  },
+  "MobSkill.img/270/1/name": {
+    "en": "Thesis",
+    "zh": "命题"
+  },
+  "MobSkill.img/270/2/desc": {
+    "en": "You have been declared an intruder in the existing world. If you want to survive when Aufheben accelerates the destruction of the world, you have to pair yourself with your opposite.",
+    "zh": "你被宣称为入侵原有世界的存在，是通往新世界的破格存在。想在欧啦啦加速世界破灭的时候生存下来，就需要和相反的存在组成一对。"
+  },
+  "MobSkill.img/123/147/name": {
+    "en": "逆襲",
+    "zh": "逆袭"
+  },
+  "MobSkill.img/270/10/desc": {
+    "en": "You are struck by the energy of the erupting world. When Aufheben covers the sky with light, you can mitigate the damage by 5% per stack.",
+    "zh": "你被喷发的世界能量击中。当欧啦啦的力量笼罩天空时，每叠加1层可减少5%的伤害。"
+  },
+  "MobSkill.img/249/2/name": {
+    "en": "Destructive Curse",
+    "zh": "破坏之诅咒"
+  },
+  "MobSkill.img/249/1/name": {
+    "en": "Creative Curse",
+    "zh": "创造之诅咒"
+  }
+}

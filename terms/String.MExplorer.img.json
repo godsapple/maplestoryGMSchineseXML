@@ -1,0 +1,814 @@
+{
+  "MExplorer.img/skill/4006/h": {
+    "en": "When you start, max Fullness is increased by {maxSatiety:g}",
+    "zh": "开始后，饱腹感最大值增加{maxSatiety:g}"
+  },
+  "MExplorer.img/skill/2026/desc": {
+    "en": "A useful weapon given as part of your supplies. \\r\\n - Level 1: Special Iron Sword given upon entry\\r\\n\\r\\n #c* Required Trait: High Quality Attack Power Potion Level 1 or higher, Danger Escape Level 5 or higher",
+    "zh": "将发放不错的武器作为补给。\\r\\n - 1级：入场时发放特制铁剑\\r\\n\\r\\n #c※所需特性：高级攻击力药水1级以上, 逃离危机 5级以上"
+  },
+  "MExplorer.img/skill/2028/h": {
+    "en": "Attack Power is increased by {attackPower:g}",
+    "zh": "增加攻击 {attackPower:g}"
+  },
+  "MExplorer.img/skill/3005/name": {
+    "en": "Airplane",
+    "zh": "飞机"
+  },
+  "MExplorer.img/skill/4014/name": {
+    "en": "Exploration Designer",
+    "zh": "探险设计者"
+  },
+  "MExplorer.img/notice/NotEnoughSpace": {
+    "en": "There is not enough space to install. Please try again elsewhere.",
+    "zh": "设置空间太小。请换个位置试试。"
+  },
+  "MExplorer.img/skill/2027/desc": {
+    "en": "Blessed by the energy of sturdy earth, HP increases.",
+    "zh": "借助毫不动摇的坚实大地气息的庇护，增加体力。"
+  },
+  "MExplorer.img/skill/4010/name": {
+    "en": "Survival Architect",
+    "zh": "生存型建筑家"
+  },
+  "MExplorer.img/skill/2010/desc": {
+    "en": "Grants a chance to obtain more resources when harvesting.",
+    "zh": "有一定概率在采集时额外获得资源。"
+  },
+  "MExplorer.img/tooltip/masterLevel": {
+    "en": "[Master Level: {}]",
+    "zh": "[最高等级：{}]"
+  },
+  "MExplorer.img/skill/4007/name": {
+    "en": "Max Acting power enhancement",
+    "zh": "强化最大行动力"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward/3": {
+    "en": "2634440",
+    "zh": "4036314"
+  },
+  "MExplorer.img/interact/TooFar": {
+    "en": "You are too far away.",
+    "zh": "距离太远。"
+  },
+  "MExplorer.img/skill/2028/desc": {
+    "en": "Blessed by the energy of seething earth, Attack Power increases.",
+    "zh": "借助如热血般沸腾的大地气息的庇护，增加攻击力。"
+  },
+  "MExplorer.img/skill/4001/name": {
+    "en": "Tower Attack Power enhancement",
+    "zh": "强化塔攻击力"
+  },
+  "MExplorer.img/skill/4014/h": {
+    "en": "- Level 1: <Bonfire x1> is given \\r\\n - Level 2: <Bonfire x1, Palm Tent x1> are given \\r\\n - Level 3: <Bonfire x1, Palm Tent x1, Wooden Box x1> are given",
+    "zh": "- 1级 : 发放<篝火1个>\\r\\n- 2级 : 发放<篝火1个, 椰子帐篷1个> \\r\\n- 3级 :发放 <篝火1个, 椰子帐篷 1个, 木箱1个>"
+  },
+  "MExplorer.img/skill/2024/h": {
+    "en": "Attack Power +#padX",
+    "zh": "攻击力增加#padX"
+  },
+  "MExplorer.img/skill/4004/h": {
+    "en": "Damage dealt at night is increased by {attackPowerNight:g}",
+    "zh": "夜晚造成的攻击力增加{attackPowerNight:g}"
+  },
+  "MExplorer.img/skill/4002/desc": {
+    "en": "You'll start with a higher Defense.",
+    "zh": "以更高数值的防御力开始。"
+  },
+  "MExplorer.img/skill/2037/name": {
+    "en": "Gentle breeze",
+    "zh": "凉风"
+  },
+  "MExplorer.img/skill/3004/desc": {
+    "en": "You can fly with this pair of Magic Wings. \\r\\n#c - Enables the Flying Skill\\r\\n - Max Mount Duration: 180 seconds",
+    "zh": "乘坐魔法翅膀飞跃天际、\\r\\n#c - 可使用飞行技能 \\r\\n - 最多可乘坐180秒"
+  },
+  "MExplorer.img/skill/2010/name": {
+    "en": "Resource Gatherer",
+    "zh": "资源收藏家"
+  },
+  "MExplorer.img/skill/4002/h": {
+    "en": "When you start, Defense is increased by {defensePower:g}%",
+    "zh": "开始后，防御率增加{defensePower:g}%"
+  },
+  "MExplorer.img/skill/2002/name": {
+    "en": "Max Acting Power Increase",
+    "zh": "增加行动力上限"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward_reboot/2": {
+    "en": "2048758",
+    "zh": "2049626"
+  },
+  "MExplorer.img/skill/2034/name": {
+    "en": "Squall",
+    "zh": "狂风"
+  },
+  "MExplorer.img/tooltip/UnabletoCook": {
+    "en": "Please try again near a bonfire or a countertop after putting in at least 1 ingredient.",
+    "zh": "料理材料放置1个以上后，在篝火或者烹饪台附近再次尝试吧."
+  },
+  "MExplorer.img/skill/2018/name": {
+    "en": "Swift Hands",
+    "zh": "快手"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward_reboot/3": {
+    "en": "2634440",
+    "zh": "4036314"
+  },
+  "MExplorer.img/skill/2006/name": {
+    "en": "Danger Escape",
+    "zh": "逃离危机"
+  },
+  "MExplorer.img/skill/4012/desc": {
+    "en": "When entering, you'll start with a pretty useful weapon equipped.",
+    "zh": "以装备着相当有用的武器的状态下开始探险."
+  },
+  "MExplorer.img/skill/2041/name": {
+    "en": "Protection of Abundant Earth",
+    "zh": "丰饶大地之庇护"
+  },
+  "MExplorer.img/skill/2012/h": {
+    "en": "Durability decrease rate on harvesting -#noGatherCostR%",
+    "zh": "采集时耐久度消耗率减少#noGatherCostR%"
+  },
+  "MExplorer.img/skill/2009/desc": {
+    "en": "Increases your harvesting speed.",
+    "zh": "加快采集资源的速度。"
+  },
+  "MExplorer.img/skill/4003/desc": {
+    "en": "You'll start with a higher Attack Speed.",
+    "zh": "以进一步上升的攻击速度开始。"
+  },
+  "MExplorer.img/skill/4009/name": {
+    "en": "Jump enhancement",
+    "zh": "强化跳跃力"
+  },
+  "MExplorer.img/select_chapter/chapter3/reward/2": {
+    "en": "2048766",
+    "zh": "2614083"
+  },
+  "MExplorer.img/select_chapter/chapter1/str": {
+    "en": "There are countless rumors and stories tangled in The Misty Island.\r\nThere's a large ruin in the center.\r\nWhat is the identity of the center ruin that appeared.\r\nLet's pursue the whereabouts of the hidden truth and uncover the truth that has come to the island.",
+    "zh": "关于迷雾岛的无数传闻和故事。\r\n其中心坐落着巨大的遗迹。\r\n不知从何时开始出现在这里的中央遗迹到底是什么呢。\r\n让我们追查隐藏的真相，揭开岛上的真相吧。"
+  },
+  "MExplorer.img/skill/2003/h": {
+    "en": "Max HP +#maxHPX",
+    "zh": "体力最大值增加#maxHPX点"
+  },
+  "MExplorer.img/skill/2021/name": {
+    "en": "Nocturnal Enhancement",
+    "zh": "强化夜行性"
+  },
+  "MExplorer.img/skill/2021/desc": {
+    "en": "Attack Power increases at night.",
+    "zh": "到了晚上会增加攻击力。"
+  },
+  "MExplorer.img/skill/4010/h": {
+    "en": "- Stage 1: <Stone Axe, Stone Pickax> are given \\r\\n- Stage 2: <Survival Worktable, Stone Axe, Stone Pickax> are given \\r\\n- Stage 3: <Industrial Worktable, Steel Axe, Steel Pickax> are given",
+    "zh": "- 1级：发放<石斧，石镐>\\r\\n- 2级：发放<生存工作台，石斧，石镐>\\r\\n- 3级：发放<产业工作台，铁斧，铁镐>"
+  },
+  "MExplorer.img/skill/4001/desc": {
+    "en": "Can be placed by further enhancing the Attack Power of the tower to be installed.",
+    "zh": "设置的塔的攻击力可以进一步强化配置。"
+  },
+  "MExplorer.img/skill/2013/name": {
+    "en": "Thrifty Carpenter",
+    "zh": "节省木材"
+  },
+  "MExplorer.img/notice/BagInBagForbidden": {
+    "en": "You cannot put bags inside another bag.",
+    "zh": "无法将其他背包放入背包。"
+  },
+  "MExplorer.img/skill/2002/desc": {
+    "en": "Permanently increases your max Acting Power.",
+    "zh": "行动力最大值永久增加。"
+  },
+  "MExplorer.img/skill/2022/desc": {
+    "en": "Weapons last longer.",
+    "zh": "可以更持久地使用武器。"
+  },
+  "MExplorer.img/skill/2005/h": {
+    "en": "Defense +#pdrate%",
+    "zh": "防御率增加#pdrate%"
+  },
+  "MExplorer.img/skill/2033/desc": {
+    "en": "The bright light helps you get over the fear, increasing Attack Power and Defense.",
+    "zh": "明亮的光驱散了恐惧，攻击力和防御力提升。"
+  },
+  "MExplorer.img/skill/2029/name": {
+    "en": "Protection of Abundant Earth",
+    "zh": "丰饶大地之庇护"
+  },
+  "MExplorer.img/skill/4000/desc": {
+    "en": "You'll start with a higher Attack Power.",
+    "zh": "以更高数值的攻击力开始。"
+  },
+  "MExplorer.img/skill/4009/desc": {
+    "en": "You'll start with higher Jump.",
+    "zh": "以更高的跳跃力开始。"
+  },
+  "MExplorer.img/skill/2032/name": {
+    "en": "Comfort",
+    "zh": "舒畅"
+  },
+  "MExplorer.img/select_chapter/endless/str": {
+    "en": "Protecting the ruins was successful, but it is said that the Misty Island is still surrounded in mystery. Let's clean up the remaining remnants and investigate the island. Thus, our exploration will continue...",
+    "zh": "虽然成功守护了遗迹，\r\n迷雾岛上仍然笼罩着神秘。\r\n扫荡残党，调查岛屿。\r\n我们的探险将继续进行……"
+  },
+  "MExplorer.img/skill/2011/desc": {
+    "en": "Grants a chance to find additional loot when defeating enemies.",
+    "zh": "有一定概率在消灭怪物时额外获得战利品。"
+  },
+  "MExplorer.img/skill/2024/desc": {
+    "en": "Increases Basic Attack Power. \\r\\n\\r\\n #c* Required Trait: Swift Hands Level 3 or higher",
+    "zh": "基础攻击力增加。\\r\\n\\r\\n #c※所需特性：快手3级以上"
+  },
+  "MExplorer.img/skill/2004/name": {
+    "en": "Weather Adaptation Boost",
+    "zh": "强化天气适应力"
+  },
+  "MExplorer.img/skill/4015/name": {
+    "en": "Harvesting Power enhancement",
+    "zh": "强化采集力"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward/3": {
+    "en": "2634439",
+    "zh": "4036314"
+  },
+  "MExplorer.img/skill/2011/name": {
+    "en": "Loot Collector",
+    "zh": "战利品收藏家"
+  },
+  "MExplorer.img/skill/2005/name": {
+    "en": "Tough Lifeline",
+    "zh": "坚韧的生命力"
+  },
+  "MExplorer.img/skill/2014/h": {
+    "en": "Stone consumption -#reduceStoneCountR%",
+    "zh": "石头消耗量减少#reduceStoneCountR%"
+  },
+  "MExplorer.img/skill/2025/desc": {
+    "en": "You can make a further improved Attack Power potions. \\r\\n - Stage 1: Attack Power Explosion Potion recipe added\\r\\n\\r\\n #c* Required Trait: Appropriate Potion Consumption Level 10 or higher",
+    "zh": "可以制作出进一步强化的攻击力药水。\\r\\n - 1阶：增加攻击力爆发药水配方\\r\\n\\r\\n #c※所需特性：服用正确药水10级以上"
+  },
+  "MExplorer.img/skill/2002/h": {
+    "en": "Max Acting Power +#maxStaminaX",
+    "zh": "行动力最大值增加#maxStaminaX点"
+  },
+  "MExplorer.img/skill/2019/desc": {
+    "en": "Increases your Movement Speed.",
+    "zh": "提升移动速度"
+  },
+  "MExplorer.img/skill/2041/desc": {
+    "en": "Blessed by the abundant earth, Fullness increases.",
+    "zh": "借助毫无保留施与恩赐的大地气息的庇护，增加饱腹感。"
+  },
+  "MExplorer.img/skill/4004/desc": {
+    "en": "Attack Power increases at night.",
+    "zh": "夜晚时增加攻击力。"
+  },
+  "MExplorer.img/skill/2016/desc": {
+    "en": "You can make potions that repair durability of a weapon or a tool. \\r\\n - Level 1: Whetstone recipe added\\r\\n\\r\\n #c* Required Trait: Master of Harvesting Level 15 or higher",
+    "zh": "可以制作用来修复工具和武器耐久度的药水. \\r\\n - 1级：添加磨刀石配方\\r\\n\\r\\n #c※所需特性：采集达人15级以上"
+  },
+  "MExplorer.img/skill/2036/name": {
+    "en": "Fog",
+    "zh": "迷雾"
+  },
+  "MExplorer.img/skill/2003/name": {
+    "en": "Max HP Increase",
+    "zh": "增加体力上限"
+  },
+  "MExplorer.img/skill/2020/h": {
+    "en": "Acting Power Recovery Items recover #recoveryStaminaR% more Acting Power.",
+    "zh": "使用行动力恢复道具时追加恢复行动力#recoveryStaminaR%"
+  },
+  "MExplorer.img/skill/2001/name": {
+    "en": "Max Fullness Increase",
+    "zh": "增加饱腹感上限"
+  },
+  "MExplorer.img/skill/2004/desc": {
+    "en": "Reduces the Heat Wave and Squall's effect on your Fullness and Acting Power.",
+    "zh": "稍微解决了一些因炎热和狂风而更快消磨饱腹感和行动力的问题。"
+  },
+  "MExplorer.img/skill/2014/name": {
+    "en": "Thrifty Mason",
+    "zh": "节省石材"
+  },
+  "MExplorer.img/notice/UnabletoPlace": {
+    "en": "You cannot install underwater. Please try again elsewhere.",
+    "zh": "无法设置在水中。请换个位置试试。"
+  },
+  "MExplorer.img/select_chapter/chapter3/str": {
+    "en": "There is only one way to protect the island. It's no longer possible to avoid a head-on confrontation with the Goblins. We must stop them before they go into a state of frenzy.\r\nWhat is the final battle the expedition will face, and the fate of The Misty Island...?",
+    "zh": "守护岛屿的方法只有一个，\r\n现在无法避免与哥布林势力正面对决。\r\n在他们进一步暴走之前，必须阻止他们。\r\n探险队将要迎接的最后决战，还有雾岛的命运究竟会如何呢……？"
+  },
+  "MExplorer.img/skill/2038/desc": {
+    "en": "There is no way to swim safely in the pitch-black darkness!\\r\\n\\r\\nLife Force and Acting Power drain quickly.",
+    "zh": "因为漆黑的环境,无法安全的游泳!\\r\\n\\r\\n生命力和行动力快速减少."
+  },
+  "MExplorer.img/skill/4008/h": {
+    "en": "When you start, Speed is increased by {speed:g}",
+    "zh": "开始后，移动速度增加{speed:g}"
+  },
+  "MExplorer.img/skill/2017/desc": {
+    "en": "A Survival Worktable given as part of your supplies. \\r\\n - Level 1: Survival Worktable given upon entry\\r\\n\\r\\n #c* Required Trait: Survival Architect Level 3 or higher, Innate Talent Level 10 or higher",
+    "zh": "发放生存工作台作为补给. \\r\\n - 1级：入场时发放生存工作台\\r\\n\\r\\n #c※所需特性：修复耐久度1级以上, 天赋异禀 10级以上"
+  },
+  "MExplorer.img/skill/2024/name": {
+    "en": "Innate Talent",
+    "zh": "天赋异禀"
+  },
+  "MExplorer.img/select_chapter/chapter3/reward_reboot/1": {
+    "en": "2634345",
+    "zh": "2633625"
+  },
+  "MExplorer.img/skill/2012/name": {
+    "en": "Clever Harvesting",
+    "zh": "机智采集活动"
+  },
+  "MExplorer.img/tooltip/currentLevel": {
+    "en": "[Current Level: {}]",
+    "zh": "[当前等级：{}]"
+  },
+  "MExplorer.img/skill/2023/name": {
+    "en": "Combative Instinct",
+    "zh": "战斗本能"
+  },
+  "MExplorer.img/skill/2033/name": {
+    "en": "Getting over the Fear",
+    "zh": "克服恐惧"
+  },
+  "MExplorer.img/skill/3004/h": {
+    "en": "Speed 160%, Jump 140%, Soaring",
+    "zh": "移动速度160%、跳跃力140%、飞行"
+  },
+  "MExplorer.img/select_chapter/chapter3/reward_reboot/2": {
+    "en": "2048766",
+    "zh": "2614083"
+  },
+  "MExplorer.img/skill/2001/desc": {
+    "en": "Permanently increases your max Fullness. It does not increase your stomach size.",
+    "zh": "饱腹感最大值永久增加，胃不会变大。"
+  },
+  "MExplorer.img/skill/4006/name": {
+    "en": "Max Fullness enhancement",
+    "zh": "强化最大饱腹感"
+  },
+  "MExplorer.img/skill/2019/h": {
+    "en": "Speed: +#speed",
+    "zh": "移动速度增加#speed"
+  },
+  "MExplorer.img/skill/2027/h": {
+    "en": "Max Life Force is increased by {maxHP:g}",
+    "zh": "增加最大生命力 {maxHP:g}"
+  },
+  "MExplorer.img/skill/2038/name": {
+    "en": "Swimming in the Dark",
+    "zh": "黑暗中游泳"
+  },
+  "MExplorer.img/skill/2029/desc": {
+    "en": "Blessed by the abundance of the earth, Fullness increases.",
+    "zh": "借助毫无保留施与恩赐的大地气息的庇护，增加饱腹感。"
+  },
+  "MExplorer.img/skill/2029/h": {
+    "en": "Max Fullness is increased by {maxSatiety:g}",
+    "zh": "增加最大饱腹感 {maxSatiety:g}"
+  },
+  "MExplorer.img/skill/4001/h": {
+    "en": "When you start, Attack Power of the tower is increased by {towerAttack:g}%",
+    "zh": "开始后，塔攻击力增加{towerAttack:g}%"
+  },
+  "MExplorer.img/skill/2046/desc": {
+    "en": "Not affected by the penalty of Fullness and Acting Power due to heat and shower.",
+    "zh": "将不受酷暑和暴雨导致的行动力和饱腹感减益效果."
+  },
+  "MExplorer.img/skill/4005/desc": {
+    "en": "You'll start with a higher HP.",
+    "zh": "以更高数值的体力开始。"
+  },
+  "MExplorer.img/skill/4003/h": {
+    "en": "When you start, Attack Speed is increased by {x:g} stage",
+    "zh": "开始后，攻击速度上升{x:g}阶段"
+  },
+  "MExplorer.img/popupMessage/NoItemsToRepair": {
+    "en": "There is no weapon or tool for repairs.",
+    "zh": "没有可修理的武器或者道具."
+  },
+  "MExplorer.img/skill/2032/desc": {
+    "en": "You are full and feeling strong. You continuously recover HP over time.",
+    "zh": "肚子饱饱，力量充沛的状态。体力持续恢复。"
+  },
+  "MExplorer.img/skill/2005/desc": {
+    "en": "Grants you a Protective Shield when your HP is 10% or lower.",
+    "zh": "当体力降到10%以下时形成保护罩。"
+  },
+  "MExplorer.img/skill/4013/desc": {
+    "en": "When entering, you'll start with armor equipped that can protect your body.",
+    "zh": "以装备着能保护身体的防具的状态下开始探险."
+  },
+  "MExplorer.img/skill/2037/desc": {
+    "en": "A nice breeze surrounds you. You use less Acting Power and Fullness drains more slowly.",
+    "zh": "凉爽的风包围着身体。行动力消耗减少，也更不容易感觉饥饿。"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward_reboot/0": {
+    "en": "2711021",
+    "zh": "2730004"
+  },
+  "MExplorer.img/skill/2031/name": {
+    "en": "Exhausted",
+    "zh": "虚脱"
+  },
+  "MExplorer.img/select_chapter/chapter3/reward/0": {
+    "en": "2711021",
+    "zh": "2048759"
+  },
+  "MExplorer.img/skill/2012/desc": {
+    "en": "Harvesting tools last longer.",
+    "zh": "采集工具可以用得更久。"
+  },
+  "MExplorer.img/skill/3005/desc": {
+    "en": "You can fly through the air quickly aboard this airplane. \\r\\n#c - Enables the Flying Skill\\r\\n - Max Mount Duration: 300 seconds",
+    "zh": "乘坐飞机快速飞行. \\r\\n#c - 可使用飞行技能 \\r\\n - 最多可乘坐300秒"
+  },
+  "MExplorer.img/skill/2026/name": {
+    "en": "Combative Move",
+    "zh": "战斗行动"
+  },
+  "MExplorer.img/skill/2035/desc": {
+    "en": "A heat wave emerges. You feel tired faster, and you feel more hungry.",
+    "zh": "炎热光临岛屿。炎热的天气让人更易疲惫和饥饿。"
+  },
+  "MExplorer.img/skill/3004/name": {
+    "en": "Magic Wings",
+    "zh": "魔法翅膀"
+  },
+  "MExplorer.img/select_chapter/chapter2/str": {
+    "en": "Goblins and Lizardmen swarm to claim the Lava Stone. Their greed has brought upon an anomaly on the island. Why are they trying to conquer Lava Stone so much? \r\nWe need to find a way to solve this situation as soon as possible.",
+    "zh": "为了占有熔岩石而袭来的哥布林和蜥蜴人。\r\n这些人的贪欲引发了岛上的异常征兆。\r\n他们到底为什么要这样争夺熔岩石呢。\r\n必须快点找到解决此状况的方法。"
+  },
+  "MExplorer.img/skill/2011/h": {
+    "en": "Chance to find additional loot +#extraMobDropR%",
+    "zh": "战利品额外获得率增加#extraMobDropR%"
+  },
+  "MExplorer.img/skill/4011/h": {
+    "en": "- Level 1: <Energy Bar x1, Hardtack x1> are given \\r\\n - Level 2: <Energy Bar x1, Hardtack x1, Canned Food x1> are given \\r\\n - Level 3: <Energy Bar x1, Hardtack x1, Canned Food x1, Chocolate x1> are given",
+    "zh": "- 1级：发放<1个能量棒，1个干粮>\\r\\n- 2级：发放<1个能量棒，2个干粮，1个罐头>\\r\\n- 3级：\\n发放<1个能量棒，1个干粮，1个罐头，巧克力1个>"
+  },
+  "MExplorer.img/skill/2023/h": {
+    "en": "Chance to recover HP +#HPAbsorbProb%",
+    "zh": "体力恢复率提升#HPAbsorbProb%"
+  },
+  "MExplorer.img/skill/4013/h": {
+    "en": "- Level 1: <Leather Armor, Sandals> are equipped as default \\r\\n- Level 2: <Gladiator Armor, Sloppy Leather Shoes> are equipped as default \\r\\n- Level 3: <Plate Armor, Studded Shoes, Leather Hat> are equipped as default",
+    "zh": "- 1级：默认装备着<皮衣，草鞋>\\r\\n- 2级：默认装备着<角斗士盔甲，简易皮鞋>\\r\\n- 3级：\\n默认装备着<钣金盔甲，镶有铆钉的鞋子，皮帽>"
+  },
+  "MExplorer.img/skill/2006/desc": {
+    "en": "Increases your Speed when your Acting Power is 30% or lower. \\r\\n\\r\\n #c* Required Trait: Max HP Increase Level 10 or higher",
+    "zh": "当行动力降到30%以下时增加移动速度. \\r\\n\\r\\n #c※ 需要特性: 增加最大体力 10级以上"
+  },
+  "MExplorer.img/skill/4011/name": {
+    "en": "Emergency Food",
+    "zh": "应急储备粮"
+  },
+  "MExplorer.img/skill/2008/desc": {
+    "en": "Emergency food that tastes bad but has a long shelf life is provided in your supplies. \\r\\n - Stage 1: Energy Bar x1 given \\r\\n - Stage 2: Energy Bar x2 given \\r\\n - Stage 3: Canned Food x2 given\\r\\n\\r\\n #c* Required Trait: Field Bishop Level 2 or higher, Survival Architect Level 1 or higher",
+    "zh": "发放了保质期长,但味道不怎么样的紧急粮食.\\r\\n - 1阶：发放1个能量棒\\r\\n - 2阶：发放2个能量棒\\r\\n - 3阶：发放2个罐头\\r\\n\\r\\n #c※所需特性：当前地区主教2级以上, 生存型建筑家3级以上"
+  },
+  "MExplorer.img/skill/4000/name": {
+    "en": "Attack Power enhancement",
+    "zh": "攻击力强化"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward_reboot/3": {
+    "en": "2634439",
+    "zh": "4036314"
+  },
+  "MExplorer.img/skill/2020/name": {
+    "en": "Appropriate Potion Consumption",
+    "zh": "服用正确药水"
+  },
+  "MExplorer.img/skill/2039/name": {
+    "en": "Protection of Sturdy Earth",
+    "zh": "坚实大地之庇护"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward/2": {
+    "en": "2048758",
+    "zh": "2049626"
+  },
+  "MExplorer.img/skill/2022/name": {
+    "en": "Clever Attack",
+    "zh": "机智攻击"
+  },
+  "MExplorer.img/skill/2020/desc": {
+    "en": "Improves Acting Power recovery potion's absorption to increase the recovery amount.",
+    "zh": "提升行动力药水的体内吸收率，实现更好的恢复效果。"
+  },
+  "MExplorer.img/skill/2013/h": {
+    "en": "Log consumption -#reduceWoodCountR%",
+    "zh": "原木消耗量减少#reduceWoodCountR%"
+  },
+  "MExplorer.img/skill/2017/name": {
+    "en": "Preparations to Advance",
+    "zh": "提前准备"
+  },
+  "MExplorer.img/skill/2014/desc": {
+    "en": "Reduces the amount of stones used in production.",
+    "zh": "制作时减少石头的消耗。"
+  },
+  "MExplorer.img/skill/2035/name": {
+    "en": "Heat Wave",
+    "zh": "爆炎"
+  },
+  "MExplorer.img/skill/4010/desc": {
+    "en": "Harvesting tool and survival worktable are provided as supplies upon entry.",
+    "zh": "入场后，将发放采集道具和生存工作台作为补给品。"
+  },
+  "MExplorer.img/popupMessage/doNotThrowBag": {
+    "en": "You cannot drop a bag that contains items.",
+    "zh": "无法丢弃装了道具的背包."
+  },
+  "MExplorer.img/skill/2018/desc": {
+    "en": "Increases your Attack Speed.",
+    "zh": "提升攻击速度。"
+  },
+  "MExplorer.img/skill/2015/desc": {
+    "en": "Allows you to make a bigger storage room, a longer-lasting bonfire, and more durable stone walls. \\r\\n - Level 1: Improved Storage Room recipe added \\r\\n - Level 2: Improved Bonfire recipe added \\r\\n Level 3: Sturdy Advanced Stone Wall recipe added\\r\\n\\r\\n #c* Required Trait: Clever Harvesting Level 10 or higher",
+    "zh": "可以制作出更大的仓库、更持久的篝火以及更坚固的石墙。\\r\\n - 1级：添加强化仓库配方\\r\\n - 2级：添加强化篝火配方\\r\\n 3级：添加坚固石墙配方\\r\\n\\r\\n #c※所需特性：机智采集活动10级以上"
+  },
+  "MExplorer.img/skill/2036/desc": {
+    "en": "A thick fog blankets the surroundings, making it harder to see.",
+    "zh": "浓雾笼罩着整座岛屿。看不清周围的情况。"
+  },
+  "MExplorer.img/tooltip/timeLimited": {
+    "en": "Time Remaining {:.1}",
+    "zh": "剩余时间 {:.1}"
+  },
+  "MExplorer.img/skill/2016/name": {
+    "en": "Repair Durability",
+    "zh": "修复耐久度"
+  },
+  "MExplorer.img/skill/4012/name": {
+    "en": "Combative Move",
+    "zh": "战斗行动"
+  },
+  "MExplorer.img/skill/2009/name": {
+    "en": "Master of Harvesting",
+    "zh": "采集达人"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward/2": {
+    "en": "2048759",
+    "zh": "2634443"
+  },
+  "MExplorer.img/skill/2004/h": {
+    "en": "Weather Adaptation +#reduceWeatherEff%",
+    "zh": "天气适应力增加#reduceWeatherEff%"
+  },
+  "MExplorer.img/skill/2021/h": {
+    "en": "Attack power +#padX during night time",
+    "zh": "夜晚时攻击力增加#padX"
+  },
+  "MExplorer.img/skill/4007/h": {
+    "en": "When you start, max Acting Power is increased by {maxStamina:g}",
+    "zh": "开始后，行动力最大值增加{maxStamina:g}"
+  },
+  "MExplorer.img/skill/4009/h": {
+    "en": "When you start, Jump is increased by {jump:g}",
+    "zh": "开始后，跳跃力增加{jump:g}"
+  },
+  "MExplorer.img/notice/PlacementReqNotMet": {
+    "en": "The facility cannot be installed in this location. Please try again in the designated location.",
+    "zh": "该位置无法设置该设施。请在指定的位置重试。"
+  },
+  "MExplorer.img/notice/Inventory_Full": {
+    "en": "You cannot have any more items.",
+    "zh": "无法拿更多的道具."
+  },
+  "MExplorer.img/skill/4013/name": {
+    "en": "Clever Battle",
+    "zh": "精明的战斗"
+  },
+  "MExplorer.img/tooltip/durability": {
+    "en": "Durability {0} / {1}",
+    "zh": "耐久度 {0} / {1}"
+  },
+  "MExplorer.img/skill/2019/name": {
+    "en": "Quick Feet",
+    "zh": "飞毛腿"
+  },
+  "MExplorer.img/skill/2015/name": {
+    "en": "Survival Architect",
+    "zh": "生存型建筑家"
+  },
+  "MExplorer.img/skill/4005/h": {
+    "en": "When you start, max HP is increased by {maxHP:g}",
+    "zh": "开始后，体力最大值增加{maxHP:g}"
+  },
+  "MExplorer.img/skill/2007/desc": {
+    "en": "Allows you to make potions that recover both Acting Power and HP. \\r\\n - Level 1: Acting Power Recovery Potion (XL) recipe added \\r\\n - Level 2: HP Recovery Potion (XL) recipe added \\r\\n\\r\\n #c* Required Trait: Efficient Diet Level 10 or higher",
+    "zh": "可以制作能完全恢复体力和行动力的药水. \\r\\n - 1级：添加配方 行动力恢复药水(特大)\\r\\n - 2级：添加配方 体力恢复药水(特大)\\r\\n\\r\\n #c※需要特性 : 高效饮食习惯 10级以上"
+  },
+  "MExplorer.img/skill/4004/name": {
+    "en": "Nocturnal Enhancement",
+    "zh": "强化夜行性"
+  },
+  "MExplorer.img/skill/2031/desc": {
+    "en": "You ran out of Acting Power! Your Speed and Jump are lowered, and your attacks and harvesting are less effective.",
+    "zh": "行动力全部枯竭！移动速度和跳跃力降低，攻击和采集效率降低。"
+  },
+  "MExplorer.img/popupMessage/invenCheck": {
+    "en": "There's not enough space in your inventory. Check your inventory and try again.",
+    "zh": "背包空格不足。请在确认后重试。"
+  },
+  "MExplorer.img/skill/4015/desc": {
+    "en": "Harvesting power of harvesting Tool is increased.",
+    "zh": "增加采集道具的采集力"
+  },
+  "MExplorer.img/skill/2006/h": {
+    "en": "Speed: +#speed",
+    "zh": "移动速度增加#speed"
+  },
+  "MExplorer.img/skill/4000/h": {
+    "en": "When you start, Attack Power is increased by {attackPowerRate:g}%",
+    "zh": "开始后，攻击力增加{attackPowerRate:g}%"
+  },
+  "MExplorer.img/skill/2022/h": {
+    "en": "Durability decrease rate on harvesting -#noAttackCostR%",
+    "zh": "采集时耐久度消耗率减少#noAttackCostR%"
+  },
+  "MExplorer.img/skill/2008/name": {
+    "en": "Emergency Food",
+    "zh": "应急储备粮"
+  },
+  "MExplorer.img/skill/2027/name": {
+    "en": "Protection of Solid Earth",
+    "zh": "坚实大地之庇护"
+  },
+  "MExplorer.img/skill/4015/h": {
+    "en": "Harvesting Tool's resource harvesting power is increased by {gatherPowerRate:g}%",
+    "zh": "增加采集道具的资源采集力 {gatherPowerRate:g}%"
+  },
+  "MExplorer.img/skill/2039/desc": {
+    "en": "Blessed by the sturdy earth, HP increases.",
+    "zh": "借助毫不动摇的坚实大地气息的庇护，增加体力。"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward_reboot/2": {
+    "en": "2048759",
+    "zh": "2634443"
+  },
+  "MExplorer.img/tooltip/UnabletoCraft": {
+    "en": "The worktable is too far or you don't have enough materials.",
+    "zh": "距离制作所需的工作台太远或材料不足。"
+  },
+  "MExplorer.img/skill/4005/name": {
+    "en": "Max life force enhancement",
+    "zh": "强化最大生命力"
+  },
+  "MExplorer.img/select_chapter/chapter3/reward_reboot/0": {
+    "en": "2711021",
+    "zh": "2048759"
+  },
+  "MExplorer.img/skill/2023/desc": {
+    "en": "You have a chance to recover HP when you inflict damage to enemies.",
+    "zh": "每当对怪物造成伤害时，都有一定概率恢复体力。"
+  },
+  "MExplorer.img/skill/4003/name": {
+    "en": "Attack speed enhancement",
+    "zh": "攻击速度强化"
+  },
+  "MExplorer.img/skill/2001/h": {
+    "en": "Max Fullness +#maxSatietyX",
+    "zh": "饱腹感最大值增加#maxSatietyX点"
+  },
+  "MExplorer.img/skill/2003/desc": {
+    "en": "Increases your max HP. \\r\\n\\r\\n #c* Required Trait: Max Acting Power Increase Level 10 or higher",
+    "zh": "增加体力最大值. \\r\\n\\r\\n #c※ 需要特性: 增加最大行动力 10级以上"
+  },
+  "MExplorer.img/notice/Challenge_Not_Open": {
+    "en": "You can proceed with this mission after the challenge mode is activated.",
+    "zh": "该任务只有在挑战模式激活后才能开始进行."
+  },
+  "MExplorer.img/skill/2034/desc": {
+    "en": "A sudden shower falls upon the island. The harsh weather makes you use more Acting Power.",
+    "zh": "岛上下起了阵雨。恶劣的天气让行动力更快消耗。"
+  },
+  "MExplorer.img/skill/2013/desc": {
+    "en": "Reduces the amount of logs used in production.",
+    "zh": "制作时减少原木的消耗。"
+  },
+  "MExplorer.img/skill/2040/desc": {
+    "en": "Blessed by the seething earth, Attack Power increases.",
+    "zh": "借助如热血般沸腾的大地气息的庇护，增加攻击力。"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward/0": {
+    "en": "2711023",
+    "zh": "2711001"
+  },
+  "MExplorer.img/skill/4006/desc": {
+    "en": "You'll start with higher Fullness.",
+    "zh": "以更高的饱腹感开始。"
+  },
+  "MExplorer.img/skill/4008/name": {
+    "en": "Speed enhancement",
+    "zh": "移动速度强化"
+  },
+  "MExplorer.img/select_chapter/chapter1/reward_reboot/0": {
+    "en": "2711023",
+    "zh": "2711001"
+  },
+  "MExplorer.img/skill/2000/name": {
+    "en": "Efficient Diet",
+    "zh": "高效饮食习惯"
+  },
+  "MExplorer.img/skill/4007/desc": {
+    "en": "You'll start with higher Acting Power.",
+    "zh": "以更高的行动力开始。"
+  },
+  "MExplorer.img/skill/4002/name": {
+    "en": "Defense enhancement",
+    "zh": "防御力强化"
+  },
+  "MExplorer.img/skill/4008/desc": {
+    "en": "You'll start with faster Speed.",
+    "zh": "以更快的移动速度开始。"
+  },
+  "MExplorer.img/skill/2028/name": {
+    "en": "Protection of Seething Earth",
+    "zh": "沸腾大地之庇护"
+  },
+  "MExplorer.img/skill/2040/name": {
+    "en": "Protection of Seething Earth",
+    "zh": "沸腾大地之庇护"
+  },
+  "MExplorer.img/skill/4011/desc": {
+    "en": "Emergency food that tastes bad but has a long shelf life is provided as a supply upon entry.",
+    "zh": "入场后，将发放虽然不好吃但使用期限长的应急储备粮作为补给品。"
+  },
+  "MExplorer.img/skill/3005/h": {
+    "en": "Speed 200%, Jump 150%, Double Jump, Soaring",
+    "zh": "移动速度200%、跳跃力150%、二阶跳、飞行"
+  },
+  "MExplorer.img/skill/2009/h": {
+    "en": "Harvesting time -#reduceGatherTimeR%",
+    "zh": "采集速度减少#reduceGatherTimeR%"
+  },
+  "MExplorer.img/skill/4014/desc": {
+    "en": "When entering, you will be given building facilities necessary for exploration.",
+    "zh": "入场时将发放探险所需的设施."
+  },
+  "MExplorer.img/interact/Unknown": {
+    "en": "An unknown error occurred. (Error code: %s)",
+    "zh": "发生不明报错。（报错代码：%s）"
+  },
+  "MExplorer.img/select_chapter/chapter2/reward/0": {
+    "en": "2711021",
+    "zh": "2730004"
+  },
+  "MExplorer.img/skill/2025/name": {
+    "en": "High Quality Attack Power Potion",
+    "zh": "高级攻击力药水"
+  },
+  "MExplorer.img/skill/2046/name": {
+    "en": "Heat and shower immunity",
+    "zh": "免疫酷暑和暴雨"
+  },
+  "MExplorer.img/skill/2000/h": {
+    "en": "Fullness recovery items recover #recoverySatietyR% more Fullness.",
+    "zh": "使用饱腹感恢复道具时饱腹感额外恢复#recoverySatietyR%"
+  },
+  "MExplorer.img/skill/2000/desc": {
+    "en": "You can gain more Fullness from the same food.",
+    "zh": "即便是吃下了相同的食物，也能感受到更强的饱腹感。"
+  },
+  "MExplorer.img/skill/2030/desc": {
+    "en": "You are extremely hungry! Your Acting Power continues to drain.",
+    "zh": "极度饥饿状态！行动力持续减少。"
+  },
+  "MExplorer.img/interact/GatherTypeMissmatch": {
+    "en": "You must equip a proper tool to harvest this resource.",
+    "zh": "想要采集该资源，需要穿戴合适的装备。"
+  },
+  "MExplorer.img/skill/2007/name": {
+    "en": "Field Bishop",
+    "zh": "当代主教"
+  },
+  "MExplorer.img/skill/4012/h": {
+    "en": "- Level 1: <Wooden Sword> is equipped as default \\r\\n- Level 2: <Iron Sword> is equipped as default \\r\\n- Level 3: <Golden Sword> is equipped as default",
+    "zh": "- 1级：默认装备着<木剑>\\r\\n- 2级：默认装备着<铁剑>\\r\\n- 3级：默认装备着<黄金剑>"
+  },
+  "MExplorer.img/tooltip/nextLevel": {
+    "en": "[Next Level: {}]",
+    "zh": "[下个等级：{}]"
+  },
+  "MExplorer.img/skill/2010/h": {
+    "en": "Chance to find additional resource +#extraNeutralDropR%",
+    "zh": "资源额外获得率增加#extraNeutralDropR%"
+  },
+  "MExplorer.img/skill/2030/name": {
+    "en": "Hunger",
+    "zh": "饥饿"
+  },
+  "MExplorer.img/skill/2018/h": {
+    "en": "Attack Speed -#attackSpeed",
+    "zh": "攻击速度减少#attackSpeed阶"
+  }
+}

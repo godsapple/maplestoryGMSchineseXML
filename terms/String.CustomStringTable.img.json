@@ -1,0 +1,6 @@
+{
+  "CustomStringTable.img/NpcShop/CustomToolTip/1": {
+    "en": "Purchase Quantity for Current Character: %d",
+    "zh": "当前指定角色可购买数量：%d个"
+  }
+}

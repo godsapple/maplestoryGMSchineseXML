@@ -1,0 +1,474 @@
+{
+  "myHome.img/furniture/SameTypeInstalled": {
+    "en": "A furnishing with the same function has already been placed. While you can place multiple of the same furnishing, any special functions or effects will not be duplicated.",
+    "zh": "已设置有相同功能的家具。虽然可以重复设置，但是功能和效果无法叠加。"
+  },
+  "myHome.img/community/ChangeStatusOnlyInMyHome": {
+    "en": "Your status message can be set only in your Home.",
+    "zh": "我的状态信息只能在我的小屋设定."
+  },
+  "myHome.img/tag/ethnic": {
+    "en": "Old World",
+    "zh": "民族风"
+  },
+  "myHome.img/furniture/punchingGame/askReset": {
+    "en": "Do you want to reset the machine's rankings?",
+    "zh": "是否初始化排名纪录？"
+  },
+  "myHome.img/furniture/GiveCoinFail": {
+    "en": "You were unable to receive any Home Coins. Make sure you have enough space in your inventory.",
+    "zh": "无法获得我的小屋币。请确保背包中有足够的空格。"
+  },
+  "myHome.img/tag/bathroom": {
+    "en": "Bathroom",
+    "zh": "浴室家具"
+  },
+  "myHome.img/community/NoRandomAccess": {
+    "en": "There are currently no homes available for a random visit.",
+    "zh": "当前没有可以随机访问的我的小屋。"
+  },
+  "myHome.img/furniture/StoreAll": {
+    "en": "All furnishings that are currently placed will be sent to storage. Do you want to proceed?",
+    "zh": "当前放置的所有家具都将收纳在保管箱中。你确定要继续吗？"
+  },
+  "myHome.img/community/NoMoreLikeCount": {
+    "en": "You've used up all of your Likes for today.",
+    "zh": "已消耗今天可使用的所有“点赞”个数。"
+  },
+  "myHome.img/community/myHomeName": {
+    "en": "Home Name",
+    "zh": "我的小屋名称"
+  },
+  "myHome.img/furniture/Vending/GetConfirm": {
+    "en": "Do you want %s x1?",
+    "zh": "确定要获得1个%s吗？"
+  },
+  "myHome.img/typeInfo/shop_": {
+    "en": "Shop",
+    "zh": "商店"
+  },
+  "myHome.img/construction/MovedToInventory": {
+    "en": "You unlocked the {0} customization for use.",
+    "zh": "将{0}登录为可选择的建筑外形。"
+  },
+  "myHome.img/furniture/PasswordGame/PasswordSuccess": {
+    "en": "%s cracked the passcode and obtained the chest's treasure.",
+    "zh": "%s答对暗号，获得了宝物。"
+  },
+  "myHome.img/furniture/PasswordGame/NotOpen": {
+    "en": "Game has not been prepared.",
+    "zh": "游戏尚未开始。"
+  },
+  "myHome.img/furniture/Vending/InvalidItem": {
+    "en": "That item can't be placed here.",
+    "zh": "该道具无法登记。"
+  },
+  "myHome.img/community/NoPermission": {
+    "en": "You don't have permission to visit that home.",
+    "zh": "没有访问该我的小屋的权限。"
+  },
+  "myHome.img/furniture/punchingGame/alreadySummon": {
+    "en": "You are already using the Punch Machine.",
+    "zh": "铁拳机器正处于使用状态。"
+  },
+  "myHome.img/furniture/ConfirmDelete": {
+    "en": "You will receive %d Home coin(s) for selling the selected furnishings.\\r\\nThis action is irreversible. Do you want to proceed?",
+    "zh": "出售该家具后可以获得%d个我的小屋币。\\r\\n一旦出售，家具将无法复原。\\r\\n你确定要继续吗？"
+  },
+  "myHome.img/furniture/PasswordGame/CannotDelete": {
+    "en": "You cannot retrieve that furnishing without first claiming the treasure chest's reward. Claim the reward and try again.",
+    "zh": "处于宝物登记状态下的家具不可回收。\\r\\n请回收奖励后重试。"
+  },
+  "myHome.img/typeInfo/weather": {
+    "en": "Weather",
+    "zh": "天气"
+  },
+  "myHome.img/tag/frame": {
+    "en": "Picture Frame",
+    "zh": "镜框"
+  },
+  "myHome.img/tag/instrument": {
+    "en": "Instrument",
+    "zh": "乐器"
+  },
+  "myHome.img/furniture/Sort/1": {
+    "en": "Order Obtained (Unplaced First)",
+    "zh": "获得书讯(未配置优先)"
+  },
+  "myHome.img/furniture/Vending/TakeBackConfirm": {
+    "en": "Do you want to retrieve the\\r\\n%s you placed here?",
+    "zh": "确定要回收所有的%s吗？"
+  },
+  "myHome.img/tag/poster": {
+    "en": "Poster",
+    "zh": "海报"
+  },
+  "myHome.img/typeInfo/jukebox": {
+    "en": "Jukebox",
+    "zh": "唱片机"
+  },
+  "myHome.img/furniture/punchingGame/OnlyOne": {
+    "en": "You can only place one Punch Machine furnishing.",
+    "zh": "仅限放置一个铁拳机器家具。"
+  },
+  "myHome.img/typeInfo/blacksmith": {
+    "en": "Smithing",
+    "zh": "装备制造"
+  },
+  "myHome.img/furniture/PasswordGame/ConfirmStart": {
+    "en": "Placing this item will activate the mini-game. You will not be able to stow the item or change your home's blueprint until the game is concluded. Are you sure you still want to place it?",
+    "zh": "登录道具后，游戏开始后，在一定时间内不可回收。是否继续登录？"
+  },
+  "myHome.img/furniture/Sort/0": {
+    "en": "Order Obtained",
+    "zh": "获得顺序"
+  },
+  "myHome.img/typeInfo/light": {
+    "en": "Lighting",
+    "zh": "照明器械"
+  },
+  "myHome.img/furniture/ConfirmDeleteNoRefund": {
+    "en": "Selling this furnishing will not yield any Home Coins, and it will be irretrievably destroyed.\\r\\nAre you sure you want to continue?",
+    "zh": "即使出售此家具也无法获得我的小屋币，\\r\\n家具将被破坏并且无法修复。\\r\\n你确定要继续吗？"
+  },
+  "myHome.img/furniture/NoInstance": {
+    "en": "That player does not have a Home.",
+    "zh": "未拥有我的小屋。"
+  },
+  "myHome.img/community/statusMessage": {
+    "en": "Status Message",
+    "zh": "状态信息"
+  },
+  "myHome.img/typeInfo/DT_": {
+    "en": "Special",
+    "zh": "特殊"
+  },
+  "myHome.img/tag/livingroom": {
+    "en": "Living Room",
+    "zh": "客厅家具"
+  },
+  "myHome.img/typeInfo/mannequin": {
+    "en": "Mannequin",
+    "zh": "模特"
+  },
+  "myHome.img/furniture/Vending/OnlyOncePerDay": {
+    "en": "Item can be obtained only once a day per display.",
+    "zh": "每个自卖机每天只能获得1次道具."
+  },
+  "myHome.img/tag/closet": {
+    "en": "Wardrobe",
+    "zh": "衣柜"
+  },
+  "myHome.img/furniture/Sort/2": {
+    "en": "Recently Obtained",
+    "zh": "最新获得顺序"
+  },
+  "myHome.img/tag/henesys": {
+    "en": "Henesys",
+    "zh": "射手村"
+  },
+  "myHome.img/tag/relic": {
+    "en": "Relic",
+    "zh": "遗物"
+  },
+  "myHome.img/community/AlreadyRegisteredAccount": {
+    "en": "That character is already on your friends list.",
+    "zh": "该对象已加入账号好友。"
+  },
+  "myHome.img/community/ReachedToVisitLimit": {
+    "en": "There are already too many people visiting that home.",
+    "zh": "同时访问该我的小屋的人数已达上限。"
+  },
+  "myHome.img/typeInfo/petHouse": {
+    "en": "Pet House",
+    "zh": "宠物屋"
+  },
+  "myHome.img/tag/beach": {
+    "en": "Beach",
+    "zh": "海岸"
+  },
+  "myHome.img/furniture/OutOfFurnitureSlot": {
+    "en": "Your furnishing slots are full.",
+    "zh": "家具栏已满。"
+  },
+  "myHome.img/furniture/PasswordGame/CannotStore": {
+    "en": "You cannot change your home to another blueprint while a furnishing is in use, nor move or retrieve a furnishing that is in use. Please try again later.",
+    "zh": "有使用中的家具时，该家具不可回收/移动以及变更图纸.\\r\\n请稍候再试."
+  },
+  "myHome.img/tag/photocard": {
+    "en": "Trading Card",
+    "zh": "照片卡"
+  },
+  "myHome.img/tag/party": {
+    "en": "Party Supplies",
+    "zh": "派对用品"
+  },
+  "myHome.img/tag/oriental": {
+    "en": "Eastern",
+    "zh": "东洋风"
+  },
+  "myHome.img/construction/AlreadyRegisteredItem": {
+    "en": "You already own that building customization.",
+    "zh": "可以使用的已登录的建筑外形。"
+  },
+  "myHome.img/tag/plants": {
+    "en": "Plant",
+    "zh": "植物"
+  },
+  "myHome.img/furniture/PasswordGame/isReboot": {
+    "en": "That mini-game cannot be played in Heroic Worlds.",
+    "zh": "Reboot 服务器没有小游戏功能"
+  },
+  "myHome.img/construction/ConfirmChangeTemplate": {
+    "en": "If you rebuild your home from a new blueprint, you will be unable to enter it for 1 minute. Additionally, all furnishings will be moved to your storage box, and their arrangement will not be saved.\\r\\nDo you want to continue?",
+    "zh": "如果变更图纸并重新建设，\\r\\n将1分钟内无法再次进入我的小屋，\\r\\n取消所有家具的设置，\\r\\n收纳入家具保管箱。你确定要继续吗？"
+  },
+  "myHome.img/tag/resort": {
+    "en": "Resort",
+    "zh": "度假胜地"
+  },
+  "myHome.img/furniture/TooFar": {
+    "en": "You need to get closer.",
+    "zh": "需要再靠近一点。"
+  },
+  "myHome.img/tag/partition": {
+    "en": "Partition",
+    "zh": "隔断"
+  },
+  "myHome.img/furniture/Vending/OutOfStock": {
+    "en": "There are no items left.",
+    "zh": "已消耗完毕所有道具。"
+  },
+  "myHome.img/furniture/Sort/5": {
+    "en": "Name Order (Unsorted)",
+    "zh": "名称顺序(未配置优先)"
+  },
+  "myHome.img/typeInfo/jewelcraft": {
+    "en": "Accessory Crafting",
+    "zh": "饰品制作"
+  },
+  "myHome.img/community/myHomeInvite": {
+    "en": "You received an invitation to %s's home.",
+    "zh": "%s'的我的小屋邀请。"
+  },
+  "myHome.img/furniture/InvalidItem": {
+    "en": "That furnishing is invalid.",
+    "zh": "无效的我的小屋道具。"
+  },
+  "myHome.img/furniture/PasswordGame/HowMany": {
+    "en": "How many will you place?",
+    "zh": "你要登录几个？"
+  },
+  "myHome.img/community/none": {
+    "en": "None",
+    "zh": "无"
+  },
+  "myHome.img/tag/replica": {
+    "en": "Replica",
+    "zh": "仿造品"
+  },
+  "myHome.img/tag/kitchen": {
+    "en": "Kitchen",
+    "zh": "厨房家具"
+  },
+  "myHome.img/community/nickName": {
+    "en": "Custom Nickname",
+    "zh": "我设定的昵称"
+  },
+  "myHome.img/manager/QuestReqNotMet": {
+    "en": "You must complete the pre-requisite quest before viewing that Caretaker's details.",
+    "zh": "未满足可查看该管家信息的任务条件。"
+  },
+  "myHome.img/typeInfo/bookStand": {
+    "en": "Guest Book",
+    "zh": "来访记录"
+  },
+  "myHome.img/tag/walldeco": {
+    "en": "Wall Art",
+    "zh": "墙壁装饰"
+  },
+  "myHome.img/furniture/punchingGame/CannotReset": {
+    "en": "You cannot reset the rankings while the mini-game in progress.\\r\\nPlease try again when the mini-game ends.",
+    "zh": "小游戏进行中时无法初始化.\\r\\n小游戏结束后请再尝试."
+  },
+  "myHome.img/tag/halloween": {
+    "en": "Halloween",
+    "zh": "万圣节"
+  },
+  "myHome.img/typeInfo/deco": {
+    "en": "No Special Function",
+    "zh": "无特殊功能"
+  },
+  "myHome.img/tag/bed": {
+    "en": "Bed",
+    "zh": "床"
+  },
+  "myHome.img/typeInfo/portal": {
+    "en": "Move to Town Portal",
+    "zh": "村庄移动传送口"
+  },
+  "myHome.img/tag/newyear": {
+    "en": "Lunar New Year",
+    "zh": "春节"
+  },
+  "myHome.img/furniture/MovedToInventory": {
+    "en": "%s has been moved to your furnishing storage box.",
+    "zh": "%s已移动至家具保管箱。"
+  },
+  "myHome.img/furniture/CannotDelete": {
+    "en": "You cannot sell furnishings that are in active use.",
+    "zh": "无法出售当前设置的家具。"
+  },
+  "myHome.img/furniture/punchingGame/waiting": {
+    "en": "Another person is currently using the Punch Machine.",
+    "zh": "其他人正在使用铁拳机器，请稍作等待。"
+  },
+  "myHome.img/tag/studyroom": {
+    "en": "Study",
+    "zh": "书房家具"
+  },
+  "myHome.img/furniture/Vending/UnknownError": {
+    "en": "An unknown error occurred.",
+    "zh": "发生未知错误。"
+  },
+  "myHome.img/furniture/Sort/4": {
+    "en": "Name Order",
+    "zh": "名称顺序"
+  },
+  "myHome.img/tag/appliance": {
+    "en": "Appliance",
+    "zh": "家电产品"
+  },
+  "myHome.img/tag/window": {
+    "en": "Window",
+    "zh": "窗户"
+  },
+  "myHome.img/tag/light": {
+    "en": "Lighting",
+    "zh": "照明器械"
+  },
+  "myHome.img/tag/neoCastle": {
+    "en": "Neo Castle",
+    "zh": "焕新城堡"
+  },
+  "myHome.img/tag/cafe": {
+    "en": "Cafe",
+    "zh": "咖啡厅"
+  },
+  "myHome.img/tag/christmas": {
+    "en": "Maplemas",
+    "zh": "圣诞节"
+  },
+  "myHome.img/tag/bedroom": {
+    "en": "Bedroom",
+    "zh": "卧室家具"
+  },
+  "myHome.img/typeInfo/rest": {
+    "en": "Rest",
+    "zh": "休息"
+  },
+  "myHome.img/tag/vintage": {
+    "en": "Vintage",
+    "zh": "复古"
+  },
+  "myHome.img/tag/mapleExplorer": {
+    "en": "Maple Expedition",
+    "zh": "冒险岛探险队"
+  },
+  "myHome.img/typeInfo/giftTimeLimit": {
+    "en": "Gift (Duration)",
+    "zh": "礼物（限时有效）"
+  },
+  "myHome.img/furniture/punchingGame/CannotStore": {
+    "en": "You cannot change your home to another blueprint while a furnishing is in use, nor move or retrieve a furnishing that is in use. Please try again later.",
+    "zh": "有使用中的家具时，该家具不可回收/移动以及变更图纸.\\r\\n请稍候再试."
+  },
+  "myHome.img/tag/minigame": {
+    "en": "Mini-Game",
+    "zh": "小游戏"
+  },
+  "myHome.img/typeInfo/vending": {
+    "en": "Display Case",
+    "zh": "自卖机"
+  },
+  "myHome.img/typeInfo/donation": {
+    "en": "Donation",
+    "zh": "捐赠"
+  },
+  "myHome.img/typeInfo/trunk": {
+    "en": "Storage",
+    "zh": "仓库"
+  },
+  "myHome.img/furniture/Vending/transactionConfirm": {
+    "en": "A fee of %d mesos will be deducted.",
+    "zh": "作为手续费，消耗了%d金币。\r\n确定要获得1个%s吗？"
+  },
+  "myHome.img/furniture/Vending/DailyLimitOver": {
+    "en": "You can only take %d item(s) each day.",
+    "zh": "道具每天可以获得%d次."
+  },
+  "myHome.img/tag/table": {
+    "en": "Table",
+    "zh": "桌子"
+  },
+  "myHome.img/furniture/AlreadyInUse": {
+    "en": "That furnishing is already in use.",
+    "zh": "已经在使用."
+  },
+  "myHome.img/furniture/PasswordGame/TimeOver": {
+    "en": "Time is up. The mini-game has ended.",
+    "zh": "时间截止，迷你游戏结束。"
+  },
+  "myHome.img/typeInfo/story_": {
+    "en": "Story",
+    "zh": "剧情"
+  },
+  "myHome.img/furniture/Sort/3": {
+    "en": "Recently Obtained (Unplaced First)",
+    "zh": "最新获得顺序(未配置优先)"
+  },
+  "myHome.img/tag/antique": {
+    "en": "Antique",
+    "zh": "古老"
+  },
+  "myHome.img/tag/dresser": {
+    "en": "Vanity Table",
+    "zh": "化妆台"
+  },
+  "myHome.img/furniture/PasswordGame/WaitRetry": {
+    "en": "You must wait {} sec before attempting another guess.",
+    "zh": "暂时不可输入暗号。\\r\\n请于{}秒后重试。"
+  },
+  "myHome.img/furniture/PasswordGame/OnlyOne": {
+    "en": "You can only place one Mysterious Treasure Chest furnishing.",
+    "zh": "仅可放置一件花花绿绿宝物箱家具。"
+  },
+  "myHome.img/tag/chair": {
+    "en": "Chair",
+    "zh": "椅子"
+  },
+  "myHome.img/furniture/PasswordGame/InvalidItem": {
+    "en": "That item can't be placed here.",
+    "zh": "该道具无法登录。"
+  },
+  "myHome.img/typeInfo/alchemy": {
+    "en": "Alchemy",
+    "zh": "炼金术"
+  },
+  "myHome.img/furniture/Vending/HowMany": {
+    "en": "How many do you want to store?",
+    "zh": "登记几个呢？"
+  },
+  "myHome.img/tag/boss": {
+    "en": "Trophy",
+    "zh": "BOSS"
+  },
+  "myHome.img/tag/deco": {
+    "en": "Decoration",
+    "zh": "装饰"
+  },
+  "myHome.img/community/myHomeDefaultName": {
+    "en": "%s's Home",
+    "zh": "%s'的我的小屋"
+  }
+}

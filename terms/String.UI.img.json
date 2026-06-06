@@ -1,0 +1,694 @@
+{
+  "UI.img/monsterCollection/title/11_1": {
+    "en": "Arcane River",
+    "zh": "神秘河"
+  },
+  "UI.img/invasion/message/0/6": {
+    "en": "I've got a really good item being auctioned right now.",
+    "zh": "在冒险岛竞拍中放入了好的道具！"
+  },
+  "UI.img/invasion/phase/3": {
+    "en": "I've received reports that the enemy Commander will be taking the field! Be on your guard.",
+    "zh": "已经有侦察报告说军团长会亲自攻过来！大家小心啦！"
+  },
+  "UI.img/invasion/phase/1": {
+    "en": "The Invasion is intensifying!  More powerful enemies will appear!",
+    "zh": "军团长们的进攻正愈发凶猛！应该会出现强敌！"
+  },
+  "UI.img/JobFreeChange/532/0": {
+    "en": "This class wields Hand Cannons to launch powerful long-range attacks. It also comes complete with a monkey, who assists with heavy bombing attacks.",
+    "zh": "可以使用与体型相当的手炮进行远距离的强力攻击。与助手猴子一起展开猛烈的轰炸。"
+  },
+  "UI.img/bossArena/boss/4": {
+    "en": "Cygnus: Can pressure the opponent by using both summoning skills and long, wide-range attacks.",
+    "zh": "希纳斯：利用召唤技能和射程长而广的攻击，可以压制对方。"
+  },
+  "UI.img/invasion/message/1/8": {
+    "en": "Exploded Radiator",
+    "zh": "破裂的散热器"
+  },
+  "UI.img/bossArena/skill/3": {
+    "en": "Heal: Recovers some HP. Cooldown: 60 sec",
+    "zh": "治疗：恢复一部分体力。冷却时间60秒"
+  },
+  "UI.img/invasion/message/1/0": {
+    "en": "Powerful Blow",
+    "zh": "强力一击"
+  },
+  "UI.img/monsterCollection/title/3": {
+    "en": "El Nath",
+    "zh": "冰峰雪域山脉"
+  },
+  "UI.img/monsterCollection/title/0_4": {
+    "en": "Sleepywood",
+    "zh": "林中之城"
+  },
+  "UI.img/bossArena/boss/0": {
+    "en": "Magnus: Skilled in close and mid-range combat, and can summon meteorites to pressure others.",
+    "zh": "麦格纳斯：擅长近距离和中距离的战斗，通过召唤陨石压制对方。"
+  },
+  "UI.img/monsterCollection/title/2": {
+    "en": "Edelstein",
+    "zh": "埃德尔斯坦"
+  },
+  "UI.img/JobFreeChange/422/1": {
+    "en": "You can attack enemies in a wide area with Pick Pocket, which steals their Mesos and leaves them on the ground, as well as Meso Explosion, which flings those Mesos back at them. Activating Blood Money, which drops Mesos with the assassin's mark, allows you to gain the assassin's Murderous Intent buff when enemies are hit with Meso Explosion. Using Assassinate while you have the Murderous Intent buff allows you to deal a more powerful final blow. Smokescreen and Shadow Veil maintain Dark Sight, allowing you to avoid attacks and attack the enemy at the same time.",
+    "zh": "可以通过从敌人那里偷走硬币后使其掉落的“敛财术”和控制硬币攻击敌人的“金钱炸弹”攻击广阔范围内的敌人。激活使带有刺客标记的硬币掉落的“血币术”后，金钱炸弹命中时，可以获得刺客的“杀意”增益。在获得了杀意增益的状态下使用“暗杀”，即可发动更强大的终结一击。可通过维持“隐身术”状态的“烟幕弹”和“潜影杀机”回避攻击，并攻击敌人。"
+  },
+  "UI.img/invasion/message/2/6": {
+    "en": "I'll be the defending champion!",
+    "zh": "我会成为防御之王的！"
+  },
+  "UI.img/invasion/message/1/4": {
+    "en": "Sleazy Grin",
+    "zh": "腻人的微笑"
+  },
+  "UI.img/monsterCollection/title/3_2": {
+    "en": "El Nath",
+    "zh": "冰峰雪域"
+  },
+  "UI.img/invasion/message/0/2": {
+    "en": "Attack!",
+    "zh": "进攻！"
+  },
+  "UI.img/999": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/JobFreeChange/532/1": {
+    "en": "Cannon Bazooka specializes in long-ranged attacks, releasing a blast of tightly packed gunpowder. Cannon Barrage focuses on a single enemy to deal an explosive attack. Buckshot reduces damage but increases Attack Speed, for a triple amplification to the number of all attacks, by applying special buckshot to the Cannoneer's ammunition. The Cannoneer's reliable partner, the monkey, provides support in battle by throwing Monkey Mortars at the enemy. Rolling Rainbow summons three cannons that mercilessly blast enemies.",
+    "zh": "射出压缩到极限的火药“加农火箭炮”的特点是射程长，用高连射大炮集中射击一个敌人的“集中炮击”则可以进行强烈的爆炸攻击。适用了火炮手的特别散弹技术的“霰弹炮”伤害减少，但增加了攻击速度，并使所有攻击次数增加到3倍。火炮手的可靠搭档蒙奇会向敌人投掷或发出“迷你火炮弹”，辅助战斗。“旋转彩虹炮”可以召唤三个大炮，毫不留情地火力全开。"
+  },
+  "UI.img/monsterCollection/title/6_0": {
+    "en": "Nihal Desert",
+    "zh": "尼哈沙漠"
+  },
+  "UI.img/invasion/message/2/2": {
+    "en": "I won.",
+    "zh": "我赢了。"
+  },
+  "UI.img/party/create/0": {
+    "en": "Party with me!",
+    "zh": "一起来参加舞会吧～！"
+  },
+  "UI.img/invasion/message/0/8": {
+    "en": "I want to join the Invasion. I'm serious this time.",
+    "zh": "我想参加入侵战役，这次是真的。"
+  },
+  "UI.img/monsterCollection/title/7_0": {
+    "en": "Mu Lung Garden",
+    "zh": "武陵道院"
+  },
+  "UI.img/monsterCollection/title/0_1": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/monsterCollection/title/8_4": {
+    "en": "아즈모스 협곡",
+    "zh": "阿兹摩斯峡谷"
+  },
+  "UI.img/invasion/message/2/3": {
+    "en": "MapleStory is not child's play!",
+    "zh": "冒险岛是一个实战的地方！"
+  },
+  "UI.img/itemCollection/11/name": {
+    "en": "1500 Anniv. Flag",
+    "zh": "1500天旗"
+  },
+  "UI.img/monsterCollection/title/4": {
+    "en": "Ludus Lake",
+    "zh": "时间静止之湖"
+  },
+  "UI.img/JobFreeChange/312/0": {
+    "en": "This class specializes in using bows for long-ranged attacks. It also carries special arrowheads, which can be swapped out according to the situation. With its rapid-fire archery, which often leaves an afterimage, this class keeps enemies pinned down nonstop.",
+    "zh": "使用弓箭进行远程攻击，可根据情况使用特殊箭头。以快到能看到残影的箭法不断攻击敌人。"
+  },
+  "UI.img/monsterCollection/title/8_3": {
+    "en": "Minar Forest",
+    "zh": "米纳尔森林"
+  },
+  "UI.img/monsterCollection/title/0_6": {
+    "en": "Kerning Tower",
+    "zh": "废都塔"
+  },
+  "UI.img/invasion/message/0/0": {
+    "en": "Take this!",
+    "zh": "接招吧！"
+  },
+  "UI.img/bossArena/skill/1": {
+    "en": "Recall: Teleport to your starting point. Cooldown: 30 sec",
+    "zh": "召回：瞬间移动到开始地点。冷却时间30秒"
+  },
+  "UI.img/invasion/message/2/8": {
+    "en": "Freud is gone! He's no more! But his spirit lives forever inside me!",
+    "zh": "弗里德已经死了！没有了！但是，会永远和我的心在一起！"
+  },
+  "UI.img/JobFreeChange/434/1": {
+    "en": "With its varied movement skills, this class has excellent mobility. It can also use Blade Fury and Phantom Blow, techniques of the Secret Garden, to deal consecutive attacks. Its Mirror Image technique creates a double of the user, inflicting greater damage. Mirrored Target, which separates out the user's shadow, helps the class survive enemy attacks, as do Final Cut and Chains of Hell, which grant temporary invincibility. Asura's Anger creates a vortex of wind blades, annihilating enemies.",
+    "zh": "用各种移动技能提高机动力，并用飞花院的秘技“暴怒刀阵”和“幽灵一击”发动连续攻击。在可制造分身的“镜像分身”作用下，可以造成更大的伤害。在分离影子的“傀儡召唤”和可以短时间无敌的“终极斩”和“地狱锁链”的作用下，生存力也十分出色。 \"阿修罗\"用快到看不见的真空刀刃歼灭敌人。"
+  },
+  "UI.img/EquipEssence/Extract_Process_Try": {
+    "en": "Once essence has been extracted from this equipment, it will be irrevocably destroyed.\\nProceed with the extraction?",
+    "zh": "使用该装备提取精髓后，装备将会消失且无法恢复。\\n确定要提取装备精髓吗？"
+  },
+  "UI.img/invasion/message/0/12": {
+    "en": "You'll take it, whether you like it or not.",
+    "zh": "尝尝你应得的吧。"
+  },
+  "UI.img/monsterCollection/title/6_1": {
+    "en": "Magatia",
+    "zh": "玛加提亚"
+  },
+  "UI.img/monsterCollection/title/12_0": {
+    "en": "Friends",
+    "zh": "好友"
+  },
+  "UI.img/bossArena/boss/2": {
+    "en": "Arkarium: Good for long-range combat. Possesses multiple skills to incapacitate opponents that come near.",
+    "zh": "阿卡伊勒：凭借长射程，擅长远距离攻击。并拥有多个可以使靠近的对手瘫痪的技能。"
+  },
+  "UI.img/invasion/invasionStatus/change": {
+    "en": "In 30 seconds, the Invasion will begin! Be careful--a great disaster is on its way to Kritias!",
+    "zh": "即将开始的后方侵略会持续30秒！也许克里蒂亚斯地区会遭受巨大冲击，因此请多加小心！"
+  },
+  "UI.img/monsterCollection/title/8": {
+    "en": "Minar Forest",
+    "zh": "米纳尔森林"
+  },
+  "UI.img/itemCollection/0/name": {
+    "en": "3rd Anniversary Weapon",
+    "zh": "4周年武器"
+  },
+  "UI.img/EquipEssence/Type_Empty": {
+    "en": "There is no item selected.",
+    "zh": "没有可选择的道具."
+  },
+  "UI.img/monsterCollection/title/0": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/invasion/invasionStatus/fail": {
+    "en": "With your help, the enemy Commander has retreated for now... But the damage is done.",
+    "zh": "多亏了勇士们的帮助，暂时击退了军团长…但是我们也损失惨重…"
+  },
+  "UI.img/invasion/message/1/3": {
+    "en": "Rough Bare Fist",
+    "zh": "布满茧子的拳头"
+  },
+  "UI.img/monsterCollection/title/80": {
+    "en": "Special",
+    "zh": "特殊"
+  },
+  "UI.img/invasion/message/1/7": {
+    "en": "Helping Left Hand",
+    "zh": "起辅助作用的左手"
+  },
+  "UI.img/invasion/message/2/12": {
+    "en": "I rose above the finishing blow!",
+    "zh": "最后一击的强者！就是我！"
+  },
+  "UI.img/EquipEssence/Confirm_Process_Fail_Exchange": {
+    "en": "Failed to convert the essence to equipment.\\nPlease check your inventory.",
+    "zh": "装备变换失败。 请确认背包。"
+  },
+  "UI.img/monsterCollection/title/0_2": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/EquipEssence/Confirm_Process_Try": {
+    "en": "Would you like to convert the essence into the selected equipment?",
+    "zh": "要变换为选中装备精髓的装备吗？"
+  },
+  "UI.img/JobFreeChange/434/0": {
+    "en": "This class is a member of the Secret Garden, a secretive organization, which uses a pair of bladed weapons for flurries of devastating attacks.",
+    "zh": "秘密飞侠组织飞花院的一员，特征是同时使用短剑和刀。通过两把剑，以极快的速度猛攻。"
+  },
+  "UI.img/invasion/invasionStatus/start1": {
+    "en": "Help us defend Kritias! Please come to the Northern Barracks and receive the Defense mission!",
+    "zh": "一定要守住克里蒂亚斯！到北部营帐向我领取任务吧。"
+  },
+  "UI.img/monsterCollection/title/5_0": {
+    "en": "Aqua Road",
+    "zh": "水下世界"
+  },
+  "UI.img/itemCollection/2/name": {
+    "en": "4th Anniversary Maple Leaf",
+    "zh": "5周年枫叶"
+  },
+  "UI.img/bossArena/boss/5": {
+    "en": "Von Leon: Powerful in close-range combat and can use Teleport to approach opponents.",
+    "zh": "班·雷昂：擅长近距离战斗，可利用快速移动技能瞬间接近对方。"
+  },
+  "UI.img/monsterCollection/title/9_1": {
+    "en": "Gate to the Future",
+    "zh": "未来之门"
+  },
+  "UI.img/JobFreeChange/212/1": {
+    "en": "Fire and Poison magic both inflict damage on enemies over time. Every time the enemy receives damage over time, regardless of the element, all attacks become stronger with Fervent Drain. Poison skills, such as Creeping Toxin and Poison Mist, gain control of the surroundings, and can cause explosions when combined with various Fire skills or Mist Eruption. Megiddo Flame is a Fire spell that can burn even the soul. Flames spread to damage even more enemies every time you attack.",
+    "zh": "被火焰魔法击中的敌人受到烧伤，被毒魔法击中的敌人陷入中毒状态，受到持续伤害。无论哪种属性对敌人适用持续伤害，都可通过“炽热吸收”技能增加所有攻击的威力。通过毒属性魔法“毒域”和“致命毒雾”掌控周围，并通过各种火焰魔法和\"迷雾爆发\"引爆周围。连灵魂都可燃烧殆尽的火焰魔法\"审判之焰、\"每次攻击时，火焰都会再生，可以攻击更多的敌人。"
+  },
+  "UI.img/invasion/message/0/1": {
+    "en": "You're already done.",
+    "zh": "你已经死了。"
+  },
+  "UI.img/JobFreeChange/212/0": {
+    "en": "This class specializes in Fire and Poison magic. Most attack skills inflict damage over time (DoT), and the attacks become stronger the more damage over time is inflicted.",
+    "zh": "使用火焰和毒属性魔法。大部分攻击都会对敌人造成持续伤害，给敌人造成的持续伤害数越多，攻击的威力就越大。"
+  },
+  "UI.img/JobFreeChange/132/1": {
+    "en": "Evil Eye can be used in various ways in battle. Cross Surge grows stronger based on your current HP. Dark Thirst recovers HP when the enemy is attacked, making you extremely difficult to kill. Gungnir's Descent hurls a mythical spear, inflicting damage on a handful of enemies. The contract with darkness allows you to ignore death with Final Pact, even after reaching 0 HP, and the Accept Final Pact skill allows you to be flexible with the contract's terms.",
+    "zh": "将“灵魂助力”以各种方式灵活运用到战斗中。同时，因根据自己当前血量变强的“交叉之链”和攻击敌人时恢复血量的“黑暗饥渴”，轻易不会死亡，且可以发挥出强大的力量。召唤神话中的枪掷向敌人的“永恒之枪”可对少数敌人造成巨大伤害。按照黑暗契约，即使血量降为0也可通过“重生契约”无视死亡，并进入无敌状态，可根据“接受重生契约”灵活改变黑暗契约方式。"
+  },
+  "UI.img/bossArena/boss/1": {
+    "en": "Prison Guard Ani: Slow but extremely powerful in close-range combat with Seduce skill and Retreat attack.",
+    "zh": "看守阿尼: 行动缓慢，但擅长利用诱惑技能和铁锤攻击的近身战。"
+  },
+  "UI.img/JobFreeChange/122/0": {
+    "en": "This class utilizes Holy Power skills to increase its Attack Power and reduce damage taken. It can also conjure a hammer from pure light.",
+    "zh": "使用圣洁之力技能，用圣光之力提高攻击力和所受伤害减少率，可使用利用神圣之锤的各种技能。"
+  },
+  "UI.img/invasion/message/1/1": {
+    "en": "Sharp Attack",
+    "zh": "锐利的攻击"
+  },
+  "UI.img/invasion/message/1/2": {
+    "en": "Ultimate Skill",
+    "zh": "必杀技"
+  },
+  "UI.img/monsterCollection/title/1_0": {
+    "en": "Near Victoria",
+    "zh": "金银岛附近的岛"
+  },
+  "UI.img/JobFreeChange/522/1": {
+    "en": "Rapid Fire showers the enemy with bullets. Brain Scrambler inflicts fatal damage with a single hit. Scurvy Summons calls the crew of the Nautilus into battle. Broadside and Siege Bomber call in the Nautilus' artillery, marking the target with Firing Orders. Whaler's Potion strengthens your already-mighty body with the captain's spirit and enhances all summons.",
+    "zh": "用“金属风暴”以极快的速度向敌人施加子弹洗礼。“爆头”可用一击给敌人造成致命伤害。此外，通过“召唤船员”召唤诺特勒斯号的船员并指挥其一同参战。召唤诺特勒斯的强大兵器“战舰炮轰”和“种子炸弹”，通过“轰炸预告”设置船长的标识，即可使兵器齐击该位置。“不倦神酒”可以用舰长的气概振奋肉体，强化所有召唤兽。"
+  },
+  "UI.img/monsterCollection/title/9_0": {
+    "en": "Gate of the Past",
+    "zh": "过去之门"
+  },
+  "UI.img/EquipEssence/UIOpen_EventDate": {
+    "en": "This feature is not currently available.",
+    "zh": "当前无法使用。"
+  },
+  "UI.img/invasion/message/1/6": {
+    "en": "Chopstick",
+    "zh": "筷子"
+  },
+  "UI.img/monsterCollection/title/11_0": {
+    "en": "Arcane River",
+    "zh": "神秘河"
+  },
+  "UI.img/monsterCollection/title/1_1": {
+    "en": "Tower of Oz",
+    "zh": "起源之塔"
+  },
+  "UI.img/monsterCollection/title/7": {
+    "en": "Mu Lung Garden",
+    "zh": "武陵道院"
+  },
+  "UI.img/JobFreeChange/322/1": {
+    "en": "This class's crossbow is slower than a bow, but more powerful. Piercing Arrow fires an arrow that can skewer enemies even at long range. Snipe aims for the enemy's vital points, and can deal a fatal attack from a distance. When Piercing Arrow or Snipe hit a certain number of times, an Empowered technique kicks in, allowing you to use a powerful Empowered Piercing Arrow or Empowered Snipe in the next attack.",
+    "zh": "使用速度虽逊色于弓箭，但有着强大力量的弩。通过“穿透箭”发射连远处的敌人都可贯穿的箭矢。从远处射向敌人的“一击要害箭”可以减缓敌人的急速，进行更致命的攻击。穿透箭或一击要害箭命中一定次数以上时，“强化弓”准备完成，下一次攻击时可以使用“强力贯穿”或“增强型一击要害箭”。强化技能有着更大的威力。"
+  },
+  "UI.img/itemCollection/10/name": {
+    "en": "Maple Saint Weapon",
+    "zh": "11周年神圣武器"
+  },
+  "UI.img/JobFreeChange/522/0": {
+    "en": "This class fires barrages of bullets. It can also summon the brave crewmen and weapons of the Nautilus for various types of attacks.",
+    "zh": "可以使用短枪迅速向敌人发射子弹。还可召唤诺特勒斯的勇敢船员和兵器，发动各种攻击。"
+  },
+  "UI.img/JobFreeChange/322/0": {
+    "en": "This class specializes in using crossbows for long-ranged attacks. Each time you fire a certain number of shots, the next shot fills with powerful energy.",
+    "zh": "可以使用弩进行远距离攻击。攻击命中一定次数以上时，下一箭可以增加锐气，进行更强有力的攻击。"
+  },
+  "UI.img/invasion/message/1/11": {
+    "en": "German Suplex",
+    "zh": "德式拱桥摔"
+  },
+  "UI.img/monsterCollection/title/0_3": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/monsterCollection/title/12_1": {
+    "en": "Friends",
+    "zh": "好友"
+  },
+  "UI.img/monsterCollection/title/3_1": {
+    "en": "El Nath",
+    "zh": "冰峰雪域"
+  },
+  "UI.img/monsterCollection/title/4_3": {
+    "en": "Near Ludus Lake",
+    "zh": "时间静止之湖附近"
+  },
+  "UI.img/invasion/message/0/11": {
+    "en": "You're darker than...the darkness!",
+    "zh": "比黑暗更黑的人！"
+  },
+  "UI.img/JobFreeChange/222/0": {
+    "en": "This class specializes in lightning and ice magic. Ice attacks have a Freezing effect. Attacking with a powerful lightning magic, on an enemy that has Freezing effect stacks, will inflict even more damage.",
+    "zh": "使用雷和冰属性魔法。可对敌人进行冰属性攻击，使其冻结，用强力的雷魔法攻击叠加了冻结状态的敌人时，可以造成更大的伤害。"
+  },
+  "UI.img/invasion/boss/3": {
+    "en": "Arkarium",
+    "zh": "阿卡伊勒"
+  },
+  "UI.img/invasion/message/1/5": {
+    "en": "Wad of Money",
+    "zh": "钱捆"
+  },
+  "UI.img/bossArena/skill/0": {
+    "en": "Clear Status: Clears all Abnormal Statuses affecting you. Also clears advantageous effects, though! Cooldown: 4 sec",
+    "zh": "状态异常解除: 解除当前所中的状态异常，同时解除对自己有利的效果。冷却时间4秒"
+  },
+  "UI.img/itemCollection/3/name": {
+    "en": "6th Anniversary Pyrope Weapon",
+    "zh": "7周年黄金枫叶武器"
+  },
+  "UI.img/itemCollection/6/name": {
+    "en": "8th Anniversary Amethysian Weapon",
+    "zh": "9周年紫金枫叶武器"
+  },
+  "UI.img/JobFreeChange/112/0": {
+    "en": "This class mainly uses swords and axes, and possesses significant attack power. While attacking, you'll gain combo orbs, which can inflict great damage once fully charged.",
+    "zh": "主要使用剑或钝器，具有强大的攻击力。可以通过攻击积累斗气点数，造成更大的伤害，斗气点数充满时，可以发出强有力的攻击。"
+  },
+  "UI.img/itemCollection/9/name": {
+    "en": "Onyx Maple Secondary Weapon",
+    "zh": "10周年黑色辅助武器"
+  },
+  "UI.img/JobFreeChange/312/1": {
+    "en": "Possessing quick attack skills and mobility, this class facilitates fast-paced, technique-driven combat. It can fire nonstop arrows with Arrow Blaster, which can be used directly or placed in a location of your choice. Speed Mirage fires arrows fast enough to leave an afterimage. Each time you fire a certain number of shots, the afterimage pursues nearby enemies. Quiver Cartridge is a special arrowhead which lets you choose either a Magic Arrow or Blood Arrow. You can receive the effects of the special arrowhead every time you attack.",
+    "zh": "拥有攻击速度飞快的技能和机动力，可以呈现绚丽的战斗画面。可以直接使用“箭矢炮盘”或将其装作任意位置，不断发射箭矢，用快不见影的“闪光魔迹”攻击一定次数以上时，残影会发射箭矢，攻击周围的敌人。用特殊箭头“”选择魔法箭矢和吸血箭矢之一并进行攻击时，可以获得特殊箭头的效果。"
+  },
+  "UI.img/monsterCollection/title/11": {
+    "en": "Arcane River",
+    "zh": "神秘河"
+  },
+  "UI.img/monsterCollection/title/3_0": {
+    "en": "Orbis",
+    "zh": "天空之城"
+  },
+  "UI.img/EquipEssence/UIOpen_AlreadyTransmit": {
+    "en": "The Equipment Transfer has already been completed.",
+    "zh": "已经完成装备传授。"
+  },
+  "UI.img/monsterCollection/title/10_1": {
+    "en": "Grandis",
+    "zh": "格兰蒂斯"
+  },
+  "UI.img/invasion/message/1/10": {
+    "en": "Scissors",
+    "zh": "剪刀"
+  },
+  "UI.img/itemCollection/4/name": {
+    "en": "7th Anniversary Beryl Weapon",
+    "zh": "8周年冒险岛宝石武器"
+  },
+  "UI.img/monsterCollection/title/8_1": {
+    "en": "Dragon Forest",
+    "zh": "龙之林"
+  },
+  "UI.img/monsterCollection/title/5": {
+    "en": "Aqua Road",
+    "zh": "水下世界"
+  },
+  "UI.img/monsterCollection/title/11_2": {
+    "en": "Arcane River",
+    "zh": "神秘河"
+  },
+  "UI.img/JobFreeChange/232/1": {
+    "en": "This class has a variety of buff skills to support allies. Its holy power skills, such as Holy Fountain and Holy Water, restore HP even when party members aren't nearby. Dispel can remove abnormal status effects, and Resurrection can even revive dead party members. However, when you use Righteously Indignant to change the Angel of Benevolence to the Avenging Angel, the supportive Benevolence skills will instead become powerful Revenge skills. With that in mind, this class can be flexible.",
+    "zh": "拥有很多可以支援队员的增益技能。即使队员不在周围，也可恢复其体力的“神圣源泉”和“圣水”，解除状态异常的”净化“，复活死亡队员的”复活术“等，通过神圣的力量帮助队员。但是,如果通过“天使复仇”将慈爱天使技能转换成复仇天使，那么支援队员的”慈爱“技能就会变成具有强大威力的\"复仇\"技能，并根据情况灵活运用。"
+  },
+  "UI.img/JobFreeChange/122/1": {
+    "en": "Utilize Holy Power skills continuously to accumulate Light Charges. As your number of Light Charges increase, your Attack Power and HP Recovery increase, and your damage taken is reduced. Light Charges also empower Divine Charge and Blast to attack additional enemies. Skills like Combat Orders and Noble Demand, which empower your party members, Sacrosanctity, which grants temporary invincibility, and Divine Shield, which reduces the damage you take, can all help you go the distance in battle.",
+    "zh": "连续使用圣洁之力技能时，充能“神圣占有”。神圣占有充能越多，攻击力和治愈量增加，自己所受伤害减少。使用神圣之力的“神圣冲击”和“连环环破”每隔一定时间得到强化，攻击敌人。此外，可用“战斗命令”、“崇高防御”强化队员，使自己受到神的庇护，在长时间内处于无敌状态的“至圣领域”和受到攻击时生成保护罩的“庇护之甲”展现了卓越的生存能力。"
+  },
+  "UI.img/itemCollection/7/name": {
+    "en": "Pearl Maple Weapon",
+    "zh": "10周年白色武器"
+  },
+  "UI.img/itemCollection/8/name": {
+    "en": "Onyx Maple Weapon",
+    "zh": "10周年黑色武器"
+  },
+  "UI.img/invasion/message/2/0": {
+    "en": "I'LL FINISH YOU!",
+    "zh": "完啦啊啊啊啊啊啊!!"
+  },
+  "UI.img/invasion/boss/2": {
+    "en": "Von Leon",
+    "zh": "班·雷昂"
+  },
+  "UI.img/JobFreeChange/112/1": {
+    "en": "Activate Combo Attack for a chance to gaining combo orbs while attacking. Your Attack Power and Final Damage increase for each combo orb. When the combo orbs are fully charged, you can use Enhanced Raging Blow. Scarring Sword leaves an indelible piercing wound on the enemy, and increases damage when the pierced enemy is attacked. Flash Blade increases mobility by allowing you to charge forward and slash at the targeted enemy. You can even attack from a distance with Beam Blade, aiming and firing energy from your sword.",
+    "zh": "激活“斗气集中”后，每次攻击时，有一定概率累积“斗气点数”。每个斗气点数可增加攻击力和最终伤害。斗气点数充满时，可以使用强化的“终极打击”。此外，用“刺痕剑”给敌人留下无法抹去的刺伤，攻击有刺伤的敌人时，伤害增加。可以用快速冲向目标敌人并发动斩击的“暗影砍杀” 提高机动性，还可以用向特定位置挥出剑气的“灵刃双月”进行远程攻击。"
+  },
+  "UI.img/invasion/message/0/3": {
+    "en": "Bwa ha ha ha ha!",
+    "zh": "哈哈哈哈哈哈哈哈！"
+  },
+  "UI.img/invasion/message/1/12": {
+    "en": "Straight Shot",
+    "zh": "强力直线球"
+  },
+  "UI.img/JobFreeChange/222/1": {
+    "en": "Use Ice magic to Freeze the enemies. Hitting frozen enemies with Lightning magic inflicts more damage through Freezing Crush. The high-voltage Chain Lightning spreads through nearby enemies for a chain attack. You can instantly freeze enemies with Freezing Breath to prevent them from moving, as well as summon a Lightning Orb that inflicts great damage over time.",
+    "zh": "对敌人使用冰属性魔法，使其冻结。雷魔法命中处于冻结状态的敌人时，可以通过“冰冻强袭”造成更大的伤害。发射高压电流的“链环闪电“可以转移到周围的敌人身上，造成连环攻击。此外，可以用“极冻吐息” 将敌人瞬间冻住，使其无法动弹，还可用“闪电矛”在前方召唤闪电球，持续造成巨大的伤害。"
+  },
+  "UI.img/invasion/invasionStatus/after": {
+    "en": "Warriors, thank you for your help. Please come to the Northern Barracks and claim your rightful rewards.",
+    "zh": "感谢提供帮助的勇士们。请来北部营帐，接受奖励吧。"
+  },
+  "UI.img/monsterCollection/title/12": {
+    "en": "Friends",
+    "zh": "好友"
+  },
+  "UI.img/party/create/1": {
+    "en": "Let's party!",
+    "zh": "快去组队游戏吧，GoGo"
+  },
+  "UI.img/monsterCollection/title/6": {
+    "en": "Nihal Desert",
+    "zh": "尼哈沙漠"
+  },
+  "UI.img/monsterCollection/title/4_1": {
+    "en": "Ludibrium",
+    "zh": "玩具城"
+  },
+  "UI.img/invasion/invasionStatus/success": {
+    "en": "The enemies have retreated! %s delivered the finishing blow to the Commander!",
+    "zh": "已经击退了敌人！给予军团长致命一击的勇士就是%s！"
+  },
+  "UI.img/EquipEssence/Extract_Drop_Fail": {
+    "en": "This item cannot be extracted.",
+    "zh": "该道具无法提取出装备精髓。"
+  },
+  "UI.img/bossArena/boss/3": {
+    "en": "Dragonoir: Quickly use the jump skill twice to fly temporarily. You can attack and use skills during the flight, and there is a cooldown for flying.",
+    "zh": "幻龙：快速2次按下跳跃技能，可以飞行一定时间。飞行时可以进行攻击及施展技能。飞行具有冷却时间。"
+  },
+  "UI.img/invasion/boss/0": {
+    "en": "Magnus",
+    "zh": "麦格纳斯"
+  },
+  "UI.img/itemCollection/1/name": {
+    "en": "4th Anniversary Maple Cape",
+    "zh": "5周年冒险岛披风"
+  },
+  "UI.img/invasion/phase/2": {
+    "en": "The Invasion is intensifying!  More powerful enemies will appear!",
+    "zh": "军团长们的进攻正愈发凶猛！应该会出现强敌！"
+  },
+  "UI.img/invasion/message/2/7": {
+    "en": "The quality of the finishing blow is what separates me from you.",
+    "zh": "最后一击，这就是你和我的差距。"
+  },
+  "UI.img/monsterCollection/title/8_5": {
+    "en": "아즈모스 협곡",
+    "zh": "阿兹摩斯峡谷"
+  },
+  "UI.img/monsterCollection/title/8_2": {
+    "en": "Kritias",
+    "zh": "克里蒂亚斯"
+  },
+  "UI.img/JobFreeChange/512/0": {
+    "en": "This class uses knuckle-based fighting techniques to suppress enemies. With the power of the Sea Serpent, which materializes automatically when using fighting skills, it can deal additional attacks.",
+    "zh": "使用拳甲发动压制敌人的格斗技能，可以操控水龙之力。水龙之力在使用格斗技能自动实体化并对敌人发动额外攻击。"
+  },
+  "UI.img/monsterCollection/title/9": {
+    "en": "Temple of Time",
+    "zh": "时间神殿"
+  },
+  "UI.img/monsterCollection/title/4_0": {
+    "en": "Ludibrium",
+    "zh": "玩具城"
+  },
+  "UI.img/monsterCollection/title/0_5": {
+    "en": "Sleepywood",
+    "zh": "林中之城"
+  },
+  "UI.img/monsterCollection/title/7_1": {
+    "en": "Mu Lung Garden",
+    "zh": "武陵道院"
+  },
+  "UI.img/monsterCollection/title/80_0": {
+    "en": "Special",
+    "zh": "特殊"
+  },
+  "UI.img/invasion/boss/1": {
+    "en": "Hilla",
+    "zh": "希拉"
+  },
+  "UI.img/EquipEssence/Confirm_Drop_Fail": {
+    "en": "You can only select Equipment Essence items.",
+    "zh": "仅限使用装备精髓道具。"
+  },
+  "UI.img/monsterCollection/title/10_0": {
+    "en": "Grandis",
+    "zh": "格兰蒂斯"
+  },
+  "UI.img/EquipEssence/Confirm_UIOpen_Fail": {
+    "en": "You do not have an extracted essence.",
+    "zh": "没有已提取的装备精髓信息。"
+  },
+  "UI.img/monsterCollection/title/0_0": {
+    "en": "Victoria Island",
+    "zh": "金银岛"
+  },
+  "UI.img/JobFreeChange/512/1": {
+    "en": "This class hones its body into a living weapon, specializing in weakening enemies. Its affinity with the sea allows it to call the fearsome Sea Serpent for help in battle. The Sea Serpent skill periodically activates when using fighting skills. Activating the Serpent Scale, which gathers the traces that form every time the Sea Serpent materializes, allows use of the Assault skill, which is a more powerful Sea Serpent skill.",
+    "zh": "擅长利用自己的肉体制敌的格斗技能。此外，由于对大海的亲和力，可以使用实体化沉睡在汹涌大海中的水龙的力量的“海龙”技能。使用格斗技能时，每隔一定时间发动一次海龙技能。水龙实体化时会产生残痕，激活收集残痕的“水龙石”，即可使用更强大的水龙技能“突击”。"
+  },
+  "UI.img/party/create/2": {
+    "en": "Best party ever!",
+    "zh": "游戏就是要组队才好玩！"
+  },
+  "UI.img/JobFreeChange/332/0": {
+    "en": "An adventurer captivated by the allure of ancient artifacts, who fell under a powerful curse while exploring ruins deep in the forest and began to channel the curse's tainted energy. Uses the Ancient Bow by linking three archery skills to charge up the power of a relic, then expending the relic's built-up energy to loose powerful bolts of black, hex-touched energy.",
+    "zh": "曾是一位沉迷于古代遗物的冒险家，有着旺盛的好奇心，但在勘探过程中受到诅咒的影响，变得可以使用古代之力。通过使用远古弓与三个弓术衔接，可以补充遗物值并使用强大的技能。"
+  },
+  "UI.img/EquipEssence/Confirm_SameCharacter": {
+    "en": "You're attempting to transfer equipment to the character who originally extracted it. Transferred equipment may possess different attributes from the original, and your transfer will still be used up.\\nAre you sure you want to proceed?",
+    "zh": "正在使用提取过装备的角色进行装备传授。\\n传授的装备可能与原装备不同，但仍将消耗传授机会。\\n确定要继续吗？"
+  },
+  "UI.img/JobFreeChange/412/0": {
+    "en": "This class specializes in showering enemies with throwing stars from long range. More than that, many of the stars are imbued with magical talismans, which can attack enemies over a wide area.",
+    "zh": "从远处以极快的速度扔出多发飞镖，通过贴着含有各种力量的符咒的飞镖可大范围攻击敌人。"
+  },
+  "UI.img/JobFreeChange/412/1": {
+    "en": "The Quad Star skill allows fast and powerful throwing star attacks. Shadow Surge allows you to become one with the shadows and move in technique-driven combat. Assassin's Mark grants a chance to leave a mark on your target; the next attack on a marked enemy will cause several throwing stars to emerge, dealing additional damage to other enemies nearby. Showdown attacks multiple enemies with a shadow-powered shuriken.",
+    "zh": "使用快速掷出飞镖的”四连镖’“技能发动强力攻击，通过与影子融为一体的“影子突击”，可以展开绚丽的攻击。用“刺客标记”攻击敌人时， 有一定概率给敌人留下刺客标记，攻击带有标记的敌人时，其身上会射出数个飞镖，额外攻击周围的敌人。此外，可用在飞镖上贴上附着有暗影之力的符咒的“决战之巅”，攻击多个敌人。"
+  },
+  "UI.img/monsterCollection/title/2_1": {
+    "en": "Scrapyard",
+    "zh": "机械坟墓"
+  },
+  "UI.img/JobFreeChange/232/0": {
+    "en": "This class has beneficial skills that heal and support allies, such as the Angel of Benevolence. Conversely, the Angel of Benevolence can turn into the Avenging Angel, with skills specialized for attack.",
+    "zh": "可以以慈爱天使形象治愈友军并使用辅助增益技能。此外，还可将慈爱天使变为复仇天使，将增益技能变为有着强大威力的攻击特化技能。"
+  },
+  "UI.img/EquipEssence/Extract_UIOpen_Fail": {
+    "en": "This item's essence has already been extracted.",
+    "zh": "已提取该道具的精髓。"
+  },
+  "UI.img/EquipEssence/Extract_Process_Fail_Etc": {
+    "en": "Failed to extract essence.",
+    "zh": "装备精髓提取失败。"
+  },
+  "UI.img/invasion/message/0/4": {
+    "en": "Another foolish moth to my flames.",
+    "zh": "愚蠢的灯蛾，又飞过来一只。"
+  },
+  "UI.img/invasion/message/0/10": {
+    "en": "I'm going to dig a tunnel all the way to Chryse!",
+    "zh": "如果能从洞里穿过去，就能一直钻到克里塞！"
+  },
+  "UI.img/invasion/invasionStatus/start": {
+    "en": "We've detected signs of enemy invasion! Maplers, we need your help!",
+    "zh": "已经掌握到了军团长们的进攻征兆！我们需要冒险岛勇士们的帮助！"
+  },
+  "UI.img/JobFreeChange/132/0": {
+    "en": "This class specializes in spears and polearms, weapons with a long reach. It also summons the Evil Eye, a messenger of darkness, which can be used in various ways in battle. The contract with darkness allows a Dark Knight to ignore death, even after reaching 0 HP, and punish enemies for their insolence.",
+    "zh": "可以使用枪或矛攻击较大范围内的敌人。可以使用黑暗使者——灵魂助力，并灵活运用于战斗中。黑骑士即使血量降为0，也可根据黑暗契约无视死亡，惩罚敌人。"
+  },
+  "UI.img/monsterCollection/title/1": {
+    "en": "Near Victoria",
+    "zh": "金银岛附近的岛"
+  },
+  "UI.img/monsterCollection/title/2_0": {
+    "en": "Edelstein",
+    "zh": "埃德尔斯坦"
+  },
+  "UI.img/JobFreeChange/332/1": {
+    "en": "Relic Charge fills up the Relic Gauge every time you attack the enemy with Cardinal Force skills. Consume the Relic Gauge to use powerful Ancient Force skills, such as Glyph of Impalement and Enchant Force skills, whose effects are determined by the currently-displayed emblem (such as Combo Assault). Also, Bountiful skills and Relic Charge II give you a powerful effect every time the emblem is changed with Cardinal Force skills. Curseweaver inflicts the Ancient Curse debuff on the enemy, dealing as much damage as the stacked curse.",
+    "zh": "发动“遗物充能”时，每当用暗红之力技能攻击敌人时，将累积遗物值。消耗遗物值，就可以使用“共振之刃”等古代力量技能和“连珠突袭”等根据当前遗物纹样改变效果的古代力量技能。另外，发动“潜能~”技能和“遗物充能 II”，通过暗红之力改变遗物纹样时，可以获得强大效果。通过“诅咒转移”给敌人施加古代诅咒减益，叠加的诅咒越多，就可以给敌人造成更大的伤害。"
+  },
+  "UI.img/invasion/message/1/9": {
+    "en": "Void",
+    "zh": "虚空"
+  },
+  "UI.img/monsterCollection/title/10": {
+    "en": "Grandis",
+    "zh": "格兰蒂斯"
+  },
+  "UI.img/invasion/message/0/9": {
+    "en": "You attack me. I attack you!",
+    "zh": "伤害是一种等价交换！"
+  },
+  "UI.img/JobFreeChange/422/0": {
+    "en": "This class wields daggers, hiding behind a smokescreen or in the shadows before assassinating enemies with deadly consecutive attacks. Uses various skills in conjunction with Mesos, representing luck.",
+    "zh": "藏身于烟雾和阴影中后，用短剑连续发出致命攻击，刺杀敌人。可通过幸运地象征——硬币使用各种技能。"
+  },
+  "UI.img/invasion/message/0/5": {
+    "en": "Let us be united.",
+    "zh": "我们的愿望是统一…"
+  },
+  "UI.img/monsterCollection/title/8_0": {
+    "en": "Minar Forest",
+    "zh": "米纳尔森林"
+  },
+  "UI.img/invasion/message/2/5": {
+    "en": "I crashed and burned...",
+    "zh": "燃烧殆尽…一片空白…"
+  },
+  "UI.img/EquipEssence/Confirm_Process_Fail_Etc": {
+    "en": "Failed to convert the essence to equipment.",
+    "zh": "装备变换失败。"
+  },
+  "UI.img/invasion/message/2/10": {
+    "en": "Save yourself some trouble and yield to the last blow.",
+    "zh": "放弃最后一击吧……那样，你就可以轻松些……"
+  },
+  "UI.img/itemCollection/5/name": {
+    "en": "7th Anniversary Crimson Maple Weapon",
+    "zh": "8周年冒险岛铂武器"
+  },
+  "UI.img/bossArena/skill/2": {
+    "en": "Stun Attack: Adds a Stun effect to all attacks for 10 seconds. Damages opponent when in contact. Cooldown: 60 sec",
+    "zh": "眩晕攻击：10秒内所有攻击产生眩晕效果。如果自己的身体被对方碰到，对方会受到伤害。冷却时间60秒"
+  },
+  "UI.img/EquipEssence/Extract_Process_Fail_Exchange": {
+    "en": "Failed to extract essence.\\nPlease check your inventory.",
+    "zh": "装备精髓提取失败。 请确认背包。"
+  },
+  "UI.img/invasion/message/0/7": {
+    "en": "I'm the Master Thief Phantom. I'm many things, but I'm not a quitter.",
+    "zh": "我是怪盗幻影。是一个不懂放弃的男人。"
+  },
+  "UI.img/monsterCollection/title/4_2": {
+    "en": "Ellin Forest",
+    "zh": "艾琳森林"
+  },
+  "UI.img/invasion/message/2/11": {
+    "en": "What was the best moment of your life? For me, it was a second ago.",
+    "zh": "你最辉煌的瞬间是在什么时候呢？对我而言，就是制造出致命一击的瞬间，就像现在。"
+  },
+  "UI.img/invasion/message/2/4": {
+    "en": "I want more allowance!",
+    "zh": "增加零花钱！"
+  }
+}

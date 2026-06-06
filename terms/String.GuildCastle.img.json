@@ -1,0 +1,1310 @@
+{
+  "GuildCastle.img/RoomTemplate/6/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "这里是连接家族城堡所有场所的最基本也是最基础的一个空间.\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将这个空间点缀的即威严又美丽.\\n\\n大厅的一侧放置了名誉殿堂和奖杯展示窗. 呈现光辉足迹的此地，彰显着家族的地位."
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyReward_1": {
+    "en": "Can claim",
+    "zh": "可领取"
+  },
+  "GuildCastle.img/Research/Guild/16/desc": {
+    "en": "Sell items that utilize the power of the Energy Stone. (Because they require the Energy Stone's power, they can only be used in Guild Dungeons.) As the research proceeds, more items will be added to the sales list.\\r\\n\\r\\n#c[List of Additional Items Per Level]\\r\\n - Level 1: Energy Stone's Protection & Energy Stone's Grace\\r\\n - Level 2: Energy Stone's Blessing#",
+    "zh": "灵活使用能量石的力量，出售只在家族副本使用的道具。研究次数越多增加的道具也就越多。\\r\\n\\r\\n#c[各等级增加出售目录]\\r\\n-1级：在出售目录增加能量石庇护，能量石恩宠\\r\\n-2级：在出售目录增加能量石祝福#"
+  },
+  "GuildCastle.img/Research/Guild/24/desc": {
+    "en": "Increases library usage time. As research proceeds, you can stay in the library longer.",
+    "zh": "增加可使用图书馆的时间。随着研究推进，可以在图书馆停留更长时间。"
+  },
+  "GuildCastle.img/RoomTemplate/204/desc": {
+    "en": "What party will be held today? Open one of the gift boxes piled on the floor. Inside is the care and friendship of someone who wrapped it while thinking of you.",
+    "zh": "今天要举办哪种派对呢？\\n这里是光想想就让人无法入睡的令人心动的地方。\\n\\n从堆在地上的礼物箱里选择一个，打开看看吧。里面一定装满了某人边想着你边包装礼物的心意。"
+  },
+  "GuildCastle.img/Research/Guild/27/desc": {
+    "en": "Enhance the amount of traits distributed in the Library. As research proceeds, the range of traits you can obtain randomly increases.",
+    "zh": "强化图书馆随机倾向发放量。随着研究推进，随机获得的倾向范围增加。"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Confirm/Input": {
+    "en": "Please enter the meeting topic.\\r\\n (Maximum 18 characters)",
+    "zh": "请输入会议主题。\\r\\n（最多18个字）"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Confirm/Stop": {
+    "en": "Are you sure you want to end the meeting?\\r\\n(The bulletin board, and any ongoing voting, will be reset.)",
+    "zh": "是否结束会议？\\r\\n（重置留言板和进行中的投票。）"
+  },
+  "GuildCastle.img/Research/Personal/28/h": {
+    "en": "Increase maximum amount of random distribution: Add current energy level x {x:g} Sacred Symbol Selector Coupons",
+    "zh": "随机发放数量最大值增加：选择型原初徽章交换券增加当前能量等级x{x:g}个"
+  },
+  "GuildCastle.img/Room/Conference/Common/Notice/OnCooltime": {
+    "en": "You cannot do that right now.\\r\\nPlease wait <style color=\"red\">{}</> minutes, <style color=\"red\">{}</> seconds.",
+    "zh": "现在无法进行.\\r\\n<style color=\"yellow\">{}</>分<style color=\"yellow\">{}</>秒后请再使用."
+  },
+  "GuildCastle.img/Research/Guild/41/h": {
+    "en": "Increase the total number of default decoration storage slots to {maxDecoInventoryCount:g}",
+    "zh": "装饰保管箱默认栏共增加{maxDecoInventoryCount:g}格"
+  },
+  "GuildCastle.img/Research/Guild/6/name": {
+    "en": "Guild Castle: Room change cooldown reduction",
+    "zh": "家族城堡：变更房间冷却时间缩短"
+  },
+  "GuildCastle.img/Research/Guild/33/h": {
+    "en": "Added a total of {x:g} Medium Decorations to the Guild Castle Stage 2 [Final] 2nd floor",
+    "zh": "家族城堡2阶段[最终]2层添加中型装饰{x:g}个"
+  },
+  "GuildCastle.img/Research/Personal/10/desc": {
+    "en": "Research the dragon that lives in the Cache of Greed to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B2 Area 3 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c-强化在地下2层第3区域消灭怪物时获得的地区经验值发放量#\\r\\n仅适用于各个地区发放的固定经验值。"
+  },
+  "GuildCastle.img/Research/Guild/11/name": {
+    "en": "Training Area: Basic Combat Training",
+    "zh": "训练所：基础战斗训练"
+  },
+  "GuildCastle.img/Room/Conference/Common/Notice/Unknown": {
+    "en": "An unknown error has occurred.",
+    "zh": "发生未知错误。"
+  },
+  "GuildCastle.img/Research/Personal/32/desc": {
+    "en": "You can also investigate deep areas that require mighty Sacred Power.\\r\\n#c - Level 1: Can investigate Sacred Power Area 3#",
+    "zh": "可额外调查要求强大原初之力的深处区域。\\r\\n#c - 1级：可调查地下3层3区（原初之力3区）"
+  },
+  "GuildCastle.img/Research/Personal/14/h": {
+    "en": "Add a total of {x:g} items to the weekly Guild Castle reward list",
+    "zh": "每周家族城堡奖励目录中共增加{x:g}种道具"
+  },
+  "GuildCastle.img/Research/Personal/13/desc": {
+    "en": "Research the dragon that lives in the Cache to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B3 Area 2 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c-强化在地下3层第2区域消灭怪物时获得的地区经验值发放量#\\r\\n仅适用于各个地区发放的固定经验值。"
+  },
+  "GuildCastle.img/Research/Guild/28/desc": {
+    "en": "You can obtain the Party Room, which is one of the regular rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得普通房间之一的派对屋。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Research/Personal/8/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Arcane Power Area 1",
+    "zh": "在地下2层（神秘力量）区域消灭怪物额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Personal/1/h": {
+    "en": "Add {x:g} monsters to the Cache (max {y:g} monsters)",
+    "zh": "藏身处中可消灭的怪物增加{x:g}只（最大{y:g}只）"
+  },
+  "GuildCastle.img/Room/Library/Trait/Craft": {
+    "en": "Diligence",
+    "zh": "手技"
+  },
+  "GuildCastle.img/Research/Guild/39/desc": {
+    "en": "Adds various interior decorations to the Storage Room",
+    "zh": "在仓库增加各种装修道具。"
+  },
+  "GuildCastle.img/Research/Personal/8/name": {
+    "en": "Weekly Mission: Dragon Studies 1",
+    "zh": "每周任务：探究初级龙"
+  },
+  "GuildCastle.img/Research/Personal/22/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的道具最少获得量. \\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Personal/26/name": {
+    "en": "Guild Castle: Fast travel cooldown reduction",
+    "zh": "家族城堡：传送冷却时间缩短"
+  },
+  "GuildCastle.img/Research/Personal/13/name": {
+    "en": "Weekly Mission: Dragon Studies 5",
+    "zh": "每周任务：探究高级龙"
+  },
+  "GuildCastle.img/Research/Guild/30/desc": {
+    "en": "Increases the number of celebration items that can be purchased from Pit-a-Pat Gift Box in the Party Room.\\r\\n\\r\\n#c[List of Additional Items Per Level]\\r\\n - Level 1: Fresh Flower Garland\\r\\n - Level 2: Pink Bean Hot-Air Balloon\\r\\n - Level 3: Star Slime Garland\\r\\n - Level 4: Yeti Hot-Air Balloon\\r\\n - Level 5: Sparkle Fuzzy Garland#",
+    "zh": "派对屋的心动礼箱中增加可购买的庆祝用品种类。\\r\\n\\r\\n#c[额外贩卖目录]\\r\\n - 1级：清香花环\\r\\n - 2级：飘飘品克缤热气球\\r\\n - 3级：星星水晶泥花环\\r\\n - 4级：飘飘白雪人热气球\\r\\n - 5级：闪亮松软雪花花环#"
+  },
+  "GuildCastle.img/Research/Guild/33/desc": {
+    "en": "Increases the number of slots where you can place decorations in the Guild Castle Stage 2 [Final].",
+    "zh": "家族城堡2阶段[最终]中可放置装饰的栏位数量增加。"
+  },
+  "GuildCastle.img/Research/Guild/5/name": {
+    "en": "Guild Castle Stage 2: Final expansion",
+    "zh": "家族城堡2阶段：最终扩建"
+  },
+  "GuildCastle.img/GuildCastleTemplate/3/name": {
+    "en": "Stage 1 - Expanded",
+    "zh": "1阶段 -扩建型"
+  },
+  "GuildCastle.img/Research/Guild/13/h": {
+    "en": "Increase EXP obtained from swordsmanship training by {x:g}%",
+    "zh": "在剑术训练中获得的经验值提高{x:g}%"
+  },
+  "GuildCastle.img/RoomTemplate/205/desc": {
+    "en": "A place where the warmest sunlight shines down on the Guild Castle. A cup of leisurely tea, surrounded by green leaves, is the best way to erase the fatigue of a difficult adventure. Colorful seasonal flowers are waiting for your care.",
+    "zh": "家族城堡里阳光最充足的地方。\\n在绿叶的环绕中悠闲地品一杯茶，将冒险途中的疲惫一扫而光，这可谓是最棒的休息时间。\\n\\n随着季节交替，这里的花朵绽放又凋零，等待着你的照顾。"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Message/VoterCount": {
+    "en": "People",
+    "zh": "人"
+  },
+  "GuildCastle.img/Research/Guild/40/name": {
+    "en": "Interior Design: Dining Room",
+    "zh": "装修：餐室"
+  },
+  "GuildCastle.img/Research/Personal/5/h": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache to {x:g}\\r\\nTime Required to Complete Research: {ResearchTimeCost:g} minutes",
+    "zh": "可在藏身处消灭的怪物最大个数增加至{x:g}只"
+  },
+  "GuildCastle.img/Research/Personal/33/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Sacred Power Area 3",
+    "zh": "在原初之力第3区域消灭怪物后，额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Guild/22/h": {
+    "en": "Increase the list of background music that can be played on the piano to a maximum of {x:g} songs",
+    "zh": "可进行钢琴演奏的背景音乐目录最多增加{x:g}首"
+  },
+  "GuildCastle.img/Research/Guild/17/desc": {
+    "en": "Sell ​​items that can help you grow. As the research proceeds, more items will be added to the sales list.\\r\\n#c[List of Additional Items Per Level]\\r\\n - Level 1: Karma Powerful Rebirth Flame\\r\\n - Level 2: Nodestone\\r\\n - Level 3: Arcane Symbol Selector Coupon#",
+    "zh": "出售有利于成长的道具。随着研究推进，会添加新的道具。\\r\\n#c[添加出售物品]\\r\\n-1级：在出售物品中添加灵魂分解器\\r\\n-2级：在出售物品中添加核心宝石\\r\\n-3级：在出售物品中添加选择型神秘徽章交换券#"
+  },
+  "GuildCastle.img/Research/Personal/20/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 1",
+    "zh": "每周奖励：基础获得数量强化1"
+  },
+  "GuildCastle.img/Research/Guild/38/desc": {
+    "en": "Adds various interior decorations to the Living Room.",
+    "zh": "在客厅增加各种装修道具。"
+  },
+  "GuildCastle.img/RoomTemplate/1/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/GuildCastleTemplate/8/name": {
+    "en": "Stage 2 - Final",
+    "zh": "2阶段 -最终版"
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyMission_1": {
+    "en": "Complete",
+    "zh": "完成"
+  },
+  "GuildCastle.img/RoomTemplate/5/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "连接家族城堡所有地方，这是家族城堡的重要区域。\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将整个空间点缀得美丽而富有威严。\\n\\n大厅一边有名誉殿堂和奖杯陈列柜。这里记录了灿烂的足迹，彰显了家族的地位。"
+  },
+  "GuildCastle.img/RoomTemplate/203/name": {
+    "en": "Swimming Pool",
+    "zh": "泳池"
+  },
+  "GuildCastle.img/Research/Personal/11/desc": {
+    "en": "You can investigate deep areas that require Sacred Power. As the research proceeds, the area that can be investigated increases.\\r\\n#c - Level 1: Can investigate Sacred Power Area 1\\r\\n - Level 2: Can investigate Sacred Power Area 2#",
+    "zh": "可调查至需要原初之力的区域。随着研究推进，可调查的区域增加。\\r\\n#c - 1级：可调查地下3层1区（原初之力1区）\\r\\n - 2级：可调查地下3层2区（原初之力2区）#"
+  },
+  "GuildCastle.img/RoomTemplate/105/desc": {
+    "en": "A treasure trove of knowledge, featuring all kinds of books. Any good guild member owes it to themselves to spend time reading and immersing themselves in daily self-development. Here, the joy of learning is open to everyone. As long as you don't suffer from headaches.",
+    "zh": "汇集了各种书籍的知识宝库。\\n在阅读书籍的同时，专注开发自我，这样的时间对于优秀的家族成员来说是绝不能偷工减料的日常。\\n\\n任何人都能享受学习的喜悦。\\n当然，前提是你不会被头痛折磨。"
+  },
+  "GuildCastle.img/message/CastleChangeOnCooltime": {
+    "en": "Currently, the Guild Castle has a room that cannot be changed. After %m/%d/%Y %H:%M, you will be able to change the castle type.",
+    "zh": "有当前无法变更的房间。%Y年%m月%d日%H点%M分后城堡结束变更。"
+  },
+  "GuildCastle.img/RoomTemplate/3/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "连接家族城堡所有地方，这是家族城堡的重要区域。\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将整个空间点缀得美丽而富有威严。\\n\\n大厅一边有名誉殿堂和奖杯陈列柜。这里记录了灿烂的足迹，彰显了家族的地位。"
+  },
+  "GuildCastle.img/Research/Personal/13/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Sacred Power Area 2",
+    "zh": "在地下3层2区（原初之力2区）消灭怪物额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Guild/2/h": {
+    "en": "Change to Guild Castle Stage 1 [Final]",
+    "zh": "变更为家族城堡1阶段[最终]"
+  },
+  "GuildCastle.img/Research/Guild/10/h": {
+    "en": "Obtain Training Area",
+    "zh": "获得训练所"
+  },
+  "GuildCastle.img/Research/Personal/1/desc": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache. As you proceed with the research, you'll be able to investigate more of the Cache by defeating more monsters.",
+    "zh": "强化在藏身处可消灭的怪物最大数量。研究次数越多可消灭的怪物数量也就越多，可调查藏身处。"
+  },
+  "GuildCastle.img/Research/Personal/29/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 7",
+    "zh": "每周奖励：最大发放数量强化7"
+  },
+  "GuildCastle.img/Research/Guild/26/name": {
+    "en": "Library: Epiphany",
+    "zh": "图书馆：知识启蒙"
+  },
+  "GuildCastle.img/message/AlreadyPlacedDeco": {
+    "en": "This decoration is already being placed elsewhere. Would you like to collect it from the relevant location and place it back here?",
+    "zh": "该装饰已经布置在其他地方。是否从当前位置撤回，重新布置在这里？"
+  },
+  "GuildCastle.img/RoomTemplate/2/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "连接家族城堡所有地方，这是家族城堡的重要区域。\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将整个空间点缀得美丽而富有威严。\\n\\n大厅一边有名誉殿堂和奖杯陈列柜。这里记录了灿烂的足迹，彰显了家族的地位。"
+  },
+  "GuildCastle.img/RoomTemplate/205/name": {
+    "en": "Greenhouse",
+    "zh": "温室"
+  },
+  "GuildCastle.img/Research/Guild/29/desc": {
+    "en": "Increases the number of patissier items that can be purchased from Pit-a-Pat Gift Box in the Party Room.\\r\\n\\r\\n#c[List of Additional Items Per Level]\\r\\n - Level 1: Retro Cherry Cake\\r\\n - Level 2: Squirming Twisted Candle\\r\\n - Level 3: Sun and Moon Love Candle\\r\\n - Level 4: Delightful Digits Candle\\r\\n - Level 5: Pearlescent Cream Cake#",
+    "zh": "派对屋的心动礼箱中增加可购买的糕点师物品。\\r\\n\\r\\n#c[额外贩卖目录]\\r\\n - 1级：复古樱桃蛋糕\\r\\n - 2级：弯弯卷卷蜡烛\\r\\n - 3级：星星月亮我爱你蜡烛\\r\\n - 4级：哼唱数字蜡烛\\r\\n - 5级：珍珠鲜奶蛋糕\\r\\n - 6级：豪华芝士蛋糕#"
+  },
+  "GuildCastle.img/Research/Guild/11/desc": {
+    "en": "Increases the amount of basic EXP distributed in the Training Area.",
+    "zh": "强化在训练所中获得的基本经验值发放量。研究次数越多即可获得更多经验值。"
+  },
+  "GuildCastle.img/RoomTemplate/204/name": {
+    "en": "Party Room",
+    "zh": "派对屋"
+  },
+  "GuildCastle.img/Research/Guild/25/name": {
+    "en": "Library: Reading habits",
+    "zh": "图书馆：阅读习惯"
+  },
+  "GuildCastle.img/RoomTemplate/0/name": {
+    "en": "Throne Room",
+    "zh": "主卧室"
+  },
+  "GuildCastle.img/Research/Guild/37/h": {
+    "en": "Total number of decorations that can be placed in the Living Room increased to {x:g}. Total number of decorations that can be placed in the Storage Room increased to {y:g}.",
+    "zh": "客厅中共增加{x:g}件可放置的装饰，仓库中共增加{y:g}件可放置的装饰"
+  },
+  "GuildCastle.img/Room/Library/Trait/Will": {
+    "en": "Willpower",
+    "zh": "意志"
+  },
+  "GuildCastle.img/Research/Personal/22/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 3",
+    "zh": "每周奖励：基础获得数量强化3"
+  },
+  "GuildCastle.img/Research/Guild/4/h": {
+    "en": "Change to the Guild Castle Stage 2 [Expanded] with 6 rooms",
+    "zh": "变更为6个房间的家族城堡2阶段[扩建]"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Notice/EmptyText": {
+    "en": "Please enter both the title and item.",
+    "zh": "请输入题目和项目。"
+  },
+  "GuildCastle.img/GuildCastleTemplate/4/name": {
+    "en": "Stage 1 - Final",
+    "zh": "1阶段 -最终版"
+  },
+  "GuildCastle.img/message/noDecorationSlot": {
+    "en": "There are no slots to place decorations.",
+    "zh": "没有可放置装饰的栏位."
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyReward_0": {
+    "en": "Cannot claim",
+    "zh": "无法领取"
+  },
+  "GuildCastle.img/RoomTemplate/105/name": {
+    "en": "Library",
+    "zh": "图书馆"
+  },
+  "GuildCastle.img/Research/Guild/7/name": {
+    "en": "Obtain Room: Guild Safe",
+    "zh": "获得房间：家族金库"
+  },
+  "GuildCastle.img/Research/Tooltip/currentLevel": {
+    "en": "[Current Level: {}]",
+    "zh": "[当前等级：{}]"
+  },
+  "GuildCastle.img/Research/Personal/25/h": {
+    "en": "Activate Guild Castle fast travel",
+    "zh": "可立即前往房间的传送功能解锁"
+  },
+  "GuildCastle.img/Research/Personal/27/desc": {
+    "en": "Advanced rewards have been added to the Guild Castle's weekly reward list.\\r\\n#c[Additional Reward List]\\r\\n - Level 1: Add Sacred Symbol Selector Coupon\\r\\n - Level 2: Add Sol Erda Fragment#",
+    "zh": "在可通过每周家族城堡奖励获得的道具中添加高级奖励。\\r\\n#c[增加奖励目录]\\r\\n-1级：添加选择型原初徽章交换券\\r\\n-2级：添加索尔艾尔达碎片#"
+  },
+  "GuildCastle.img/Research/Personal/14/desc": {
+    "en": "The number of items obtainable from the Guild Castle's weekly reward has increased.\\r\\n#c[Additional Reward List]\\r\\n - Level 1: Add Karma Powerful Rebirth Flame\\r\\n - Level 2: Add Miracle Circulator x1 Coupon\\r\\n - Level 3: Add Karma Hard Cube#",
+    "zh": "每周家族城堡奖励中可获得的道具增加。\\r\\n#c[增加奖励目录]\\r\\n - 1级：奖励目录中增加宿命强大的涅槃火焰\\r\\n - 2级：奖励目录中增加500万极限能量石100%\\r\\n - 3级：奖励目录中增加星星（500个）交换券#"
+  },
+  "GuildCastle.img/Research/Personal/7/name": {
+    "en": "Weekly Mission: Cache Investigation 1",
+    "zh": "每周任务：调查藏身处1"
+  },
+  "GuildCastle.img/Research/Guild/4/name": {
+    "en": "Guild Castle Stage 2: Expanding room",
+    "zh": "家族城堡2阶段：扩建房间"
+  },
+  "GuildCastle.img/Research/Guild/19/desc": {
+    "en": "Sell items that promote kindness and sensitivity. As the research proceeds, more items are added.\\r\\n\\r\\n#c[List of Additional Sales Per Level]\\r\\n - Level 1: Add Kiddy Potion to the sales list\\r\\n - Level 2: Add Pew Pew Heart to the sales list\\r\\n - Level 3: Add Scatter Pollen to the sales list#",
+    "zh": "出售富含感性的道具。随着研究的不断进行，会添加新的道具。\\r\\n\\r\\n#c[各等级添加的出售物品]\\r\\n-1级：在出售列表中添加小巧秘药\\r\\n-2级：在出售列表中添加爱心满满\\r\\n-3级：在出售列表中添加花粉飞舞#"
+  },
+  "GuildCastle.img/Room/Conference/Common/Notice/NoticeboardUIClose": {
+    "en": "{} has ended the meeting.",
+    "zh": "{}已结束会议。"
+  },
+  "GuildCastle.img/Research/Guild/14/desc": {
+    "en": "Slightly increases the distribution amount of EXP you can obtain from the Accurate Shot Training Chair. When you do the research for the first time, you can purchase the chair at the Training Area. As you proceed with the research, the distribution amount increases little by little.\\r\\n#cTraining Area: Increases in accordance with the EXP given through basic combat training research.",
+    "zh": "小幅增加在百发百中训练椅上获得的经验值。初始研究时，可在训练所购买椅子，随着研究推进，获得量逐渐增长。\\r\\n#c通过训练所：基础战斗训练研究获得的经验值享受加倍效果。"
+  },
+  "GuildCastle.img/Research/Tooltip/ResearchTimeCost": {
+    "en": "Time Taken to Complete the Research: {} minutes",
+    "zh": "研究完成所需时间：{}分钟"
+  },
+  "GuildCastle.img/Research/Personal/15/h": {
+    "en": "Increase maximum amount of random distribution: Add {x:g} Nodestones",
+    "zh": "随机发放数量最大值增加：核心宝石增加{x:g}个"
+  },
+  "GuildCastle.img/Research/Guild/4/desc": {
+    "en": "Can expand the rooms of Guild Castle Stage 2. Before starting research, you can choose one of the left/right rooms.",
+    "zh": "可扩充家族城堡2阶段的房间。开始研究前可在左/右两侧房间中选择1个。"
+  },
+  "GuildCastle.img/RoomTemplate/102/desc": {
+    "en": "A training space for knights who have sworn allegiance to the guild. Work out by the light of that sword-shaped window, and enjoy your gains.",
+    "zh": "发誓为家族效忠的骑士们的训练场所。\\n面对从巨大的剑形窗户照进来的光，艰难训练的痛苦也会消失，只留下对训练成果的享受。"
+  },
+  "GuildCastle.img/Research/Guild/10/name": {
+    "en": "Obtain Room: Training Area",
+    "zh": "获得房间：训练所"
+  },
+  "GuildCastle.img/Research/Guild/38/h": {
+    "en": "Add interior decorations to the Living Room",
+    "zh": "客厅中增加装修物件"
+  },
+  "GuildCastle.img/RoomTemplate/202/desc": {
+    "en": "A place for feasting and friendship. Enjoy the melodies, or even play one yourself on the piano. The plants seem to perk up whenever someone performs.",
+    "zh": "可以让大家一起享用晚餐的空间。\\n从某处传来的优美旋律能够提高晚餐的格调。\\n\\n如果你想，也可以亲自坐在钢琴椅上。墙角的植物都会倾听你的演奏。"
+  },
+  "GuildCastle.img/Research/Personal/2/h": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache to {x:g}\\r\\nTime Required to Complete Research: {ResearchTimeCost:g} minutes",
+    "zh": "可在藏身处消灭的怪物最大个数增加至{x:g}只"
+  },
+  "GuildCastle.img/Research/Guild/8/name": {
+    "en": "Guild Safe: Increase safe quantity",
+    "zh": "家族金库：扩展金库数量"
+  },
+  "GuildCastle.img/Research/Guild/37/name": {
+    "en": "Expand decoration placement slots: Living Room/Storage Room",
+    "zh": "扩展装饰配置栏：客厅/仓库"
+  },
+  "GuildCastle.img/Research/Guild/31/name": {
+    "en": "Expand decoration placement slots: Stage 1 [Final]",
+    "zh": "扩展装饰配置栏：1阶段[最终]"
+  },
+  "GuildCastle.img/Research/Guild/7/h": {
+    "en": "Obtain Guild Safe",
+    "zh": "获得家族金库"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Message/Abstention": {
+    "en": "Abstain",
+    "zh": "弃权"
+  },
+  "GuildCastle.img/Research/Guild/32/name": {
+    "en": "Expand decoration placement slots: Stage 2 [Default]",
+    "zh": "扩展装饰配置栏：2阶段[基础]"
+  },
+  "GuildCastle.img/Research/Tooltip/requirementElem": {
+    "en": "#c* {} research level {} or higher#",
+    "zh": "#c- {} 研究 {}级以上#"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Message/End": {
+    "en": "Voting has been completed.",
+    "zh": "投票完毕。"
+  },
+  "GuildCastle.img/Research/Guild/41/desc": {
+    "en": "Expands the default number of decoration storage slots.",
+    "zh": "扩张装饰保管箱的基本栏个数。研究次数越多保管箱个数也就越多。"
+  },
+  "GuildCastle.img/Room/Library/Trait/Charm": {
+    "en": "Charm",
+    "zh": "魅力"
+  },
+  "GuildCastle.img/GuildCastleTemplate/2/name": {
+    "en": "Stage 1 - Expanded",
+    "zh": "1阶段 -扩建型"
+  },
+  "GuildCastle.img/RoomTemplate/202/name": {
+    "en": "Dining Room",
+    "zh": "餐室"
+  },
+  "GuildCastle.img/Research/Personal/23/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 4",
+    "zh": "每周奖励：基础获得数量强化4"
+  },
+  "GuildCastle.img/Research/Personal/18/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 4",
+    "zh": "每周奖励：最大发放数量强化4"
+  },
+  "GuildCastle.img/Research/Personal/4/h": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache to {x:g}\\r\\nTime Required to Complete Research: {ResearchTimeCost:g} minutes",
+    "zh": "可在藏身处消灭的怪物最大个数增加至{x:g}只"
+  },
+  "GuildCastle.img/Research/Personal/21/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 2",
+    "zh": "每周奖励：基础获得数量强化2"
+  },
+  "GuildCastle.img/Research/Personal/5/desc": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache. As you proceed with the research, you'll be able to investigate more of the Cache by defeating more monsters.",
+    "zh": "强化在藏身处可消灭的怪物最大数量。研究次数越多可消灭的怪物数量也就越多，可调查藏身处。"
+  },
+  "GuildCastle.img/message/DeleteInstalledDecoration": {
+    "en": "This decoration is currently placed in the Guild Castle. Destroying the decoration will automatically displace it. Are you sure you want to destroy it?",
+    "zh": "这是现在布置在家族城堡内的装饰。若破坏装饰，将会自动解除布置。确定要破坏吗？"
+  },
+  "GuildCastle.img/Research/Personal/24/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 5",
+    "zh": "每周奖励：基础获得数量强化5"
+  },
+  "GuildCastle.img/Research/Guild/37/desc": {
+    "en": "Increases the number of slots where you can place decorations in the Living Room and Storage Room.",
+    "zh": "在客厅和仓库增加可配置装饰的栏位个数。"
+  },
+  "GuildCastle.img/Research/Personal/26/h": {
+    "en": "Reduce cooldown of Guild Castle fast travel to {RoomTeleportCooltimeSeconds:g} seconds",
+    "zh": "可立即前往房间的传送功能的冷却时间缩短至{RoomTeleportCooltimeSeconds:g}秒"
+  },
+  "GuildCastle.img/Research/Guild/2/name": {
+    "en": "Guild Castle Stage 1: Final expansion",
+    "zh": "家族城堡1阶段：最终扩建"
+  },
+  "GuildCastle.img/Research/Personal/10/name": {
+    "en": "Weekly Mission: Dragon Studies 3",
+    "zh": "每周任务：探究龙3"
+  },
+  "GuildCastle.img/RoomTemplate/101/name": {
+    "en": "Conference Room",
+    "zh": "大会议室"
+  },
+  "GuildCastle.img/RoomTemplate/7/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "这里是连接家族城堡所有场所的最基本也是最基础的一个空间.\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将这个空间点缀的即威严又美丽.\\n\\n大厅的一侧放置了名誉殿堂和奖杯展示窗. 呈现光辉足迹的此地，彰显着家族的地位."
+  },
+  "GuildCastle.img/Research/Guild/15/h": {
+    "en": "Obtain Supply Station",
+    "zh": "获得补给站"
+  },
+  "GuildCastle.img/Research/Personal/16/h": {
+    "en": "Increase maximum amount of random distribution: Add {x:g} Nodestones, add {y:g} Arcane Symbol Selector Coupons",
+    "zh": "随机发放数量最大值增加：核心宝石增加{x:g}个，选择型神秘徽章交换券增加{y:g}个"
+  },
+  "GuildCastle.img/RoomTemplate/201/desc": {
+    "en": "A nest for all sorts of odds and ends.\\nThe gears on the wall are all that remains of the castle's old outer-wall clockwork. Looking at it, you feel more in touch with the castle's former residents.",
+    "zh": "放置各种杂物的地方。\\n墙上挂着巨大的发条零件，这是城堡外墙上曾经有过大时钟的最后线索。能感受到已经离开的城堡前主人的手艺。"
+  },
+  "GuildCastle.img/Research/Personal/7/h": {
+    "en": "Expand the area that can be investigated. Add {x:g} Arcane Power area(s).",
+    "zh": "地下扩大可调查区域，神秘力量区域增加"
+  },
+  "GuildCastle.img/Research/Personal/4/name": {
+    "en": "Weekly Mission: Monster Mow-Down 4",
+    "zh": "每周任务：消灭怪物数增加4"
+  },
+  "GuildCastle.img/Research/Personal/30/h": {
+    "en": "Increase the basic distribution amount: Add current energy level x {x:g} Sacred Symbol Selector Coupons, Add {y:g} Sol Erda Fragments",
+    "zh": "基本发放数量增加：选择型原初徽章交换券增加当前能量等级x{x:g}个、 索尔艾尔达碎片增加{y:g}个"
+  },
+  "GuildCastle.img/Research/Personal/11/h": {
+    "en": "Expand the area that can be investigated, add {x:g} Sacred Power areas",
+    "zh": "扩大可调查区域，原初之力区域增加{x:g}处"
+  },
+  "GuildCastle.img/Research/Personal/30/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 6",
+    "zh": "每周奖励：基础获得数量强化6"
+  },
+  "GuildCastle.img/Research/Guild/39/name": {
+    "en": "Interior Design: Storage Room",
+    "zh": "装修：仓库"
+  },
+  "GuildCastle.img/Research/Personal/33/desc": {
+    "en": "Research the dragon that lives in the Cache of Greed to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B3 Area 3 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c - 在地下3层3区（原初之力3区）消灭怪物时获得的地区经验值发放量强化#\\r\\n仅适用于按照地区发放的固定经验值。"
+  },
+  "GuildCastle.img/Research/Guild/19/name": {
+    "en": "Supply Station: Sensitivity items",
+    "zh": "补给站：感性物品"
+  },
+  "GuildCastle.img/message/RoomChangeOnCooltime": {
+    "en": "This room can be changed again after %m/%d/%Y %H:%M.",
+    "zh": "该房间可在%Y年%m月%d日%H点%M分之后再次变更。"
+  },
+  "GuildCastle.img/RoomTemplate/100/desc": {
+    "en": "A place to store guild assets.\\nFrom trivial odds and ends to valuable treasures, each object stored here is a valuable asset gathered for guild unity and cooperation. The diligent Harrison manages it meticulously, without missing anything.",
+    "zh": "这里有一个保管家族资产的巨大金库。\\n不论是微不足道的杂货，还是珍贵的金银珠宝，全都是为了家族的团结协作而收集的宝贵资产。细心诚实的哈里森负责管理，绝对不会漏掉任何一件物品。"
+  },
+  "GuildCastle.img/RoomTemplate/100/name": {
+    "en": "Guild Safes",
+    "zh": "家族金库"
+  },
+  "GuildCastle.img/Research/Guild/25/desc": {
+    "en": "The time required to acquire the traits can be shortened. The more research you do, the less time it takes to acquire those traits.",
+    "zh": "缩短获得倾向所需要的时间。随着研究推进，所需时间减少。"
+  },
+  "GuildCastle.img/Room/Library/Trait/Sense": {
+    "en": "Sensitivity",
+    "zh": "感性"
+  },
+  "GuildCastle.img/Research/Personal/16/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 2",
+    "zh": "每周奖励：最大发放数量强化2"
+  },
+  "GuildCastle.img/RoomTemplate/8/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/NoRecentMessage": {
+    "en": "There has been no new Guild Castle news for the past week.",
+    "zh": "近一周内没有新的家族城堡消息。"
+  },
+  "GuildCastle.img/Research/Guild/3/name": {
+    "en": "Guild Castle Stage 2: Castle upgrade",
+    "zh": "家族城堡2阶段：城堡升级"
+  },
+  "GuildCastle.img/Research/Personal/14/name": {
+    "en": "Weekly Reward: Add items",
+    "zh": "每周奖励：增加物品"
+  },
+  "GuildCastle.img/Research/Guild/34/name": {
+    "en": "Expand decoration placement slots: Guild Safe/Library",
+    "zh": "扩展装饰配置栏：家族金库/图书馆"
+  },
+  "GuildCastle.img/Research/Personal/29/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "每周家族城堡奖励中可获得道具的最大发放数量增加。在最小发放数量和最大发放数量间以相同的概率随机发放各个道具。\\r\\n#c每个道具通过各项研究增加的数量均按照计算后的总数值应用。#"
+  },
+  "GuildCastle.img/Room/Conference/Assemble/Confirm/Ask": {
+    "en": "You are invited to the guild Conference Room.\\r\\nUpon acceptance, you will be moved to the guild Conference Room immediately.",
+    "zh": "邀请你前往家族大会议室。\\r\\n点击同意后将立刻移动至大会议室。"
+  },
+  "GuildCastle.img/Research/Guild/7/desc": {
+    "en": "You can obtain the Guild Safe, which is one of the special rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得特殊房间之一的家族金库。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Research/Guild/21/desc": {
+    "en": "You can activate the function to change the background music on the piano. When you sit down at the piano, you can select the background music you want to play. The background music returns to the original background music when the performance ends.\\r\\n\\r\\n#c[Playable BGM List]\\r\\n - Raindrop Flower - Jazz Ver.\\r\\n - Illiyard Moor\\r\\n - Borderless\\r\\n - Neo Castle#",
+    "zh": "可激活在钢琴变更背景音乐的功能。坐在钢琴上即可选择想要播放的背景音乐。背景音乐演奏结束后回到原来的背景音乐。\\r\\n\\r\\n#c[可演奏BGM目录]\\r\\n - Raindrop Flower-Jazz Ver.\\r\\n - Illiyard Moor\\r\\n - Borderless\\r\\n - Neo Castle#"
+  },
+  "GuildCastle.img/Research/Personal/9/desc": {
+    "en": "Research the dragon that lives in the Cache of Greed to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B2 Area 2 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c-强化在地下2层第2区域消灭怪物时获得的地区经验值发放量#\\r\\n仅适用于各个地区发放的固定经验值。"
+  },
+  "GuildCastle.img/Research/Guild/15/desc": {
+    "en": "You can obtain the Supply Station, which is one of the special rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得特殊房间之一的补给站。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Confirm/Start": {
+    "en": "Would you like to hold this vote?",
+    "zh": "是否以该内容生成投票？"
+  },
+  "GuildCastle.img/Research/Personal/27/h": {
+    "en": "Add a total of {x:g} advanced items to the weekly Guild Castle reward list",
+    "zh": "每周家族城堡奖励目录中的高级道具共增加{x:g}种"
+  },
+  "GuildCastle.img/Research/Personal/9/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Arcane Power Area 2",
+    "zh": "神秘力量 2区域中，消灭怪物额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Guild/2/desc": {
+    "en": "Can be expanded to the final form of Guild Castle Stage 1.\\r\\n#cWhen the castle is expanded, all rooms and decoration placements are initialized to the default state.#",
+    "zh": "可扩展为家族城堡1阶段的最终形态。\\r\\n#cc城堡升级后，所有房间及装饰设置将重置为默认状态。#"
+  },
+  "GuildCastle.img/Research/Personal/33/name": {
+    "en": "Weekly Mission: Dragon Studies 6",
+    "zh": "每周任务：探究深层龙"
+  },
+  "GuildCastle.img/Research/Personal/28/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "每周家族城堡奖励中可获得道具的最大发放数量增加。在最小发放数量和最大发放数量间以相同的概率随机发放各个道具。\\r\\n#c每个道具通过各项研究增加的数量均按照计算后的总数值应用。#"
+  },
+  "GuildCastle.img/Research/Personal/6/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Cache",
+    "zh": "在藏身处中消灭怪物，额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Guild/33/name": {
+    "en": "Expand decoration placement slots: Stage 2 [Final]",
+    "zh": "扩展装饰配置栏：2阶段[最终]"
+  },
+  "GuildCastle.img/message/TeleportOnCooltime": {
+    "en": "It cannot be used yet, since it is still on cooldown.\\n[Time Remaining: {}]",
+    "zh": "冷却时间未结束无法使用。\\n[剩余时间：{}]"
+  },
+  "GuildCastle.img/Research/Personal/1/name": {
+    "en": "Weekly Mission: Monster Mow-Down 1",
+    "zh": "每周任务：消灭怪物数增加1"
+  },
+  "GuildCastle.img/RoomTemplate/8/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "这里是连接家族城堡所有场所的最基本也是最基础的一个空间.\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将这个空间点缀的即威严又美丽.\\n\\n大厅的一侧放置了名誉殿堂和奖杯展示窗. 呈现光辉足迹的此地，彰显着家族的地位."
+  },
+  "GuildCastle.img/message/GuildInventoryMesoCommission": {
+    "en": "There is a fee of {} Mesos. Would you like to pay that amount to store your Mesos here?",
+    "zh": "将会产生{}金币的手续费。是否支付这笔金额，保管金币？"
+  },
+  "GuildCastle.img/Research/Guild/29/name": {
+    "en": "Party Room: Patissier",
+    "zh": "派对屋：糕点师"
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyMission_2": {
+    "en": "Extra",
+    "zh": "增加完成"
+  },
+  "GuildCastle.img/Research/Tooltip/requirementTitle": {
+    "en": "#c[Prerequisites]#",
+    "zh": "#c[前提条件]#"
+  },
+  "GuildCastle.img/Research/Guild/24/h": {
+    "en": "Increase library usage time up to {duration:g} minutes",
+    "zh": "图书馆 使用时间最多增加至{duration:g}分钟"
+  },
+  "GuildCastle.img/Research/Personal/7/desc": {
+    "en": "You can investigate deep areas that require Arcane Power. As the research proceeds, the area that can be investigated increases.\\r\\n#c - Level 1: Can investigate Arcane Power Area 1\\r\\n - Level 2: Can investigate Arcane Power Area 2\\r\\n - Level 3: Can investigate Arcane Power Area 3#",
+    "zh": "可调查要求神秘力量的深处区域。\\r\\n#c - 可调查地下2层（神秘力量）区域#"
+  },
+  "GuildCastle.img/Research/Guild/18/name": {
+    "en": "Supply Station: Combat goods",
+    "zh": "补给站：战斗物品"
+  },
+  "GuildCastle.img/Research/Guild/1/h": {
+    "en": "Change to the Guild Castle Stage 1 [Expanded] with 3 rooms",
+    "zh": "变更为3个房间的家族城堡1阶段[扩建]"
+  },
+  "GuildCastle.img/RoomTemplate/5/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Research/Personal/32/h": {
+    "en": "Expand the area that can be investigated, add {x:g} mighty Sacred Power areas",
+    "zh": "扩大可调查区域，强大的原初之力区域增加{x:g}处"
+  },
+  "GuildCastle.img/Research/Personal/19/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最多奖励数量.奖励的发放数量会在最少和最多之间随机发放.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Personal/27/name": {
+    "en": "Weekly Reward: Add advanced items",
+    "zh": "每周奖励：添加高级物品"
+  },
+  "GuildCastle.img/message/SpecialRoomLimitReach": {
+    "en": "At the Guild Castle's current stage, only {} special rooms can be placed.",
+    "zh": "当前家族城堡阶段下，一共可布置{}个特殊房间。"
+  },
+  "GuildCastle.img/Research/Guild/40/desc": {
+    "en": "Adds various interior decorations to the Dining Room.",
+    "zh": "在餐室添加各种装饰小物件。"
+  },
+  "GuildCastle.img/Research/Guild/23/h": {
+    "en": "Obtain Library",
+    "zh": "获得图书馆"
+  },
+  "GuildCastle.img/Research/Guild/9/h": {
+    "en": "Increase the guild safe's maximum number of default slots to {maxInventoryCount:g}",
+    "zh": "家族金库的默认栏最大个数增加至{maxInventoryCount:g}个"
+  },
+  "GuildCastle.img/Research/Guild/14/h": {
+    "en": "Sell Archery Chair when reaching level 1 for the first time. Increase the EXP obtained from archery training by {x:g}%",
+    "zh": "首次达到1级时，出售箭术椅子,，在箭术训练中获得的经验值提高{x:g}%"
+  },
+  "GuildCastle.img/Research/Guild/27/name": {
+    "en": "Library: Enhance thinking skills",
+    "zh": "图书馆：思考能力强化"
+  },
+  "GuildCastle.img/Research/Guild/28/name": {
+    "en": "Obtain Room: Party Room",
+    "zh": "获得房间：派对屋"
+  },
+  "GuildCastle.img/RoomTemplate/3/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Research/Guild/18/desc": {
+    "en": "Sell brooches with gorgeous jewels. Can be equipped in a totem slot. As research proceeds, totems with slightly better stats will be added to the sales list.\\r\\n#c[List of Additional Items Per Level]\\r\\n - Level 1: Guild Castle Blue Brooch\\r\\n - Level 2: Guild Castle Red Brooch\\r\\n - Level 3: Guild Castle Green Brooch#",
+    "zh": "出售装有华丽宝石的胸针。可装备在图腾栏。研究次数越多即可增加属性更佳的图腾。\\r\\n#c[各等级增加出售目录]\\r\\n-1级：在出售目录增加家族城堡蓝色胸针\\r\\n-2级：在出售目录增加家族城堡红色胸针\\r\\n-3级：在出售目录增加家族城堡绿色胸针#"
+  },
+  "GuildCastle.img/Research/Guild/23/name": {
+    "en": "Obtain Room: Library",
+    "zh": "获得房间：图书馆"
+  },
+  "GuildCastle.img/GuildCastleTemplate/5/name": {
+    "en": "Stage 2 - Default",
+    "zh": "2阶段 -基础型"
+  },
+  "GuildCastle.img/Research/Personal/6/desc": {
+    "en": "Increases the amount of distributed EXP for defeating monsters in the Cache.",
+    "zh": "强化藏身处消灭的怪物经验值发放量.\\r\\n#c - 强化消灭怪物时获得的默认经验发放量#\\r\\n但各地区固定经验(区域经验值)不包含在强化范围内."
+  },
+  "GuildCastle.img/Research/Guild/19/h": {
+    "en": "Add a total of {x:g} new items to the Susan's sensitivity tab sales list",
+    "zh": "苏赞的感性标签出售物品目录中共新增{x:g}种新道具"
+  },
+  "GuildCastle.img/RoomTemplate/200/name": {
+    "en": "Living Room",
+    "zh": "客厅"
+  },
+  "GuildCastle.img/Research/Personal/15/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 1",
+    "zh": "每周奖励：最大发放数量强化1"
+  },
+  "GuildCastle.img/Research/Guild/30/name": {
+    "en": "Party Room: Celebration items",
+    "zh": "派对屋：庆祝用品"
+  },
+  "GuildCastle.img/Research/Tooltip/masterLevel": {
+    "en": "[Master Level: {}]",
+    "zh": "[能手级别：{}]"
+  },
+  "GuildCastle.img/Research/Personal/24/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的道具最少获得量. \\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Guild/10/desc": {
+    "en": "You can obtain the Training Area, which is one of the special rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得特殊房间之一的训练所。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Research/Guild/25/h": {
+    "en": "Reduce the time it takes to acquire traits to {x:g} seconds",
+    "zh": "获得倾向所需的时间缩短至{x:g}秒"
+  },
+  "GuildCastle.img/Research/Guild/24/name": {
+    "en": "Library: Usage time",
+    "zh": "图书馆：使用时间"
+  },
+  "GuildCastle.img/Research/Guild/12/name": {
+    "en": "Training Area: Increase Available Training Time",
+    "zh": "训练所：延长训练时间"
+  },
+  "GuildCastle.img/Research/Personal/12/desc": {
+    "en": "Research the dragon that lives in the Cache to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B3 Area 1 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c - 在地下3层1区（原初之力1区）消灭怪物时获得的地区经验值发放量强化#\\r\\n仅适用于按照地区发放的固定经验值。"
+  },
+  "GuildCastle.img/Research/Guild/21/h": {
+    "en": "Activate the piano-playing function. 4 songs are available at first.",
+    "zh": "钢琴演奏功能解锁，默认提供4首曲子"
+  },
+  "GuildCastle.img/Research/Personal/11/name": {
+    "en": "Weekly Mission: Cache Investigation 2",
+    "zh": "每周任务：调查藏身处2"
+  },
+  "GuildCastle.img/Research/Guild/35/desc": {
+    "en": "Increase the number of slots where you can place decorations in the Supply Station and Party Room.",
+    "zh": "增加补给站和派对屋中可放置装饰的栏位数量。"
+  },
+  "GuildCastle.img/Research/Guild/14/name": {
+    "en": "Training Area: Enhance archery training",
+    "zh": "训练所：箭术训练强化"
+  },
+  "GuildCastle.img/Research/Guild/32/desc": {
+    "en": "Increases the number of slots where you can place decorations in the Guild Castle Stage 2 [Default].",
+    "zh": "家族城堡2阶段[默认]中可放置装饰的栏位数量增加。"
+  },
+  "GuildCastle.img/Research/Personal/29/h": {
+    "en": "Increase maximum amount of random distribution: Add current energy level x {x:g} Sol Erda Fragments",
+    "zh": "随机发放数量最大值增加：索尔艾尔达碎片增加当前能量等级x{x:g}个"
+  },
+  "GuildCastle.img/message/onUserLeaveGuild": {
+    "en": "Items or quests that were only available in your previous guild have been removed.",
+    "zh": "仅限在之前所隶属家族中使用的道具和任务已删除。"
+  },
+  "GuildCastle.img/Research/Guild/12/desc": {
+    "en": "Increases Training Area hours. As research proceeds, you can stay in the Training Area longer.",
+    "zh": "增加可使用训练所的时间。研究次数越多即可在训练所停留更长时间。"
+  },
+  "GuildCastle.img/RoomTemplate/103/desc": {
+    "en": "The power of the Divine Anvil awaits anyone who challenges their limits. Grow your strength, and earn your guildmates' recognition.",
+    "zh": "神圣的砧子力量为所有挑战极限的人敞开。\\n祝愿你能在所有人的祝福下，将自己更为强大的样貌展现给所有家族成员。"
+  },
+  "GuildCastle.img/Research/Guild/30/h": {
+    "en": "Add a total of {x:g} new celebration items to the Pit-a-Pat Gift Box sale item list",
+    "zh": "心动礼箱出售物品目录中共新增{x:g}种庆祝用品道具"
+  },
+  "GuildCastle.img/Research/Guild/26/h": {
+    "en": "Accumulate 500 daily trait points, regardless of the type, then activate the function that randomly gives traits points when clicking on the bookshelf.",
+    "zh": "解锁功能：无关种类，每日累积获得500点倾向后，点击书柜时，随机获得倾向点数"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Notice/InvalidText": {
+    "en": "You can't enter profanity while voting.",
+    "zh": "投票中不能输入禁用语。"
+  },
+  "GuildCastle.img/Research/Guild/9/name": {
+    "en": "Guild Safe: Inventory expansion",
+    "zh": "家族金库：扩展背包"
+  },
+  "GuildCastle.img/Research/Guild/42/name": {
+    "en": "Supply Station: Limited sale",
+    "zh": "补给站：限定销售"
+  },
+  "GuildCastle.img/Research/Personal/30/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "每周家族城堡奖励中可获得道具的最小发放数量增加。各个道具确定按最小数量以上进行发放。\\r\\n#c每个道具通过各项研究增加的数量均按计算后的总数值应用。#"
+  },
+  "GuildCastle.img/Research/Personal/6/name": {
+    "en": "Weekly Mission: Buff Support",
+    "zh": "每周任务：增益支援"
+  },
+  "GuildCastle.img/Research/Personal/22/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Karma Powerful Rebirth Flame, add {y:g} Karma Hard Cube",
+    "zh": "基本发放数量增加 : 宿命强大的涅槃火焰增加{x:g}个, 星星500个交换券增加{y:g}个"
+  },
+  "GuildCastle.img/RoomTemplate/103/name": {
+    "en": "Enhancement Altar",
+    "zh": "强化祭坛"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Notice/InvalidText": {
+    "en": "You can't enter profanity in the meeting topic.",
+    "zh": "会议主题不能输入禁用语。"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Notice/FailOnChangeSubject": {
+    "en": "The meeting topic cannot be changed while the meeting is in progress.",
+    "zh": "会议进行中，无法变更会议主题。"
+  },
+  "GuildCastle.img/RoomTemplate/6/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Notice/NotInConference": {
+    "en": "There is no meeting in progress right now.\\r\\nPlease enter a meeting topic on the bulletin board.",
+    "zh": "当前不在会议中。\\r\\n请在留言板输入会议主题。"
+  },
+  "GuildCastle.img/Research/Guild/35/name": {
+    "en": "Expand decoration placement slots: Supply Station/Party Room",
+    "zh": "扩展装饰配置栏：补给站/派对屋"
+  },
+  "GuildCastle.img/Research/Guild/3/h": {
+    "en": "Change to Guild Castle Stage 2 [Default]",
+    "zh": "变更为家族城堡2阶段[基础]"
+  },
+  "GuildCastle.img/Research/Guild/42/h": {
+    "en": "Once a day, a random android appears in the Oliver's sensitivity tab sales list, with a {x:g}% chance.",
+    "zh": "奥利弗的感性标签出售物品目录中，每天有一次机会以{x:g}%的概率出现1种智能机器人"
+  },
+  "GuildCastle.img/message/TeleportResearchRequired": {
+    "en": "You must complete the {} research project to use Room Teleport.",
+    "zh": "完成{}研究后才可以使用房间传送。"
+  },
+  "GuildCastle.img/Room/Conference/NoticeBoard/Message/Started": {
+    "en": "Please be respectful and considerate of others.",
+    "zh": "请尊重并体谅对方。"
+  },
+  "GuildCastle.img/Research/Guild/41/name": {
+    "en": "Decoration storage slot expansion",
+    "zh": "装饰保管栏扩张"
+  },
+  "GuildCastle.img/Research/Guild/6/h": {
+    "en": "Cooldown after room change reduced to {RoomChangeCooltime:g} minutes",
+    "zh": "变更房间后，冷却时间减少至{RoomChangeCooltime:g}分钟"
+  },
+  "GuildCastle.img/message/DecoInventoryStoreAll": {
+    "en": "Do you want to cancel the placement of all the decorations placed on the castle and put them in your inventory?",
+    "zh": "是否撤销城堡中已布置的所有装饰，收入背包？"
+  },
+  "GuildCastle.img/Research/Guild/34/desc": {
+    "en": "Increase the number of slots where you can place decorations in the Guild Safe and Library.",
+    "zh": "增加家族金库及图书馆可配置的装饰栏位数量."
+  },
+  "GuildCastle.img/Research/Personal/28/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 6",
+    "zh": "每周奖励：最大发放数量强化6"
+  },
+  "GuildCastle.img/Research/Guild/8/h": {
+    "en": "Activate the general storage keeper function when reaching Level 1 for the first time. Number of safes available: {x:g}",
+    "zh": "首次达到1级时，普通仓库管理员功能解锁，可使用的金库个数：{x:g}个"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Notice/OnVote": {
+    "en": "Voting is in progress.",
+    "zh": "当前正在投票。"
+  },
+  "GuildCastle.img/Research/Guild/16/h": {
+    "en": "Add a total of {x:g} new items to Susan's supply tab sales list",
+    "zh": "苏赞的补给标签出售物品目录中共新增{x:g}种新道具"
+  },
+  "GuildCastle.img/Research/Guild/36/desc": {
+    "en": "Increase the number of slots where you can place decorations in the Training Area and Dining Room.",
+    "zh": "增加训练所和餐室中可放置装饰的栏位数量。"
+  },
+  "GuildCastle.img/Research/Personal/17/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最多奖励数量.奖励的发放数量会在最少和最多之间随机发放.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Guild/8/desc": {
+    "en": "Increases the number of safes. When you do the initial research, the general storage function is activated, and as the research proceeds, the maximum number of safes that can be used increases gradually.",
+    "zh": "增加金库数量。最初研究时，激活普通仓库功能，随着研究推进，可使用的最大金库数量逐渐增加。"
+  },
+  "GuildCastle.img/Research/Personal/20/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Nodestone",
+    "zh": "基本发放数量增加：核心宝石增加{x:g}个"
+  },
+  "GuildCastle.img/Room/Conference/Vote/Message/RemainTime": {
+    "en": "The voting will end in moments.",
+    "zh": "秒后投票结束。"
+  },
+  "GuildCastle.img/Research/Personal/2/desc": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache. As you proceed with the research, you'll be able to investigate more of the Cache by defeating more monsters.",
+    "zh": "强化在藏身处可消灭的怪物最大数量。研究次数越多可消灭的怪物数量也就越多，可调查藏身处。"
+  },
+  "GuildCastle.img/Research/Guild/34/h": {
+    "en": "The total number of decorations that can be placed in the Guild Safe has increased to {x:g}. The total number of decorations that can be placed in the Library has increased to {y:g}.",
+    "zh": "家族金库增加可配置的装饰{x:g}个，图书馆增加可配置的装饰{y:g}个"
+  },
+  "GuildCastle.img/Research/Guild/13/desc": {
+    "en": "Slightly increases the distribution amount of EXP you can obtain from the Wind Resistant Training Chair. As you proceed with the research, the distribution amount increases little by little.\\r\\n#cTraining Area: Adds a multiplier to the EXP given through basic combat training research.",
+    "zh": "小幅增加在凌风训练椅上获得的经验值。随着研究推进，获得量逐渐增长。\\r\\n#c通过训练所：基础战斗训练研究获得的经验值享受加倍效果。"
+  },
+  "GuildCastle.img/Research/Guild/15/name": {
+    "en": "Obtain Room: Supply Station",
+    "zh": "获得房间：补给站"
+  },
+  "GuildCastle.img/Research/Guild/21/name": {
+    "en": "Dining Room: Play the Piano",
+    "zh": "餐室：钢琴演奏"
+  },
+  "GuildCastle.img/Research/Guild/31/h": {
+    "en": "Added a total of {x:g} Medium Decoration slots to the Guild Castle Stage 1 [Final] 1st floor",
+    "zh": "家族城堡1阶段[最终]1层中添加装饰栏{x:g}个"
+  },
+  "GuildCastle.img/Research/Personal/20/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最少奖励数量.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/GuildCastleTemplate/1/name": {
+    "en": "Stage 1 - Default",
+    "zh": "1阶段 -基础型"
+  },
+  "GuildCastle.img/Research/Guild/20/h": {
+    "en": "Obtain Dining Room",
+    "zh": "获得餐室"
+  },
+  "GuildCastle.img/Research/Personal/24/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Arcane Symbol Selector Coupon",
+    "zh": "基本发放数量增加 : 选择型神秘徽章兑换券增加到{x:g}个"
+  },
+  "GuildCastle.img/Research/Personal/32/name": {
+    "en": "Weekly Mission: Cache Investigation 3",
+    "zh": "每周任务：藏身处调查3"
+  },
+  "GuildCastle.img/Research/Personal/5/name": {
+    "en": "Weekly Mission: Monster Mow-Down 5",
+    "zh": "每周任务：消灭怪物数增加5"
+  },
+  "GuildCastle.img/Research/Personal/21/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Arcane Symbol Selector Coupon",
+    "zh": "基本发放数量增加：选择型神秘徽章交换券增加{x:g}张"
+  },
+  "GuildCastle.img/Research/Guild/13/name": {
+    "en": "Training Area: Enhance swordsmanship training",
+    "zh": "训练所：剑术训练强化"
+  },
+  "GuildCastle.img/Research/Guild/22/name": {
+    "en": "Dining Room: Brilliant Performance",
+    "zh": "餐室：华丽演奏"
+  },
+  "GuildCastle.img/Research/Personal/18/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最多奖励数量.奖励的发放数量会在最少和最多之间随机发放.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Guild/20/desc": {
+    "en": "You can obtain the Dining Room, which is one of the regular rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得普通房间之一的餐室。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Research/Guild/16/name": {
+    "en": "Supply Station: Energy Stone",
+    "zh": "补给站：能量石"
+  },
+  "GuildCastle.img/RoomTemplate/203/desc": {
+    "en": "A small watery getaway for the Guild Castle. Swimming with everyone provides a pleasant escape from your day-to-day work.\\n\\nNot a swimmer? No worries, you can always lie back and relax by the poolside. Those colorful tubes are calling you!",
+    "zh": "家族城堡的小型水族馆。\\n大家一起游泳，在乏味的日常生活中度过愉快时光吧。\\n\\n你不擅长游泳？那也可以坐在边上，享受悠闲。形形色色的游泳圈在向你打招呼。哎呀，借口不管用了呢。"
+  },
+  "GuildCastle.img/Research/Guild/40/h": {
+    "en": "Add interior decorations in the Dining Room",
+    "zh": "餐室中增加装修物件"
+  },
+  "GuildCastle.img/message/DeleteDecoration": {
+    "en": "Are you sure you want to destroy the {} decoration? Destroyed decorations cannot be restored.",
+    "zh": "是否破坏{}装饰？破坏的装饰无法恢复。"
+  },
+  "GuildCastle.img/RoomTemplate/104/desc": {
+    "en": "A place for various Guild Castle supplies. These items support the guild members' overall activities, from recreation to romance.",
+    "zh": "这里负责家族城堡的各种补给物资。\\n这里有各种各样的物品用以支援所有家族成员的活动。生活的便利、成长的帮助，甚至还有小小的浪漫，应有尽有。"
+  },
+  "GuildCastle.img/RoomTemplate/101/desc": {
+    "en": "Important guild issues deserve to be discussed with class and professionalism. Here in the Conference Room, your guild members can come together to make plans, resolve their differences, and face the world with a united front.",
+    "zh": "讨论家族的重大问题容不得半点马虎。\\n想实现团结的意志，就先和所有成员一起讨论家族的发展方向吧。\\n\\n所有的一切都将从这里，这个大会议室开始。"
+  },
+  "GuildCastle.img/Research/Personal/19/h": {
+    "en": "Increase maximum amount of random distribution: Add {x:g} Karma Hard Cube, add {y:g} Nodestone",
+    "zh": "随机发放数量最大值增加：星星（500个）交换券增加{x:g}个，选择型神秘徽章交换券增加{y:g}个"
+  },
+  "GuildCastle.img/Research/Guild/1/desc": {
+    "en": "You can expand one of the rooms of Guild Castle Stage 1. Before starting this research project, you can choose one of the left/right rooms.\\r\\n#cWhen the castle is expanded, all rooms and decorations placements are initialized to the default state.#",
+    "zh": "可扩充家族城堡1阶段的房间。开始研究前在左/右两侧房间中选择1个。\\r\\n#c城堡升级后，所有房间及装饰设置将重置为默认状态。#"
+  },
+  "GuildCastle.img/Research/Personal/3/name": {
+    "en": "Weekly Mission: Monster Mow-Down 3",
+    "zh": "每周任务：消灭怪物数增加3"
+  },
+  "GuildCastle.img/RoomTemplate/7/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Research/Personal/4/desc": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache. As you proceed with the research, you'll be able to investigate more of the Cache by defeating more monsters.",
+    "zh": "强化在藏身处可消灭的怪物最大数量。研究次数越多可消灭的怪物数量也就越多，可调查藏身处。"
+  },
+  "GuildCastle.img/Research/Guild/5/h": {
+    "en": "Change to Guild Castle Stage 2 [Final]",
+    "zh": "变更为家族城堡2阶段[最终]"
+  },
+  "GuildCastle.img/Research/Personal/31/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "每周家族城堡奖励中可获得道具的最小发放数量增加。各个道具确定按最小数量以上进行发放。\\r\\n#c每个道具通过各项研究增加的数量均按计算后的总数值应用。#"
+  },
+  "GuildCastle.img/Research/Personal/8/desc": {
+    "en": "Research the dragon that lives in the Cache of Greed to enhance the amount of earnable EXP.\\r\\n#c - Increase the amount of EXP distributed in B2 Area 1 upon defeating enemies#.\\r\\nApplies only to the fixed EXP given in the specified area.",
+    "zh": "研究在藏身处栖息的龙，强化经验值发放量。\\r\\n#c - 在地下2层区域消灭怪物时获得的地区经验值发放量强化#\\r\\n仅适用于按照地区发放的固定经验值。"
+  },
+  "GuildCastle.img/RoomTemplate/4/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "连接家族城堡所有地方，这是家族城堡的重要区域。\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将整个空间点缀得美丽而富有威严。\\n\\n大厅一边有名誉殿堂和奖杯陈列柜。这里记录了灿烂的足迹，彰显了家族的地位。"
+  },
+  "GuildCastle.img/Research/Personal/31/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Sacred Symbol Selector Coupons, Add current energy level + {y:g} Sol Erda Fragments",
+    "zh": "基本发放数量增加：选择型原初徽章交换券增加{x:g}个、 索尔艾尔达碎片增加当前能量等级+{y:g}个"
+  },
+  "GuildCastle.img/Research/Guild/1/name": {
+    "en": "Guild Castle Stage 1: Expanding room",
+    "zh": "家族城堡1阶段：扩建房间"
+  },
+  "GuildCastle.img/Research/Guild/39/h": {
+    "en": "Add interior decorations to the Storage Room",
+    "zh": "仓库中增加装修物件"
+  },
+  "GuildCastle.img/Research/Personal/15/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最多奖励数量.奖励的发放数量会在最少和最多之间随机发放.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Personal/18/h": {
+    "en": "Increase maximum amount of random distribution: Add {x:g} Miracle Circulator Coupons, add {y:g} Nodestones",
+    "zh": "随机发放数量最大值增加：500万极限能量石100%增加{x:g}个，核心宝石增加{y:g}个"
+  },
+  "GuildCastle.img/Research/Personal/2/name": {
+    "en": "Weekly Mission: Monster Mow-Down 2",
+    "zh": "每周任务：消灭怪物数增加2"
+  },
+  "GuildCastle.img/RoomTemplate/1/desc": {
+    "en": "A basic, fundamental space that connects the Guild Castle's rooms together.\\nThe marble, with warm light, promotes a beautiful, dignified ambiance, as does the vividly embroidered flag.\\n\\nOne side of the lobby has a Hall of Fame and trophy case. Many great heroes set foot here.",
+    "zh": "连接家族城堡所有地方，这是家族城堡的重要区域。\\n温暖的阳光洒落在大理石上，鲜明的徽章旌旗将整个空间点缀得美丽而富有威严。\\n\\n大厅一边有名誉殿堂和奖杯陈列柜。这里记录了灿烂的足迹，彰显了家族的地位。"
+  },
+  "GuildCastle.img/GuildCastleTemplate/6/name": {
+    "en": "Stage 2 - Expanded",
+    "zh": "2阶段 -扩建型"
+  },
+  "GuildCastle.img/Research/Guild/11/h": {
+    "en": "Increase the EXP you obtain periodically by {x:g}%",
+    "zh": "每过一定时间，获得的经验值提高{x:g}%"
+  },
+  "GuildCastle.img/Research/Guild/17/h": {
+    "en": "Add a total of {x:g} new items to Susan's supply tab sales list",
+    "zh": "在苏赞的补给标签页出售物品列表中添加总共{x:g}种新道具"
+  },
+  "GuildCastle.img/Room/Library/Trait/Insight": {
+    "en": "Insight",
+    "zh": "洞察力"
+  },
+  "GuildCastle.img/RoomTemplate/104/name": {
+    "en": "Supply Station",
+    "zh": "补给站"
+  },
+  "GuildCastle.img/Research/Guild/12/h": {
+    "en": "Increase training area usage time up to {duration:g} minutes",
+    "zh": "训练所使用时间最多增加至{duration:g}分钟"
+  },
+  "GuildCastle.img/Research/Personal/9/name": {
+    "en": "Weekly Mission: Dragon Studies 2",
+    "zh": "每周任务：探究龙2"
+  },
+  "GuildCastle.img/Room/Library/Trait/Charisma": {
+    "en": "Ambition",
+    "zh": "领导力"
+  },
+  "GuildCastle.img/Research/Guild/36/name": {
+    "en": "Expand decoration placement slots: Training Area/Dining Room",
+    "zh": "扩展装饰配置栏：训练所/餐室"
+  },
+  "GuildCastle.img/Research/Guild/20/name": {
+    "en": "Obtain Room: Dining Room",
+    "zh": "获得房间：餐室"
+  },
+  "GuildCastle.img/Research/Guild/5/desc": {
+    "en": "Can be expanded to the final form of Guild Castle Stage 2.\\r\\n#cWhen the castle is expanded, all rooms and decoration placements are initialized to the default state.#",
+    "zh": "可扩展到家族城堡2阶段的最终形态。\\r\\n#cc城堡升级后，所有房间及装饰设置将重置为默认状态。#"
+  },
+  "GuildCastle.img/Research/Guild/9/desc": {
+    "en": "Increases the number of items that can be stored in the safe. As the research proceeds, the maximum number gradually increases. Inventory count is applied equally to all safes.",
+    "zh": "增加金库中可保管的背包数量。随着研究推进，最大数量也在逐渐增加。所有金库中应用相同的背包数量。"
+  },
+  "GuildCastle.img/Research/Guild/17/name": {
+    "en": "Supply Station: Level-up support",
+    "zh": "补给站：成长支援"
+  },
+  "GuildCastle.img/GuildCastleTemplate/7/name": {
+    "en": "Stage 2 - Expanded",
+    "zh": "2阶段 -扩建型"
+  },
+  "GuildCastle.img/RoomTemplate/4/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Research/Personal/12/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Sacred Power Area 1",
+    "zh": "地下3层1区(原初之力 1区域)，消灭怪物额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyReward_2": {
+    "en": "Claimed",
+    "zh": "已领取"
+  },
+  "GuildCastle.img/Research/Personal/10/h": {
+    "en": "Obtain an additional amount equal to {x:g}% of the EXP given for defeating monsters in Arcane Power Area 3",
+    "zh": "神秘力量 3区域中，消灭怪物额外获得{x:g}%经验值"
+  },
+  "GuildCastle.img/Research/Personal/25/name": {
+    "en": "Guild Castle: Teleport",
+    "zh": "家族城堡：传送"
+  },
+  "GuildCastle.img/Room/Conference/Common/Notice/InvalidAuthority": {
+    "en": "You can't do that.",
+    "zh": "没有权限。"
+  },
+  "GuildCastle.img/Research/Personal/23/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的道具最少获得量. \\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/Research/Guild/27/h": {
+    "en": "Increase the minimum amount of daily trait points to {x:g}, and the maximum amount to {y:g}",
+    "zh": "随机获得倾向量最小值增加至{x:g}，最大值增加至{y:g}"
+  },
+  "GuildCastle.img/Research/Tooltip/nextLevel": {
+    "en": "[Next Level: {}]",
+    "zh": "[下一等级：{}]"
+  },
+  "GuildCastle.img/Room/Conference/Assemble/Confirm/Try": {
+    "en": "Do you want to summon a guild member to the Conference Room?",
+    "zh": "是否要将家族成员召唤至大会议室？"
+  },
+  "GuildCastle.img/Research/Personal/16/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each item is randomly distributed, with an equal probability between the minimum and maximum distribution quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的最多奖励数量. 奖励的发放数量会在最少和最多之间随机发放.\\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/RoomTemplate/102/name": {
+    "en": "Training Area",
+    "zh": "训练所"
+  },
+  "GuildCastle.img/Research/Guild/28/h": {
+    "en": "Obtain Party Room",
+    "zh": "获得派对屋"
+  },
+  "GuildCastle.img/RoomTemplate/2/name": {
+    "en": "Lobby",
+    "zh": "大厅"
+  },
+  "GuildCastle.img/Research/Guild/6/desc": {
+    "en": "Reduces the time required to change rooms. The more research you do, the more often you can change rooms.\\r\\n#cSlots that are already on cooldown will not be reduced additionally.#",
+    "zh": "缩短变更房间需要消耗的时间。随着研究推进，可更频繁地变更房间。\\r\\n#c已经应用了冷却的栏位不会有变动.#"
+  },
+  "GuildCastle.img/Research/Guild/29/h": {
+    "en": "Add a total of {x:g} new Patissier items to the Pit-a-Pat Gift Box sale item list",
+    "zh": "心动礼箱出售物品目录中添加新的派对道具{x:g}种"
+  },
+  "GuildCastle.img/Research/Personal/17/h": {
+    "en": "Increase maximum amount of random distribution: Add {x:g} Karma Powerful Rebirth Flames, add {y:g} Arcane Symbol Selector Coupons",
+    "zh": "随机发放数量最大值增加：宿命强大的涅槃火焰增加当前能量等级x{x:g}个，选择型神秘徽章交换券增加{y:g}个"
+  },
+  "GuildCastle.img/Room/Conference/Common/Notice/CannotAssemble": {
+    "en": "You cannot accept it right now.\\nPlease enter the Conference Room through the Guild Castle.",
+    "zh": "当前无法接受。\\n请通过家族城堡进入大会议室。"
+  },
+  "GuildCastle.img/Research/Guild/42/desc": {
+    "en": "Androids that look exactly like Susan, Oliver, and Benedict are sold on special occasions. Only one type of android appears, randomly based on a set probability, and the probability of an item appearing increases as the research proceeds.\\r\\n\\r\\n#c[Android Appearance List]#\\r\\n - Susan-roid (49.95%)\\r\\n - Oliver-roid (49.95%)\\r\\n - Bene-roid (0.1%)",
+    "zh": "在特殊日子出售与苏赞、奥利弗还有本尼迪克非常像的机器人。按照一定概率只随机出现1种机器人，随着研究推进，道具的登场概率增加。\\r\\n\\r\\n#c[智能机器人登场列表]#\\r\\n-苏赞机器人(49.95%)\\r\\n-奥利弗机器人 (49.95%)\\r\\n-贝尼机器人 (0.1%)"
+  },
+  "GuildCastle.img/RoomTemplate/0/desc": {
+    "en": "This is the pillar and core of the Guild Castle. Under the purple protection of the Energy Stone, may glory always be with your guild.",
+    "zh": "家族城堡的柱子，同时也是城堡的核心。\\n愿能量石的紫色庇护保佑你，时刻有家族的荣光相伴。"
+  },
+  "GuildCastle.img/Research/Personal/3/desc": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache. As you proceed with the research, you'll be able to investigate more of the Cache by defeating more monsters.",
+    "zh": "强化在藏身处可消灭的怪物最大数量。研究次数越多可消灭的怪物数量也就越多，可调查藏身处。"
+  },
+  "GuildCastle.img/Research/Personal/21/desc": {
+    "en": "The guild has increased the maximum amount of distributed items in weekly Guild Castle rewards. Each distributed item is guaranteed be in at least the minimum quantity.\\r\\n#cEach research breakthrough increases the total quantity of items.#",
+    "zh": "增加每周家族城堡奖励中可获得的道具最少获得量. \\r\\n#c通过各个研究增加的数量将合算应用.#"
+  },
+  "GuildCastle.img/RoomTemplate/201/name": {
+    "en": "Storage Room",
+    "zh": "仓库"
+  },
+  "GuildCastle.img/Research/Guild/38/name": {
+    "en": "Interior Design: Living Room",
+    "zh": "装修：客厅"
+  },
+  "GuildCastle.img/UI/UIGuildCastleInfo/MyMission/WeeklyMission_0": {
+    "en": "Incomplete",
+    "zh": "未完成"
+  },
+  "GuildCastle.img/RoomTemplate/200/desc": {
+    "en": "This space welcomes visitors to the Guild Castle. Here, invited guests can stay comfortably, and residents can use it as a warm, cozy break room.",
+    "zh": "迎接家族城堡访问者的空间。\\n可以让受到邀请的客人安心休息，是个温暖僻静的空间，但是就算你不是客人也没关系。只要想休息，任何人都能尽情使用这个房间。"
+  },
+  "GuildCastle.img/Research/Personal/12/name": {
+    "en": "Weekly Mission: Dragon Studies 4",
+    "zh": "每周任务：探究中级龙"
+  },
+  "GuildCastle.img/Research/Personal/23/h": {
+    "en": "Increase the basic distribution amount: Add {x:g} Nodestone",
+    "zh": "基本发放数量增加：核心宝石增加{x:g}个"
+  },
+  "GuildCastle.img/Research/Guild/22/desc": {
+    "en": "At the piano, you can choose which background music to play. As the research proceeds, the number of selectable background music tracks increases.\\r\\n\\r\\n#c[Additional BGM List]\\r\\n - For Einherjar\\r\\n - Temple Of Time\\r\\n - Pantheon\\r\\n - My Prince My Kingdom\\r\\n - Outlaw of the Lonely Island\\r\\n - Helisium Forest\\r\\n - Secret Elodin\\r\\n - The Village of Karupa\\r\\n - Fairy Tale\\r\\n - Login#",
+    "zh": "增加可在钢琴选择的背景音乐。研究次数越多即可选择更多背景音乐。\\r\\n\\r\\n#c[增加BGM目录]\\r\\n - For Einherjar\\r\\n - Temple Of Time\\r\\n - Pantheon\\r\\n - My Prince My Kingdom\\r\\n - Outlaw of the Lonely Island\\r\\n - Helisium Forest\\r\\n - Secret Elodin\\r\\n - The Village of Karupa\\r\\n - Fairy Tale\\r\\n - Login\\r\\n - Above The Treetops\\r\\n - Snowy Abyss\\r\\n - Starlight Symphony\\r\\n - Bliss\\r\\n - The Breeze that Carried Sorrow#"
+  },
+  "GuildCastle.img/Research/Guild/26/desc": {
+    "en": "When you click on a Library bookshelf, you can randomly obtain a trait. If you click a bookshelf after obtaining the trait a certain number of times, the trait corresponding to the clicked bookshelf will be randomly distributed, with an equal probability between 0 and 1000 points.\\r\\nRegardless of type, it can only be used once per day.",
+    "zh": "点击图书馆的书柜可随机获得倾向。获得一定次数以上的倾向后再点击书柜，将以均等概率随机发放0~1000点符合所点击书柜的倾向。\\r\\n无关种类，一天只能使用一次。"
+  },
+  "GuildCastle.img/Research/Personal/3/h": {
+    "en": "Increases the maximum number of monsters that you can defeat within the Cache to {x:g}\\r\\nTime Required to Complete Research: {ResearchTimeCost:g} minutes",
+    "zh": "可在藏身处消灭的怪物最大个数增加至{x:g}只"
+  },
+  "GuildCastle.img/Research/Guild/3/desc": {
+    "en": "Can be expanded to Guild Castle Stage 2.\\r\\n#cWhen the castle is expanded, all rooms and decoration placements are initialized to the default state.#",
+    "zh": "可扩展为家族城堡2阶段形态。\\r\\n#cc城堡升级后，所有房间及装饰设置将重置为默认状态。#"
+  },
+  "GuildCastle.img/Research/Personal/31/name": {
+    "en": "Weekly Reward: Default Distribution Amount Enhancement 7",
+    "zh": "每周奖励：基础获得数量强化7"
+  },
+  "GuildCastle.img/Research/Personal/25/desc": {
+    "en": "Activates the Guild Castle fast travel function, which can be used by #cdouble-clicking# on the Guild Castle Rooms UI world map.",
+    "zh": "激活家族城堡房间管理UI世界地图中#c双击#即可传送的功能。"
+  },
+  "GuildCastle.img/Research/Guild/23/desc": {
+    "en": "You can obtain the Library, which is one of the special rooms. Obtained rooms can be checked in the Guild Castle Rooms UI.",
+    "zh": "可获得特殊房间之一的图书馆。获得的房间可在家族城堡房间管理UI中查看。"
+  },
+  "GuildCastle.img/Research/Guild/32/h": {
+    "en": "Added a total of {x:g} Small Decorations to the Guild Castle Stage 2 [Default] 2nd floor",
+    "zh": "家族城堡2阶段[基础]2层添加小型装饰{x:g}个"
+  },
+  "GuildCastle.img/Research/Guild/35/h": {
+    "en": "The total number of decorations that can be placed in the Supply Station has increased to {x:g}. The total number of decorations that can be placed in the Party Room has increased to {y:g}.",
+    "zh": "补给站中共增加{x:g}件可放置的装饰，派对屋中共增加{y:g}件可放置的装饰"
+  },
+  "GuildCastle.img/Research/Guild/18/h": {
+    "en": "Add a total of {x:g} new items to the Oliver's supply tab sales list",
+    "zh": "奥利弗的补给标签出售物品目录中共新增{x:g}种新道具"
+  },
+  "GuildCastle.img/Research/Personal/17/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 3",
+    "zh": "每周奖励：最大发放数量强化3"
+  },
+  "GuildCastle.img/Research/Guild/36/h": {
+    "en": "The total number of decorations that can be placed in the Training Area has increased to {x:g}. The total number of decorations that can be placed in the Dining Room has increased to {y:g}.",
+    "zh": "训练所中共增加{x:g}件可放置的装饰，餐室中共增加{y:g}件可放置的装饰"
+  },
+  "GuildCastle.img/Research/Guild/31/desc": {
+    "en": "Increases the number of slots where you can place decorations in the Guild Castle Stage 1 [Final].",
+    "zh": "家族城堡1阶段[最终]中可放置装饰的栏位数量增加。"
+  },
+  "GuildCastle.img/Research/Personal/26/desc": {
+    "en": "Reduces the cooldown of the Guild Castle fast travel function, which can be used by #cdouble-clicking# on the Guild Castle Rooms UI world map.",
+    "zh": "缩短家族城堡房间管理UI世界地图中#c双击#使用的传送功能的冷却时间。"
+  },
+  "GuildCastle.img/Research/Personal/19/name": {
+    "en": "Weekly Reward: Maximum distribution amount enhancement 5",
+    "zh": "每周奖励：最大发放数量强化5"
+  }
+}

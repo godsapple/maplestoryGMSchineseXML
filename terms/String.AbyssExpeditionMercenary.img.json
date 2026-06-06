@@ -1,0 +1,2254 @@
+{
+  "AbyssExpeditionMercenary.img/2/name": {
+    "en": "Nami",
+    "zh": "娜美"
+  },
+  "AbyssExpeditionMercenary.img/6/levelup0": {
+    "en": "...It seems I've improved.",
+    "zh": "... 有精进了一步嘛."
+  },
+  "AbyssExpeditionMercenary.img/8/summon": {
+    "en": "I believe there's a light at the end of the tunnel.",
+    "zh": "好,  相信,冒险的尽头就是希望."
+  },
+  "AbyssExpeditionMercenary.img/3/boss": {
+    "en": "O... M... G...",
+    "zh": "哦…我的天… 我的祖宗…天地神明们啊…"
+  },
+  "AbyssExpeditionMercenary.img/7/summon": {
+    "en": "I will stay by your side.",
+    "zh": "让我守在你身边吧."
+  },
+  "AbyssExpeditionMercenary.img/21/rest2": {
+    "en": "Let's hurry up and go already! I can't stand still when there's exploring to do!",
+    "zh": "快点出发吧! 一想到探险,我就迫不及待了!"
+  },
+  "AbyssExpeditionMercenary.img/13/rest2": {
+    "en": "Why don't you join our Expedition?",
+    "zh": "要不要加入我们的远征队? 这是我选择的最棒的远征队."
+  },
+  "AbyssExpeditionMercenary.img/6/boss": {
+    "en": "Here we go again!",
+    "zh": "又出现了!"
+  },
+  "AbyssExpeditionMercenary.img/13/skill1": {
+    "en": "Precisely!",
+    "zh": "精准!"
+  },
+  "AbyssExpeditionMercenary.img/4/command2": {
+    "en": "Aim? Oh, I get it! Aim!",
+    "zh": "瞄准? 瞄准! 啊! 瞄准! 懂了!"
+  },
+  "AbyssExpeditionMercenary.img/4/rest2": {
+    "en": "I'm hungry, cold, tired, and my body aches, but this is fun.",
+    "zh": "跟在家比,这里又饿,又冷,又累,身体还疼,但蛮好玩的."
+  },
+  "AbyssExpeditionMercenary.img/9/command1": {
+    "en": "Why is everyone else so slow?",
+    "zh": "大家都很太慢了,不是吗?"
+  },
+  "AbyssExpeditionMercenary.img/9/command2": {
+    "en": "It's fun to fight as a team.",
+    "zh": "OK! 还是一起战斗更好啊."
+  },
+  "AbyssExpeditionMercenary.img/15/boss": {
+    "en": "This should be a piece of cake.",
+    "zh": "慢慢变得有意思了,这种程度岂不是小菜一碟?"
+  },
+  "AbyssExpeditionMercenary.img/12/boss": {
+    "en": "We'll definitely do some research on this, if we make it back...",
+    "zh": "这非常有研究的价值. 前提是我们能活下来…"
+  },
+  "AbyssExpeditionMercenary.img/19/rest0": {
+    "en": "Be quiet, it's time to rest.",
+    "zh": "喂, 休息的时候安静点"
+  },
+  "AbyssExpeditionMercenary.img/21/rest1": {
+    "en": "Can you think of anyone better than me for this Expedition?!",
+    "zh": "完全适合探险的这种存在,你觉得还会有吗!?"
+  },
+  "AbyssExpeditionMercenary.img/2/buff005": {
+    "en": "This buff is an essential skill for any adventurer!",
+    "zh": "这是buff005！我在书上看到过。这不是探险家必不可少的技能吗！"
+  },
+  "AbyssExpeditionMercenary.img/6/buff010": {
+    "en": "...My sword is so light.",
+    "zh": "……这把刀真轻。"
+  },
+  "AbyssExpeditionMercenary.img/3/rest1": {
+    "en": "Don't believe what Neal told you. I'm the older brother!",
+    "zh": "我是哥哥! 虽然是尼尔先出来的,但妈妈说我先生成的!"
+  },
+  "AbyssExpeditionMercenary.img/6/skill1": {
+    "en": "Heuaaahh!",
+    "zh": "嘿呀!"
+  },
+  "AbyssExpeditionMercenary.img/7/buff008": {
+    "en": "I'll take off my glasses, hehe.",
+    "zh": "把眼镜摘了好像也没问题。哈哈"
+  },
+  "AbyssExpeditionMercenary.img/19/skill1": {
+    "en": "Die!",
+    "zh": "死吧啊啊啊!"
+  },
+  "AbyssExpeditionMercenary.img/1/name": {
+    "en": "Joss",
+    "zh": "玖丝"
+  },
+  "AbyssExpeditionMercenary.img/19/command1": {
+    "en": "Ah, why did you call me here?",
+    "zh": "啊, 干嘛!!!!!!!!!"
+  },
+  "AbyssExpeditionMercenary.img/14/name": {
+    "en": "Lucky",
+    "zh": "好运"
+  },
+  "AbyssExpeditionMercenary.img/22/summon": {
+    "en": "H-hello?!",
+    "zh": "你.. 你好啊?!"
+  },
+  "AbyssExpeditionMercenary.img/22/rest2": {
+    "en": "I wanted to go it alone, but I must admit it's nice to have some help!",
+    "zh": "一个人探险蛮舒服的, 但一起探险貌似也不差!"
+  },
+  "AbyssExpeditionMercenary.img/25/levelup1": {
+    "en": "Should we go to the next area?",
+    "zh": "要不要去下一个地区?"
+  },
+  "AbyssExpeditionMercenary.img/20/skill2": {
+    "en": "Take this! Boom, the pirate, at your service!",
+    "zh": "收下吧！是最强海盗，波姆大人！"
+  },
+  "AbyssExpeditionMercenary.img/4/skill1": {
+    "en": "Pew!",
+    "zh": "射啊!"
+  },
+  "AbyssExpeditionMercenary.img/16/skill2": {
+    "en": "It's getting boring. Let's find some stronger monsters!",
+    "zh": "要没劲了,奋发一下嘛,你们这些没用的怪物~"
+  },
+  "AbyssExpeditionMercenary.img/18/levelup1": {
+    "en": "I'm going to see this through to the end.",
+    "zh": "直到最后,都是喜事满满啊."
+  },
+  "AbyssExpeditionMercenary.img/25/buff009": {
+    "en": "No one can stop me!",
+    "zh": "无人能挡!!"
+  },
+  "AbyssExpeditionMercenary.img/11/rest2": {
+    "en": "I'm hungry. Should I go hunt some monsters with my bare hands?",
+    "zh": "肚子有点饿耶，要不要出去抓只怪物回来呢？不用带武器了吧，空手就够了。"
+  },
+  "AbyssExpeditionMercenary.img/21/command3": {
+    "en": "Ridiculous!",
+    "zh": "可笑的家伙们!"
+  },
+  "AbyssExpeditionMercenary.img/17/command3": {
+    "en": "Hehehe!",
+    "zh": "呼呼呼!"
+  },
+  "AbyssExpeditionMercenary.img/16/buff006": {
+    "en": "This is for weaklings!",
+    "zh": "这种就交给弱鸡们就好了."
+  },
+  "AbyssExpeditionMercenary.img/17/playerLevelup": {
+    "en": "Congratulation.",
+    "zh": "恭喜."
+  },
+  "AbyssExpeditionMercenary.img/16/rest1": {
+    "en": "Who wants to spar with me? I'll go easy on you.",
+    "zh": "有没有想对练的? 我只用一只手."
+  },
+  "AbyssExpeditionMercenary.img/23/rest0": {
+    "en": "I've researched plants for 20 years. This Expedition is my chance to make some new discoveries.",
+    "zh": "为了这次探险,我研究了20年的植物, 只要观察下地形, 就可以看到探险的路径!"
+  },
+  "AbyssExpeditionMercenary.img/1/buff009": {
+    "en": "I feel so light!",
+    "zh": "身体变轻盈了!"
+  },
+  "AbyssExpeditionMercenary.img/6/playerLevelUp": {
+    "en": "...I'm happy to see you growing so fast.",
+    "zh": "…让你逐渐壮大, 真是让人愉悦啊."
+  },
+  "AbyssExpeditionMercenary.img/19/boss": {
+    "en": "Are these attacks working?",
+    "zh": "怎么回事,攻击难道没用?"
+  },
+  "AbyssExpeditionMercenary.img/10/levelup1": {
+    "en": "I have a long way to go.",
+    "zh": "还有很长的路要走."
+  },
+  "AbyssExpeditionMercenary.img/25/playerLevelup": {
+    "en": "You got stronger! What does it feel like to level up in the Abyss?",
+    "zh": "变得更强了啊! 在深渊升级感觉如何?"
+  },
+  "AbyssExpeditionMercenary.img/4/skill2": {
+    "en": "Baaang!",
+    "zh": "噗啊啊啊!"
+  },
+  "AbyssExpeditionMercenary.img/8/buff006": {
+    "en": "This reminds me of my youth.",
+    "zh": "让我仿佛回到当年啊."
+  },
+  "AbyssExpeditionMercenary.img/6/levelup1": {
+    "en": "I'll push on.",
+    "zh": "让我们继续推进吧."
+  },
+  "AbyssExpeditionMercenary.img/7/buff009": {
+    "en": "I feel young again.",
+    "zh": "像是回到了年轻的时候。"
+  },
+  "AbyssExpeditionMercenary.img/16/playerLevelup": {
+    "en": "Ooh, you leveled up. Want to spar with me?",
+    "zh": "哦哦, 成长了嘛? 和我对练下?"
+  },
+  "AbyssExpeditionMercenary.img/8/rest0": {
+    "en": "...I'm happy you've grown so strong.",
+    "zh": "…我也只能说谢谢你能这么健康的活着."
+  },
+  "AbyssExpeditionMercenary.img/7/command3": {
+    "en": "Haha!",
+    "zh": "哈!"
+  },
+  "AbyssExpeditionMercenary.img/24/buff008": {
+    "en": "My body feels light.",
+    "zh": "身体好像变轻了."
+  },
+  "AbyssExpeditionMercenary.img/13/buff005": {
+    "en": "This should take care it!",
+    "zh": "这一发就足够了!"
+  },
+  "AbyssExpeditionMercenary.img/8/boss": {
+    "en": "Does this feel like home?",
+    "zh": "…这里不过是你的家而已. 抱歉."
+  },
+  "AbyssExpeditionMercenary.img/23/levelup0": {
+    "en": "I leveled up again.",
+    "zh": "又这样成长了."
+  },
+  "AbyssExpeditionMercenary.img/10/noItem": {
+    "en": "Where is my weapon?",
+    "zh": "我的武器在哪?"
+  },
+  "AbyssExpeditionMercenary.img/19/buff005": {
+    "en": "You're quite useful!",
+    "zh": "你还是有点用的！"
+  },
+  "AbyssExpeditionMercenary.img/9/skill1": {
+    "en": "Look at my skills!",
+    "zh": "让你见识下米西蒂的身手吧!"
+  },
+  "AbyssExpeditionMercenary.img/20/noItem": {
+    "en": "Give me a weapon!",
+    "zh": "给我武器！"
+  },
+  "AbyssExpeditionMercenary.img/16/command2": {
+    "en": "I see it! A blind spot!",
+    "zh": "看到了, 看到~ 破绽了!"
+  },
+  "AbyssExpeditionMercenary.img/15/noItem": {
+    "en": "You don't expect me to fight without any equipment, right?",
+    "zh": "空手上啊?"
+  },
+  "AbyssExpeditionMercenary.img/25/buff006": {
+    "en": "Oh?! I'm surging with power!",
+    "zh": "哦!!? 充满力量啊!!!!"
+  },
+  "AbyssExpeditionMercenary.img/10/command0": {
+    "en": "I'll press forward.",
+    "zh": "那么,前进吧."
+  },
+  "AbyssExpeditionMercenary.img/11/playerLevelup": {
+    "en": "Congratulations, friend!",
+    "zh": "祝贺你,我的朋友!"
+  },
+  "AbyssExpeditionMercenary.img/13/rest1": {
+    "en": "Out of everyone here, you're the most special to me.",
+    "zh": "周围有很多女人,这是事实.但只有你,最特别."
+  },
+  "AbyssExpeditionMercenary.img/7/itemChange": {
+    "en": "Thank you.",
+    "zh": "谢谢."
+  },
+  "AbyssExpeditionMercenary.img/2/rest1": {
+    "en": "I get excited just hearing the word Abyss!",
+    "zh": "哪怕听到深渊这个词，我都心跳不已!"
+  },
+  "AbyssExpeditionMercenary.img/15/levelUp0": {
+    "en": "Hehe, I have a good feeling about this.",
+    "zh": "呼呼,感觉不错"
+  },
+  "AbyssExpeditionMercenary.img/7/skill0": {
+    "en": "I'm still full of energy!",
+    "zh": "我的力量还很充沛!"
+  },
+  "AbyssExpeditionMercenary.img/20/command1": {
+    "en": "Peekaboo!",
+    "zh": "锵锵！"
+  },
+  "AbyssExpeditionMercenary.img/25/rest2": {
+    "en": "I'll never stop exploring... unless I fall in love...",
+    "zh": "谁都无法阻止我探险的意志, 当然,我心爱的她说不定能…"
+  },
+  "AbyssExpeditionMercenary.img/5/boss": {
+    "en": "It doesn't look edible.",
+    "zh": "这个看起来绝对不能吃啊"
+  },
+  "AbyssExpeditionMercenary.img/14/buff005": {
+    "en": "What did you do to me?!",
+    "zh": "怎么回事？你对我做了什么？！"
+  },
+  "AbyssExpeditionMercenary.img/7/command1": {
+    "en": "Perfect timing!",
+    "zh": "这个时机简直绝妙."
+  },
+  "AbyssExpeditionMercenary.img/24/command2": {
+    "en": "A true adventurer makes an impossible Expedition possible.",
+    "zh": "将不可能变为可能,那就是真正的探险家."
+  },
+  "AbyssExpeditionMercenary.img/3/skill0": {
+    "en": "Hold your breath and... Woosh!",
+    "zh": "屏住呼吸…咻咻咻~!"
+  },
+  "AbyssExpeditionMercenary.img/5/command0": {
+    "en": "I want to find where the flowery moss grows.",
+    "zh": "我想去花苔多的地方."
+  },
+  "AbyssExpeditionMercenary.img/7/buff010": {
+    "en": "Yes, I like this feeling!",
+    "zh": "对,就是这种感觉!"
+  },
+  "AbyssExpeditionMercenary.img/3/command1": {
+    "en": "Okay!",
+    "zh": "Oh~~Kay!"
+  },
+  "AbyssExpeditionMercenary.img/17/summon": {
+    "en": "Ahh, the Abyss! A dark, damp, and cozy place!",
+    "zh": "啊啊, 深渊! 又黑又潮的宁静舒适之地!"
+  },
+  "AbyssExpeditionMercenary.img/17/command2": {
+    "en": "Should we attack from both sides?",
+    "zh": "真的有必要助攻吗?"
+  },
+  "AbyssExpeditionMercenary.img/18/rest1": {
+    "en": "Relax and clear your mind. That's when your hopes and dreams are allowed to flourish.",
+    "zh": "宽绰有馀后才会有目标和梦想. 但要记住,有馀要从心中找."
+  },
+  "AbyssExpeditionMercenary.img/11/levelup0": {
+    "en": "Leveled up again! Cheers!",
+    "zh": "再一次成长! 干杯吧,我的兄弟们!"
+  },
+  "AbyssExpeditionMercenary.img/17/command0": {
+    "en": "Yes, I understand.",
+    "zh": "是,好的."
+  },
+  "AbyssExpeditionMercenary.img/18/skill0": {
+    "en": "Haah!",
+    "zh": "哈啊啊!"
+  },
+  "AbyssExpeditionMercenary.img/20/boss": {
+    "en": "What's this?",
+    "zh": "这是什么？"
+  },
+  "AbyssExpeditionMercenary.img/1/rest2": {
+    "en": "Please call me whenever you need me to join an expedition!",
+    "zh": "如果探险时需要我的话,无论何时,我随叫随到!"
+  },
+  "AbyssExpeditionMercenary.img/21/name": {
+    "en": "Stony",
+    "zh": "斯托尼"
+  },
+  "AbyssExpeditionMercenary.img/21/itemChange": {
+    "en": "This all fits me like a glove.",
+    "zh": "我这个人吧,和什么东西都般配."
+  },
+  "AbyssExpeditionMercenary.img/7/playerLevelup": {
+    "en": "Congratulations.",
+    "zh": "祝贺你啊."
+  },
+  "AbyssExpeditionMercenary.img/23/buff005": {
+    "en": "Perfect timing!",
+    "zh": "完美的时机!"
+  },
+  "AbyssExpeditionMercenary.img/24/rest2": {
+    "en": "Every expedition has a price.",
+    "zh": "探险时肯定时有相应的风险的."
+  },
+  "AbyssExpeditionMercenary.img/8/buff005": {
+    "en": "Thanks!",
+    "zh": "谢谢！"
+  },
+  "AbyssExpeditionMercenary.img/3/levelup1": {
+    "en": "Mother, father! Are you seeing this?",
+    "zh": "妈,老爹! 你们在看吗!"
+  },
+  "AbyssExpeditionMercenary.img/10/skill0": {
+    "en": "Peace...",
+    "zh": "安详…"
+  },
+  "AbyssExpeditionMercenary.img/21/skill2": {
+    "en": "Nothing happened.",
+    "zh": "什么事也没发生."
+  },
+  "AbyssExpeditionMercenary.img/1/command0": {
+    "en": "I'm coming!",
+    "zh": "我走了！"
+  },
+  "AbyssExpeditionMercenary.img/21/boss": {
+    "en": "Finally a worthy opponent!",
+    "zh": "终于遇到还算有用的对手了!"
+  },
+  "AbyssExpeditionMercenary.img/14/levelup0": {
+    "en": "Okay! Today is going to be a lucky day!",
+    "zh": "很好! 今天是充满好运的一天!"
+  },
+  "AbyssExpeditionMercenary.img/4/playerLevelup": {
+    "en": "Wow, congratulations captain! You're the strongest captain ever!",
+    "zh": "呜哇呜哇, 恭喜你,队长! 队长是我见到的人中最强的了!"
+  },
+  "AbyssExpeditionMercenary.img/22/rest1": {
+    "en": "I just know there's something valuable at the end of the Abyss! If I can get my hands on it...",
+    "zh": "深渊的尽头肯定有不得了的东西!! 只要掌握它…"
+  },
+  "AbyssExpeditionMercenary.img/5/rest1": {
+    "en": "These new ingredients will make a fine antidote. Hehe.",
+    "zh": "找新的食材的时候,解毒药是必备的.嘿嘿"
+  },
+  "AbyssExpeditionMercenary.img/8/buff011": {
+    "en": "Can you give me back my youth?",
+    "zh": "你能不能让我重返青春？"
+  },
+  "AbyssExpeditionMercenary.img/2/command2": {
+    "en": "Leave it to me!",
+    "zh": "交给我吧!"
+  },
+  "AbyssExpeditionMercenary.img/14/command1": {
+    "en": "Okay! The more the merrier!",
+    "zh": "很好～今天的运势说人越多越幸运！"
+  },
+  "AbyssExpeditionMercenary.img/16/rest0": {
+    "en": "I feel itchy. Can you check if there's a flea on my back?",
+    "zh": "皮痒. 帮我看看我的背上是不是有跳蚤?"
+  },
+  "AbyssExpeditionMercenary.img/6/skill0": {
+    "en": "Ha!",
+    "zh": "哈!"
+  },
+  "AbyssExpeditionMercenary.img/5/itemChange": {
+    "en": "Am I becoming a pirate?",
+    "zh": "有没有觉得,我越来越像海盗了?"
+  },
+  "AbyssExpeditionMercenary.img/19/name": {
+    "en": "Jacklyn",
+    "zh": "杰奎琳"
+  },
+  "AbyssExpeditionMercenary.img/21/buff007": {
+    "en": "Thank you.",
+    "zh": "感谢."
+  },
+  "AbyssExpeditionMercenary.img/16/skill0": {
+    "en": "Sorry! You're dead.",
+    "zh": "不好意思! 你已经死了."
+  },
+  "AbyssExpeditionMercenary.img/23/boss": {
+    "en": "I'll just need one shot to take out that boss.",
+    "zh": "就那程度的首领怪,我一箭就解决了."
+  },
+  "AbyssExpeditionMercenary.img/18/skill1": {
+    "en": "My arrows don't miss!",
+    "zh": "箭无虚发!"
+  },
+  "AbyssExpeditionMercenary.img/17/levelup1": {
+    "en": "Why don't I feel inspired?",
+    "zh": "为什么一点都不感性呢?"
+  },
+  "AbyssExpeditionMercenary.img/9/command3": {
+    "en": "Roar for 5 seconds!",
+    "zh": "给我持续5秒的呐喊!"
+  },
+  "AbyssExpeditionMercenary.img/13/command0": {
+    "en": "Don't miss me too much, cuties.",
+    "zh": "再会吧.我会想你的,小可爱."
+  },
+  "AbyssExpeditionMercenary.img/11/buff005": {
+    "en": "I'm getting stronger!",
+    "zh": "这种变强的感觉！"
+  },
+  "AbyssExpeditionMercenary.img/24/skill0": {
+    "en": "Come at me!",
+    "zh": "来吧!"
+  },
+  "AbyssExpeditionMercenary.img/3/buff007": {
+    "en": "What in the world? Did you pay for this?",
+    "zh": "什么! 用钱买的?"
+  },
+  "AbyssExpeditionMercenary.img/13/rest0": {
+    "en": "Come to me.",
+    "zh": "来我身边."
+  },
+  "AbyssExpeditionMercenary.img/3/name": {
+    "en": "Bill",
+    "zh": "比尔"
+  },
+  "AbyssExpeditionMercenary.img/25/skill1": {
+    "en": "Don't even try to run away!",
+    "zh": "逃跑也没用,你们这些渣渣!"
+  },
+  "AbyssExpeditionMercenary.img/6/rest2": {
+    "en": "...I don't rest. Rest is for the weak.",
+    "zh": "…我不能休息. 休息对我来说就是痛苦."
+  },
+  "AbyssExpeditionMercenary.img/12/skill0": {
+    "en": "Stay back!",
+    "zh": "你不要过来啊!"
+  },
+  "AbyssExpeditionMercenary.img/1/summon": {
+    "en": "Everyone! I'm here! Hehe.",
+    "zh": "各位~ 我来了~! 嘿嘿"
+  },
+  "AbyssExpeditionMercenary.img/17/name": {
+    "en": "Brie",
+    "zh": "布利耶"
+  },
+  "AbyssExpeditionMercenary.img/7/boss": {
+    "en": "...I pity it.",
+    "zh": "…可怜的家伙."
+  },
+  "AbyssExpeditionMercenary.img/22/noItem": {
+    "en": "I'm going home if you're not gonna give me a weapon!",
+    "zh": "你让我用什么打?! 我要回家!"
+  },
+  "AbyssExpeditionMercenary.img/9/rest0": {
+    "en": "Food? Do you want to eat together?",
+    "zh": "饭? 我也一起吃?"
+  },
+  "AbyssExpeditionMercenary.img/25/command2": {
+    "en": "It's foolish to go down to the Abyss without knowing what you're looking for.",
+    "zh": "曾经有人说过, 不知道要寻找什么就前往深渊, 是非常愚昧的行为."
+  },
+  "AbyssExpeditionMercenary.img/10/command2": {
+    "en": "Target confirmed!",
+    "zh": "已确认目标!"
+  },
+  "AbyssExpeditionMercenary.img/16/buff008": {
+    "en": "My blade is sharp!",
+    "zh": "我的刀尖锐利无比!"
+  },
+  "AbyssExpeditionMercenary.img/11/buff011": {
+    "en": "Can you also make me younger? Hahaha, just kidding!",
+    "zh": "能否把我的年龄也返还给我? 呵呵呵 开个玩家!"
+  },
+  "AbyssExpeditionMercenary.img/7/rest1": {
+    "en": "It's our job to discover what lies deep within the Abyss.",
+    "zh": "探索发现深渊深处到底有什么,是我们的职责,但也不要忘了,守护这个深渊也是我们的职责"
+  },
+  "AbyssExpeditionMercenary.img/19/command0": {
+    "en": "It doesn't really catch my fancy.",
+    "zh": "虽然不太喜欢吧."
+  },
+  "AbyssExpeditionMercenary.img/9/skill0": {
+    "en": "Did I land the hit? Yes! Ehehehe!",
+    "zh": "吃了一招? 对吧! 咩嘿嘿嘿!"
+  },
+  "AbyssExpeditionMercenary.img/3/noItem": {
+    "en": "Huh? Where's my bow?",
+    "zh": "咦? 箭呢?"
+  },
+  "AbyssExpeditionMercenary.img/8/rest2": {
+    "en": "This is where I feel the most at home.",
+    "zh": "让自己身心舒展的地方就是家. 对我来说陌生的路,陌生的泥土味就是家的存在."
+  },
+  "AbyssExpeditionMercenary.img/7/levelup1": {
+    "en": "Never stop learning and growing.",
+    "zh": "学习和成长是无止境的."
+  },
+  "AbyssExpeditionMercenary.img/17/skill0": {
+    "en": "There's no limit to my magic!",
+    "zh": "我的魔法没有极限!"
+  },
+  "AbyssExpeditionMercenary.img/2/command1": {
+    "en": "Nothing happened, right?",
+    "zh": "不会是发生什么事情了吧?"
+  },
+  "AbyssExpeditionMercenary.img/19/noItem": {
+    "en": "Who stole my stuff?",
+    "zh": "我的道具呢? 是谁! 谁偷的!!!"
+  },
+  "AbyssExpeditionMercenary.img/9/buff010": {
+    "en": "Wooosh! I move as swiftly as the wind!",
+    "zh": "咻咻咻! 这不是嘴发出来的声音，这是风一样凛冽的米西蒂的移动声!"
+  },
+  "AbyssExpeditionMercenary.img/9/skill2": {
+    "en": "Rahhhh!",
+    "zh": "哇呀呀呀呀!"
+  },
+  "AbyssExpeditionMercenary.img/4/levelup0": {
+    "en": "Wow! I leveled up! Bill, I leveled up!",
+    "zh": "呜啊! 升级了! 比尔, 我升级了!"
+  },
+  "AbyssExpeditionMercenary.img/14/buff008": {
+    "en": "That was sharp!",
+    "zh": "很敏锐，非常好！"
+  },
+  "AbyssExpeditionMercenary.img/2/playerLevelUp": {
+    "en": "Congratulations, #h0#! I'm happy to share this wonderful moment with you!",
+    "zh": "恭喜, #h0#! 在这种绝赞的瞬间能和你在一起,真的太好了!"
+  },
+  "AbyssExpeditionMercenary.img/21/levelup1": {
+    "en": "We're stronger together. Thanks.",
+    "zh": "因为和你们在一起,我也变强了,感谢."
+  },
+  "AbyssExpeditionMercenary.img/2/skill0": {
+    "en": "Take that!",
+    "zh": "接我一击!"
+  },
+  "AbyssExpeditionMercenary.img/23/rest2": {
+    "en": "An Expedition is better with good allies!",
+    "zh": "能和同伴们一起探险，真是太好了!"
+  },
+  "AbyssExpeditionMercenary.img/15/skill0": {
+    "en": "Pew Pew!",
+    "zh": "嘭嘭!"
+  },
+  "AbyssExpeditionMercenary.img/6/rest1": {
+    "en": "How long are you going to rest?",
+    "zh": "要休息到什么时候?"
+  },
+  "AbyssExpeditionMercenary.img/5/command2": {
+    "en": "Don't ruin the ingredients, okay?",
+    "zh": "朋友们,记得不要把食材搞太烂哦?"
+  },
+  "AbyssExpeditionMercenary.img/14/summon": {
+    "en": "Will I be lucky enough to meet a celebrity?",
+    "zh": "好运！这次远征中，你遇到贵人了吗？"
+  },
+  "AbyssExpeditionMercenary.img/17/buff011": {
+    "en": "Woah, are you turning back time?",
+    "zh": "嗯，是让时间倒流了吗？"
+  },
+  "AbyssExpeditionMercenary.img/15/playerLevelUp": {
+    "en": "Congratulations.",
+    "zh": "哼~~ 恭喜哦."
+  },
+  "AbyssExpeditionMercenary.img/22/buff007": {
+    "en": "What is this? This is nice.",
+    "zh": "这是什么!? 相当好耶?"
+  },
+  "AbyssExpeditionMercenary.img/20/skill1": {
+    "en": "Huh? You couldn't even avoid that?",
+    "zh": "诶~~？这个也躲不开吗？"
+  },
+  "AbyssExpeditionMercenary.img/15/command3": {
+    "en": "I'm getting excited!",
+    "zh": "来劲咯~"
+  },
+  "AbyssExpeditionMercenary.img/7/buff011": {
+    "en": "Thanks!",
+    "zh": "谢谢!"
+  },
+  "AbyssExpeditionMercenary.img/16/buff009": {
+    "en": "Faster than a cheetah!",
+    "zh": "快如猎豹～！"
+  },
+  "AbyssExpeditionMercenary.img/8/command3": {
+    "en": "Hiyaaaah!",
+    "zh": "嘿呀!"
+  },
+  "AbyssExpeditionMercenary.img/23/name": {
+    "en": "Song Song",
+    "zh": "松松"
+  },
+  "AbyssExpeditionMercenary.img/8/command1": {
+    "en": "Where?",
+    "zh": "哪里?"
+  },
+  "AbyssExpeditionMercenary.img/13/buff011": {
+    "en": "Okay, shall we go again?",
+    "zh": "好吧, 让我们再来一次吧?"
+  },
+  "AbyssExpeditionMercenary.img/2/boss": {
+    "en": "Come at me! I'm not afraid!",
+    "zh": "来啊!! 谁怕谁!!"
+  },
+  "AbyssExpeditionMercenary.img/16/command3": {
+    "en": "Hiyaaah!",
+    "zh": "嘿呀啊!"
+  },
+  "AbyssExpeditionMercenary.img/8/levelup0": {
+    "en": "I feel as happy as I did when I was young.",
+    "zh": "即使这把年纪, 成长的喜悦还是一样的."
+  },
+  "AbyssExpeditionMercenary.img/25/skill0": {
+    "en": "I'll take you all on!",
+    "zh": "让我成为你们的对手吧!"
+  },
+  "AbyssExpeditionMercenary.img/11/summon": {
+    "en": "I hope you haven't forgotten me!",
+    "zh": "你没有忘了我, 我的朋友!"
+  },
+  "AbyssExpeditionMercenary.img/11/levelup1": {
+    "en": "Time to show my full power.",
+    "zh": "那就认真一下啦?"
+  },
+  "AbyssExpeditionMercenary.img/13/levelup0": {
+    "en": "...Not even close.",
+    "zh": "… 还远远不够."
+  },
+  "AbyssExpeditionMercenary.img/2/command0": {
+    "en": "Great! Here I come!",
+    "zh": "很好! 我上了!"
+  },
+  "AbyssExpeditionMercenary.img/5/buff006": {
+    "en": "Ooh! I'm getting stronger!",
+    "zh": "哦哦! 变强了!"
+  },
+  "AbyssExpeditionMercenary.img/11/skill0": {
+    "en": "Here I come!",
+    "zh": "老哥我上了！"
+  },
+  "AbyssExpeditionMercenary.img/16/noItem": {
+    "en": "Who took my weapon?",
+    "zh": "是谁拿走本小姐姐的武器?"
+  },
+  "AbyssExpeditionMercenary.img/25/name": {
+    "en": "Jacob",
+    "zh": "贾克波"
+  },
+  "AbyssExpeditionMercenary.img/10/playerLevelup": {
+    "en": "Congratulations. Bless you.",
+    "zh": "祝福你.愿祝福常伴你的左右."
+  },
+  "AbyssExpeditionMercenary.img/9/command0": {
+    "en": "I'm moving at lightning speed!",
+    "zh": "飞矢般的移动!"
+  },
+  "AbyssExpeditionMercenary.img/5/levelup1": {
+    "en": "I'm evolving from a cook to a pirate!",
+    "zh": "从料理师进化为海盗!"
+  },
+  "AbyssExpeditionMercenary.img/15/rest2": {
+    "en": "Bang! Fwoosh! Are you scared?",
+    "zh": "嘭~! 呼~~~~ 吓到了?"
+  },
+  "AbyssExpeditionMercenary.img/15/itemChange": {
+    "en": "Perfect, just the way I like it.",
+    "zh": "很合适,不错."
+  },
+  "AbyssExpeditionMercenary.img/12/command2": {
+    "en": "Ahh! Attack that first!",
+    "zh": "咦,啊! 那里!先打那里!"
+  },
+  "AbyssExpeditionMercenary.img/20/rest1": {
+    "en": "When are we going? I've been waiting here forever.",
+    "zh": "什么时候出发？刚刚就做好要打败所有敌人的准备了。"
+  },
+  "AbyssExpeditionMercenary.img/14/itemChange": {
+    "en": "I need some new equipment...",
+    "zh": "新的装备啊..应该献祭东西个给它…"
+  },
+  "AbyssExpeditionMercenary.img/25/noItem": {
+    "en": "Where's my weapon?!",
+    "zh": "我的武器你卖到哪里去了!?"
+  },
+  "AbyssExpeditionMercenary.img/16/summon": {
+    "en": "Hello, friends! I'm here!",
+    "zh": "好呀,朋友们~ 姐姐我来咯!"
+  },
+  "AbyssExpeditionMercenary.img/14/skill1": {
+    "en": "This is a string of bad luck!",
+    "zh": "接受我的厄运吧~"
+  },
+  "AbyssExpeditionMercenary.img/8/skill2": {
+    "en": "Hiyah!",
+    "zh": "嘿噫呀!"
+  },
+  "AbyssExpeditionMercenary.img/12/itemChange": {
+    "en": "Thank you. We have maybe a 0.037% chance of survival?",
+    "zh": "谢谢, 活着回来的几率稍微提升了呢.大约 0.037%?"
+  },
+  "AbyssExpeditionMercenary.img/6/name": {
+    "en": "Ralph",
+    "zh": "拉尔夫"
+  },
+  "AbyssExpeditionMercenary.img/4/buff007": {
+    "en": "Wow! This is great!",
+    "zh": "呜哇! 这可太好了! 真希望是永久的!"
+  },
+  "AbyssExpeditionMercenary.img/11/name": {
+    "en": "Arnold",
+    "zh": "阿诺德"
+  },
+  "AbyssExpeditionMercenary.img/19/skill2": {
+    "en": "Don't mess with me!",
+    "zh": "少给我装!"
+  },
+  "AbyssExpeditionMercenary.img/21/buff008": {
+    "en": "I'm getting stronger! I can feel it!",
+    "zh": "我能感觉到我越来越强了…!"
+  },
+  "AbyssExpeditionMercenary.img/17/buff008": {
+    "en": "That doesn't feel like magic. What is this mysterious power?",
+    "zh": "好神奇! 竟然不是魔法,却又如此神秘?"
+  },
+  "AbyssExpeditionMercenary.img/20/command0": {
+    "en": "The enemy is here!",
+    "zh": "是敌人，敌人！！"
+  },
+  "AbyssExpeditionMercenary.img/5/buff005": {
+    "en": "Hehe, come over here!",
+    "zh": "呵呵, 来来来~到我怀里来~"
+  },
+  "AbyssExpeditionMercenary.img/6/command0": {
+    "en": "Are you leaving it to me?",
+    "zh": "要交给我了吗?"
+  },
+  "AbyssExpeditionMercenary.img/6/buff007": {
+    "en": "...My brother always loved this skill.",
+    "zh": "…我的兄弟非常喜欢这个技能."
+  },
+  "AbyssExpeditionMercenary.img/7/skill2": {
+    "en": "I can use magic with ease thanks to all of your help.",
+    "zh": "多亏你们,我可以放心的使用魔法啊."
+  },
+  "AbyssExpeditionMercenary.img/9/itemChange": {
+    "en": "Are you giving this to me? For free? Amazing! You're a true ally!",
+    "zh": "真的是给我的吗？真的? 免费? 太棒了! 原来这就是同伴啊!"
+  },
+  "AbyssExpeditionMercenary.img/10/levelup0": {
+    "en": "One step forward.",
+    "zh": "才迈出了第一步呢."
+  },
+  "AbyssExpeditionMercenary.img/14/command0": {
+    "en": "Where? There?",
+    "zh": "哪里，那里吗？今天不宜去北边。"
+  },
+  "AbyssExpeditionMercenary.img/15/command2": {
+    "en": "You can't even take care of that by yourself?",
+    "zh": "就这?一个人不能对付?"
+  },
+  "AbyssExpeditionMercenary.img/6/itemChange": {
+    "en": "...This equipment is nice.",
+    "zh": "…不错的装备."
+  },
+  "AbyssExpeditionMercenary.img/6/skill2": {
+    "en": "One more!",
+    "zh": "一个,再来一个!"
+  },
+  "AbyssExpeditionMercenary.img/12/summon": {
+    "en": "Are we really going down there?",
+    "zh": "那,就是那里, 你不知道下面会有什么,然后你还要下去?"
+  },
+  "AbyssExpeditionMercenary.img/17/noItem": {
+    "en": "It's gonna be hard to do without a weapon.",
+    "zh": "即便是我,没武器也白搭啊."
+  },
+  "AbyssExpeditionMercenary.img/18/name": {
+    "en": "Silver",
+    "zh": "白银"
+  },
+  "AbyssExpeditionMercenary.img/8/noItem": {
+    "en": "Could you give me a weapon so I can help?",
+    "zh": "给我件武器,这样我就能帮到你,不是吗?"
+  },
+  "AbyssExpeditionMercenary.img/24/levelup0": {
+    "en": "It's nothing.",
+    "zh": "这没什么."
+  },
+  "AbyssExpeditionMercenary.img/5/levelup0": {
+    "en": "I'm one step closer to being promoted to head chef! Hehe.",
+    "zh": "好, 向厨师长又迈出了一步! 嘿哈"
+  },
+  "AbyssExpeditionMercenary.img/13/command1": {
+    "en": "I missed you, cuties.",
+    "zh": "小可爱, 我好想你啊."
+  },
+  "AbyssExpeditionMercenary.img/15/levelup1": {
+    "en": "I'm so strong I scare myself! Hahaha.",
+    "zh": "到底要强到何种地步,我也很怕-啊哈哈"
+  },
+  "AbyssExpeditionMercenary.img/24/rest0": {
+    "en": "Leave the Abyssal Expedition to me! All I'll need in return is some generous compensation.",
+    "zh": "深渊远征这种探险交给我就好,当然,奖励要给我算清楚."
+  },
+  "AbyssExpeditionMercenary.img/10/boss": {
+    "en": "Do you have the weight of the world on your shoulders?",
+    "zh": "…您的存在是为了支撑这个世界吗?"
+  },
+  "AbyssExpeditionMercenary.img/15/command0": {
+    "en": "I was going to go whether you told me to or not.",
+    "zh": "不用你说,我正好要走."
+  },
+  "AbyssExpeditionMercenary.img/1/command3": {
+    "en": "Take that! Hi-yaah!",
+    "zh": "接我一击!!! 伊呀呀呀呀!!!"
+  },
+  "AbyssExpeditionMercenary.img/23/command1": {
+    "en": "Don't get distracted by the beautiful scenery! We need to head down to the Abyss!",
+    "zh": "不要被美丽的风景分神了! 快前往深渊吧!"
+  },
+  "AbyssExpeditionMercenary.img/6/summon": {
+    "en": "Well... let's go.",
+    "zh": "呵… 让我们前往吧."
+  },
+  "AbyssExpeditionMercenary.img/13/buff009": {
+    "en": "My arrows never miss.",
+    "zh": "即便是在此刻，我的箭也不差分毫。"
+  },
+  "AbyssExpeditionMercenary.img/24/itemChange": {
+    "en": "It suits me perfectly. Thanks.",
+    "zh": "这正适合我, 谢谢"
+  },
+  "AbyssExpeditionMercenary.img/9/playerLevelup": {
+    "en": "Congratulations, Captain!",
+    "zh": "恭喜, 队长!"
+  },
+  "AbyssExpeditionMercenary.img/25/skill2": {
+    "en": "Oh no... Did I take them all out by myself?",
+    "zh": "哦吼… 都被我干掉了呢"
+  },
+  "AbyssExpeditionMercenary.img/12/buff011": {
+    "en": "This magic can turn back time.",
+    "zh": "虽然只是暂时的，但能逆转时间,这个魔法了不得."
+  },
+  "AbyssExpeditionMercenary.img/17/buff009": {
+    "en": "Hmm... let's take it slow.",
+    "zh": "嗯……迅速行动不是我的风格。"
+  },
+  "AbyssExpeditionMercenary.img/9/levelUp0": {
+    "en": "Misty levels up!",
+    "zh": "米西蒂,升级!"
+  },
+  "AbyssExpeditionMercenary.img/12/playerLevelup": {
+    "en": "Congratulations. I'm happy to help.",
+    "zh": "祝贺你.我能有点用处,真是太好了."
+  },
+  "AbyssExpeditionMercenary.img/14/skill0": {
+    "en": "I'm always lucky!",
+    "zh": "我一直与好运为伴!"
+  },
+  "AbyssExpeditionMercenary.img/22/boss": {
+    "en": "Eeek! What is this? Die!",
+    "zh": "啊啊啊!! 这是什么! 去死!!"
+  },
+  "AbyssExpeditionMercenary.img/4/levelup1": {
+    "en": "Is it even legal for me to be this strong?",
+    "zh": "我真的可以变这么强吗…?"
+  },
+  "AbyssExpeditionMercenary.img/9/name": {
+    "en": "Misty",
+    "zh": "米西蒂"
+  },
+  "AbyssExpeditionMercenary.img/14/rest2": {
+    "en": "My fortune said I will uncover a deep secret, and then the Abyss was discovered. This must be fate!",
+    "zh": "这个嘛，运势说今年我会在“下面”遇到贵人，正好！那时候不是发现深渊了吗？这就是命中注定！"
+  },
+  "AbyssExpeditionMercenary.img/20/levelup0": {
+    "en": "Oh yeah! It's party time!",
+    "zh": "吧啦吧啦吧啦嘭！原来是庆典！"
+  },
+  "AbyssExpeditionMercenary.img/22/command2": {
+    "en": "Why do you keep following me?",
+    "zh": "为什么老出现在我面前!!啊啊! 太过分了"
+  },
+  "AbyssExpeditionMercenary.img/23/skill2": {
+    "en": "An effective attack is all about timing! Now!",
+    "zh": "攻击最重要的就是时机! 就是现在!"
+  },
+  "AbyssExpeditionMercenary.img/24/rest1": {
+    "en": "I don't believe in people, but I do believe in money.",
+    "zh": "我不相信人, 但钱嘛,我非常信."
+  },
+  "AbyssExpeditionMercenary.img/17/levelup0": {
+    "en": "Do you think she'll congratulate me?",
+    "zh": "她会祝贺吗?"
+  },
+  "AbyssExpeditionMercenary.img/19/rest2": {
+    "en": "I didn't come here to make friends.",
+    "zh": "伙伴?我不需要! 光忙着照顾自己就够呛了,还搞个累赘?"
+  },
+  "AbyssExpeditionMercenary.img/4/name": {
+    "en": "Neal",
+    "zh": "尼尔"
+  },
+  "AbyssExpeditionMercenary.img/13/buff007": {
+    "en": "Thanks, darling!",
+    "zh": "谢谢你, 亲爱的~"
+  },
+  "AbyssExpeditionMercenary.img/3/command3": {
+    "en": "Woo! Woo! Woooo!",
+    "zh": "啊呜~啊呜~啊呜呜呜~!!"
+  },
+  "AbyssExpeditionMercenary.img/14/buff006": {
+    "en": "Is it bad luck?",
+    "zh": "没有在偷懒吧?"
+  },
+  "AbyssExpeditionMercenary.img/18/command0": {
+    "en": "I'll try to stay out of the way.",
+    "zh": "我会努力不成为累赘的."
+  },
+  "AbyssExpeditionMercenary.img/20/buff006": {
+    "en": "I don't need your help!",
+    "zh": "我说了我不需要，干嘛老给我！"
+  },
+  "AbyssExpeditionMercenary.img/1/itemChange": {
+    "en": "Good equipment is the key to a successful expedition! Hahaha.",
+    "zh": "果然~ 探险就是要靠好装备嘛! 咩哈哈哈哈"
+  },
+  "AbyssExpeditionMercenary.img/7/command0": {
+    "en": "Okay.",
+    "zh": "明白了."
+  },
+  "AbyssExpeditionMercenary.img/8/name": {
+    "en": "Frey",
+    "zh": "弗雷"
+  },
+  "AbyssExpeditionMercenary.img/10/summon": {
+    "en": "I'm ready.",
+    "zh": "我已经准备好了."
+  },
+  "AbyssExpeditionMercenary.img/5/skill2": {
+    "en": "I'm gonna throw you in a hot pot!",
+    "zh": "将你们制成火锅!"
+  },
+  "AbyssExpeditionMercenary.img/9/buff008": {
+    "en": "I just throw this at them?!",
+    "zh": "随便扔都能打中啊?"
+  },
+  "AbyssExpeditionMercenary.img/13/summon": {
+    "en": "I'll be back, cuties.",
+    "zh": "我去去就来, 小可爱们"
+  },
+  "AbyssExpeditionMercenary.img/19/levelup1": {
+    "en": "I'm pretty sure I'm the strongest one here. Hehe.",
+    "zh": "这个区域的最强的人看来是我啊. 嘿嘿"
+  },
+  "AbyssExpeditionMercenary.img/12/command0": {
+    "en": "You want m-me to go there a-alone?",
+    "zh": "我,一个人? 去那里?"
+  },
+  "AbyssExpeditionMercenary.img/1/boss": {
+    "en": "Never seen that before!",
+    "zh": "这种东西还是第一次看到！"
+  },
+  "AbyssExpeditionMercenary.img/16/rest2": {
+    "en": "Ronnie, honey! Could you come here?",
+    "zh": "洛尼, 宝贝~ 过来下好吗?"
+  },
+  "AbyssExpeditionMercenary.img/1/skill2": {
+    "en": "Attack with confidence! Hahaha.",
+    "zh": "攻击就是要自信! 哇哈哈哈哈"
+  },
+  "AbyssExpeditionMercenary.img/17/rest2": {
+    "en": "She is the most beautiful and intelligent person I've ever met! Without her, I would die.",
+    "zh": "她是我所见过的最美丽,最知性的人! 她连根拔起了我的心. 我… 怎么办? 会死吗?"
+  },
+  "AbyssExpeditionMercenary.img/18/rest2": {
+    "en": "My long journey is coming to an end. I'm glad to have met good allies along the way.",
+    "zh": "我想结束这漫长的旅程了.在终末之前能遇到你们这些好伙伴,我无比的幸福."
+  },
+  "AbyssExpeditionMercenary.img/21/buff006": {
+    "en": "Thanks.",
+    "zh": "谢谢."
+  },
+  "AbyssExpeditionMercenary.img/2/command3": {
+    "en": "I! Can! Do! It!",
+    "zh": "我!可!以!的!啊啊啊啊啊!!!!!!!!"
+  },
+  "AbyssExpeditionMercenary.img/25/boss": {
+    "en": "This is what a good expedition is all about!",
+    "zh": "探险的魅力就是可以看到这种巨大的物体!"
+  },
+  "AbyssExpeditionMercenary.img/18/skill2": {
+    "en": "Now, hurry!",
+    "zh": "就是现在, 快!"
+  },
+  "AbyssExpeditionMercenary.img/1/skill1": {
+    "en": "My skills aren't that rusty!",
+    "zh": "我的实力丝毫没有退步!"
+  },
+  "AbyssExpeditionMercenary.img/8/skill0": {
+    "en": "Hut!",
+    "zh": "击中!"
+  },
+  "AbyssExpeditionMercenary.img/1/noItem": {
+    "en": "Huh? Where's my equipment?",
+    "zh": "探险就是要靠好装备嘛! 额..! 我的装备在哪?"
+  },
+  "AbyssExpeditionMercenary.img/12/command1": {
+    "en": "Are we going back home?",
+    "zh": "要回家了吗?"
+  },
+  "AbyssExpeditionMercenary.img/21/rest0": {
+    "en": "There's a lot of strange monsters in the Abyss. Everyone hide behind me!",
+    "zh": "深渊有很多奇怪的家伙对吧? 都躲在我后面吧!"
+  },
+  "AbyssExpeditionMercenary.img/2/buff010": {
+    "en": "Thank you!",
+    "zh": "谢谢!!"
+  },
+  "AbyssExpeditionMercenary.img/7/rest0": {
+    "en": "We chose to be adventurers and must accept the responsibilities it entails.",
+    "zh": "我们自己选择了成为冒险家,那么,就要承担其义务和责任."
+  },
+  "AbyssExpeditionMercenary.img/10/buff008": {
+    "en": "Thank you.",
+    "zh": "谢谢。"
+  },
+  "AbyssExpeditionMercenary.img/10/name": {
+    "en": "Shuli",
+    "zh": "俢利"
+  },
+  "AbyssExpeditionMercenary.img/12/noItem": {
+    "en": "You want me to enter that dangerous place without any equipment?",
+    "zh": "什,什么? 没装备就去那么危险的地方?"
+  },
+  "AbyssExpeditionMercenary.img/10/buff009": {
+    "en": "Thank you.",
+    "zh": "谢谢."
+  },
+  "AbyssExpeditionMercenary.img/3/buff011": {
+    "en": "...And now to turn back time. You won't even remember I did this!",
+    "zh": "…要是把这事跟老家的朋友们说的话,肯定谁都不信.竟然改变时间!!"
+  },
+  "AbyssExpeditionMercenary.img/4/noItem": {
+    "en": "Huh? Did I lose my weapon?",
+    "zh": "唉? 我把武器弄丢了吗?"
+  },
+  "AbyssExpeditionMercenary.img/7/name": {
+    "en": "Elvis",
+    "zh": "埃尔维斯"
+  },
+  "AbyssExpeditionMercenary.img/6/command3": {
+    "en": "...Haa!",
+    "zh": "…哈!"
+  },
+  "AbyssExpeditionMercenary.img/25/command3": {
+    "en": "The world will hear about our great adventures!",
+    "zh": "探险结束后肯定就能知晓了吧, 也就是我们, 是最棒的探险家这个事实!"
+  },
+  "AbyssExpeditionMercenary.img/22/levelup0": {
+    "en": "Eeek! Level up!",
+    "zh": "啊啊啊!! 升级了!!"
+  },
+  "AbyssExpeditionMercenary.img/23/rest1": {
+    "en": "Nothing comes easily! Face your challenges head-on!",
+    "zh": "世界上哪有易事, 真正的探险家就是要克服困难!"
+  },
+  "AbyssExpeditionMercenary.img/23/command2": {
+    "en": "A single arrow may break easily, but a bundle of arrows will never break.",
+    "zh": "单失易折,众矢难断."
+  },
+  "AbyssExpeditionMercenary.img/2/levelup1": {
+    "en": "Looks like I got the last laugh.",
+    "zh": "拒绝我的人,估计已经都后悔的肠子都青了."
+  },
+  "AbyssExpeditionMercenary.img/3/command2": {
+    "en": "I saw it! I saw it!",
+    "zh": "看到了! 我看到了!"
+  },
+  "AbyssExpeditionMercenary.img/8/rest1": {
+    "en": "Don't complain. You have a roof over your head and allies by your side.",
+    "zh": "不要抱怨了,这不是有挡雨的屋顶,还有和你分享温暖的同伴吗."
+  },
+  "AbyssExpeditionMercenary.img/11/skill1": {
+    "en": "Count on me. I always win.",
+    "zh": "信我者得永胜！"
+  },
+  "AbyssExpeditionMercenary.img/11/command1": {
+    "en": "Don't ignore a friend!",
+    "zh": "真男人从不拒绝好友的呼唤!"
+  },
+  "AbyssExpeditionMercenary.img/22/command1": {
+    "en": "You're all too boring to be adventurers...",
+    "zh": "曾经有个探险家曰过,探险如何如何，这般那般…"
+  },
+  "AbyssExpeditionMercenary.img/2/skill2": {
+    "en": "Did you see that?! You need to target the weak point!",
+    "zh": "看到了吗!? 就是要这样攻陷破绽!"
+  },
+  "AbyssExpeditionMercenary.img/9/rest1": {
+    "en": "Am I a part of this Expedition?",
+    "zh": "你说我们是远征队? 意思是也把我算进队伍里了! 是吧!"
+  },
+  "AbyssExpeditionMercenary.img/11/rest1": {
+    "en": "Do you like my muscles? Haha.",
+    "zh": "我的肌肉是不是绝了？哈哈"
+  },
+  "AbyssExpeditionMercenary.img/7/skill1": {
+    "en": "Don't underestimate my years of experience.",
+    "zh": "让你见识下年轮的力量."
+  },
+  "AbyssExpeditionMercenary.img/1/buff011": {
+    "en": "Wow! What is this?",
+    "zh": "呜……哇！这是什么?"
+  },
+  "AbyssExpeditionMercenary.img/9/boss": {
+    "en": "Wow! This looks really interesting! I've never seen this before. What is it?",
+    "zh": "呜哇啊! 什么嘛, 长得可真神奇啊! 这东西我第一次见到, 这到底是什么?"
+  },
+  "AbyssExpeditionMercenary.img/19/command3": {
+    "en": "Ehehehehehe!",
+    "zh": "咩嘿嘿嘿嘿!"
+  },
+  "AbyssExpeditionMercenary.img/10/command1": {
+    "en": "Where am I needed?",
+    "zh": "有需要我的地方吗?"
+  },
+  "AbyssExpeditionMercenary.img/11/buff010": {
+    "en": "Surprise attack!",
+    "zh": "快速而强效的攻击！"
+  },
+  "AbyssExpeditionMercenary.img/13/noItem": {
+    "en": "I'm a Bowman, don't leave me empty-handed.",
+    "zh": "虽然我是最厉害的弓手,但空手的话,我真的无能为力."
+  },
+  "AbyssExpeditionMercenary.img/22/skill2": {
+    "en": "Eeek! All of you die!",
+    "zh": "啊啊啊!!! 死,全部死掉!!"
+  },
+  "AbyssExpeditionMercenary.img/24/skill2": {
+    "en": "I'm going to end this now!",
+    "zh": "让我确实的了解你吧. 都给我过来!"
+  },
+  "AbyssExpeditionMercenary.img/2/buff009": {
+    "en": "Always stay on your toes!",
+    "zh": "哪怕是一瞬间,也不要放松警惕!"
+  },
+  "AbyssExpeditionMercenary.img/15/buff005": {
+    "en": "You're not too bad!",
+    "zh": "这小子还挺有两下子的！"
+  },
+  "AbyssExpeditionMercenary.img/18/boss": {
+    "en": "Hmm... the Abyss looks terrifying.",
+    "zh": "哦… 这就是深渊的恐惧吗."
+  },
+  "AbyssExpeditionMercenary.img/9/levelup1": {
+    "en": "I think I can finally make it to Ossyria!",
+    "zh": "我觉得现在的我可以去神秘岛了!"
+  },
+  "AbyssExpeditionMercenary.img/14/levelup1": {
+    "en": "It's perfect for your level!",
+    "zh": "你知道吗? 等级也有八字哦!"
+  },
+  "AbyssExpeditionMercenary.img/16/boss": {
+    "en": "Uhh, something tells me it's going to be dangerous.",
+    "zh": "嗯, 我的本能告诉我,很危险."
+  },
+  "AbyssExpeditionMercenary.img/9/summon": {
+    "en": "Here I go!",
+    "zh": "米西蒂, 上阵!"
+  },
+  "AbyssExpeditionMercenary.img/15/playerLevelup": {
+    "en": "Congratulations.",
+    "zh": "哼~~ 恭喜哦."
+  },
+  "AbyssExpeditionMercenary.img/4/buff009": {
+    "en": "I'm light on my feet, and even faster than Bill.",
+    "zh": "吼吼！真轻松！这可是个秘密哟，其实我比比尔快一点点。"
+  },
+  "AbyssExpeditionMercenary.img/5/command3": {
+    "en": "I'm still hungry!",
+    "zh": "我,还是很饿!!!!!!"
+  },
+  "AbyssExpeditionMercenary.img/9/levelup0": {
+    "en": "Misty levels up!",
+    "zh": "米西蒂,升级!"
+  },
+  "AbyssExpeditionMercenary.img/20/playerLevelup": {
+    "en": "Should I set off some firecrackers?",
+    "zh": "要不要放烟花庆祝一下？"
+  },
+  "AbyssExpeditionMercenary.img/25/command1": {
+    "en": "We'll get surrounded by monsters if we drag our feet.",
+    "zh": "再磨蹭下去就要被怪物包围了."
+  },
+  "AbyssExpeditionMercenary.img/23/buff008": {
+    "en": "Excellent!",
+    "zh": "了不起!"
+  },
+  "AbyssExpeditionMercenary.img/22/levelup1": {
+    "en": "Ahaha! This is how you level up!",
+    "zh": "呜哈哈!! 成长就是如此嘛!"
+  },
+  "AbyssExpeditionMercenary.img/3/rest2": {
+    "en": "Are you hurt? I should have brought some medicinal herbs!",
+    "zh": "哪里受伤了吗? 早直到就应该拿药草过来的!"
+  },
+  "AbyssExpeditionMercenary.img/23/itemChange": {
+    "en": "This is good.",
+    "zh": "还可以啊?"
+  },
+  "AbyssExpeditionMercenary.img/19/buff008": {
+    "en": "Oh yeah. This feels good!",
+    "zh": "哦耶, 感觉不错~"
+  },
+  "AbyssExpeditionMercenary.img/14/boss": {
+    "en": "Do you know why they call me Lucky? I'm lucky to have survived being with you!",
+    "zh": "我的名字为什么是好运? 因为我的运气不会让我死在你的手里! 你个混蛋!"
+  },
+  "AbyssExpeditionMercenary.img/1/buff007": {
+    "en": "Now that's a warrior!",
+    "zh": "这就是战士！"
+  },
+  "AbyssExpeditionMercenary.img/8/command2": {
+    "en": "Leave it to me. My arrows don't miss.",
+    "zh": "让我来吧, 我的箭,百发百中."
+  },
+  "AbyssExpeditionMercenary.img/6/levelUp1": {
+    "en": "I'll push on.",
+    "zh": "让我们继续推进吧."
+  },
+  "AbyssExpeditionMercenary.img/4/boss": {
+    "en": "Eek! What is this?",
+    "zh": "唉呀!!!!!!!!!!!!!!!!!!!!!! 这是什么!"
+  },
+  "AbyssExpeditionMercenary.img/9/rest2": {
+    "en": "There are many beautiful places in Maple World. Even this dark crevasse has its charm.",
+    "zh": "冒险岛世界有很多美丽的地方, 又暗又黑的这个地方也会有它独特的美丽之处."
+  },
+  "AbyssExpeditionMercenary.img/17/skill2": {
+    "en": "Haat!",
+    "zh": "哈啊…哈!"
+  },
+  "AbyssExpeditionMercenary.img/18/itemChange": {
+    "en": "Thank you.",
+    "zh": "感谢."
+  },
+  "AbyssExpeditionMercenary.img/16/levelup0": {
+    "en": "I love getting stronger!",
+    "zh": "果然,变强最帅了!"
+  },
+  "AbyssExpeditionMercenary.img/6/buff009": {
+    "en": "I feel so light.",
+    "zh": "身体简直轻盈无比."
+  },
+  "AbyssExpeditionMercenary.img/19/buff006": {
+    "en": "Don't rely on buffs so much!",
+    "zh": "增益什么的,不要太依赖它~"
+  },
+  "AbyssExpeditionMercenary.img/20/buff009": {
+    "en": "This is exciting! Hahahahaha!",
+    "zh": "快，好快！好兴奋！哈哈哈哈哈！"
+  },
+  "AbyssExpeditionMercenary.img/6/buff006": {
+    "en": "That'll do. Thanks.",
+    "zh": "已经足够了。谢谢。"
+  },
+  "AbyssExpeditionMercenary.img/10/rest2": {
+    "en": "I don't eat meat. This moss is enough to survive on.",
+    "zh": "肉就不必了. 这些花苔就够了"
+  },
+  "AbyssExpeditionMercenary.img/10/rest1": {
+    "en": "My father taught me not to worry so much.",
+    "zh": "我不在意. 真的. 父亲已经给予了我很多."
+  },
+  "AbyssExpeditionMercenary.img/12/buff007": {
+    "en": "This power... it feels almost holy.",
+    "zh": "这个力量… 这是圣灵的力量"
+  },
+  "AbyssExpeditionMercenary.img/18/buff007": {
+    "en": "You're excellent for someone so young.",
+    "zh": "年少有为啊。"
+  },
+  "AbyssExpeditionMercenary.img/9/levelUp1": {
+    "en": "I think I can finally make it to Ossyria!",
+    "zh": "我觉得现在的我可以去神秘岛了!"
+  },
+  "AbyssExpeditionMercenary.img/18/levelup0": {
+    "en": "Sometimes I think I'm too old for this.",
+    "zh": "有些时候吧,我就怕抢了年轻人的势头."
+  },
+  "AbyssExpeditionMercenary.img/12/name": {
+    "en": "Sombre",
+    "zh": "松布雷罗"
+  },
+  "AbyssExpeditionMercenary.img/21/summon": {
+    "en": "Dignified, majestic, and chic are words that describe me.",
+    "zh": "威严,尊严, 谨严, 干练, 这一切都是对我的评价."
+  },
+  "AbyssExpeditionMercenary.img/15/rest1": {
+    "en": "I hate getting my gun dirty.",
+    "zh": "我见不得我的枪蒙尘"
+  },
+  "AbyssExpeditionMercenary.img/16/levelup1": {
+    "en": "Why am I so strong? Haha.",
+    "zh": "我怎么会这么强? 呼"
+  },
+  "AbyssExpeditionMercenary.img/17/boss": {
+    "en": "What a huge and majestic life form. I want to study it in the lab.",
+    "zh": "真是一个巨大而庄严的生命体呢. 好想拿回研究室当窗帘用!"
+  },
+  "AbyssExpeditionMercenary.img/22/name": {
+    "en": "Rimi",
+    "zh": "丽梅"
+  },
+  "AbyssExpeditionMercenary.img/23/command0": {
+    "en": "I never knew there was such a place...",
+    "zh": "竟然有这种地方…"
+  },
+  "AbyssExpeditionMercenary.img/2/rest2": {
+    "en": "We don't have time for this. Let's hurry!",
+    "zh": "现在没时间做这个了,快走吧!"
+  },
+  "AbyssExpeditionMercenary.img/10/buff006": {
+    "en": "I feel I'm getting stronger.",
+    "zh": "这是变强的感觉."
+  },
+  "AbyssExpeditionMercenary.img/15/summon": {
+    "en": "Hmm, I know what I have to do.",
+    "zh": "哼, 我知道我要做的是什么."
+  },
+  "AbyssExpeditionMercenary.img/2/noItem": {
+    "en": "I can't do magic without a staff!",
+    "zh": "没有杖,何来法术!"
+  },
+  "AbyssExpeditionMercenary.img/3/skill2": {
+    "en": "Fsh, fsh, fsh!",
+    "zh": "BiuBiuBiu!"
+  },
+  "AbyssExpeditionMercenary.img/23/buff006": {
+    "en": "Our crew is the best!",
+    "zh": "果然我们远征队最棒了!"
+  },
+  "AbyssExpeditionMercenary.img/7/noItem": {
+    "en": "Won't you give this old-timer a weapon?",
+    "zh": "给这个老人一把武器可好?"
+  },
+  "AbyssExpeditionMercenary.img/8/command0": {
+    "en": "Leave it to me.",
+    "zh": "交给我."
+  },
+  "AbyssExpeditionMercenary.img/8/playerLevelup": {
+    "en": "Congratulations. Seeing you reminds me of how nervous I felt when I first started adventuring.",
+    "zh": "恭喜, 看着队长我仿佛能感受到第一次探险时的激动."
+  },
+  "AbyssExpeditionMercenary.img/12/rest1": {
+    "en": "I'd rather be in the lab with my books. Please let me survive this.",
+    "zh": "在研究室里和书在一起的时候最幸福了. 那个… 我能回去吗? 我的意思是活着回去."
+  },
+  "AbyssExpeditionMercenary.img/19/playerLevelup": {
+    "en": "Ahem... Congratulations.",
+    "zh": "哼哼… 恭喜."
+  },
+  "AbyssExpeditionMercenary.img/3/rest0": {
+    "en": "Do you want to see something funny? Close your eyes... Tada! It's a bunny!",
+    "zh": "我给你看个好笑的吧? 先闭眼睛…. 嘿! 这是蛇!!!!!!!!!"
+  },
+  "AbyssExpeditionMercenary.img/11/command2": {
+    "en": "Do you need me?",
+    "zh": "需要老哥我吗?"
+  },
+  "AbyssExpeditionMercenary.img/7/levelup0": {
+    "en": "I'm glad we were able to grow together.",
+    "zh": "因为和你们在一起，才能有机会成长."
+  },
+  "AbyssExpeditionMercenary.img/14/rest1": {
+    "en": "Let's read today's fortune...",
+    "zh": "让我来看看今日运势……"
+  },
+  "AbyssExpeditionMercenary.img/24/boss": {
+    "en": "We finally meet.",
+    "zh": "终于见面了,趁还有口气, 来吧."
+  },
+  "AbyssExpeditionMercenary.img/3/levelup0": {
+    "en": "Amazing! I think I'm even stronger than Neal now!",
+    "zh": "帅耶! 现在我应该比尼尔要强吧!"
+  },
+  "AbyssExpeditionMercenary.img/5/rest0": {
+    "en": "The monsters in the Abyss have very tough meat and won't be good for making a roast...",
+    "zh": "深渊怪物的肉质非常硬,不适合烤来吃.和花苔一起煮的话,说不定……"
+  },
+  "AbyssExpeditionMercenary.img/6/levelUp0": {
+    "en": "...It seems I've improved.",
+    "zh": "... 有精进了一步嘛."
+  },
+  "AbyssExpeditionMercenary.img/4/command1": {
+    "en": "Here? There? Where?",
+    "zh": "这里? 那里? 哪里?"
+  },
+  "AbyssExpeditionMercenary.img/1/skill0": {
+    "en": "This will hurt a little!",
+    "zh": "会有点疼哦!"
+  },
+  "AbyssExpeditionMercenary.img/18/rest0": {
+    "en": "Don't forget to rest every once in a while to take in the beauty of this world.",
+    "zh": "休息代表着沉下心,并停止思考.只有好好休息,才能真正看到世界的美好."
+  },
+  "AbyssExpeditionMercenary.img/20/skill0": {
+    "en": "Don't fear death! Hahahahahahaha!",
+    "zh": "不要害怕死亡！哈哈哈哈哈哈哈！"
+  },
+  "AbyssExpeditionMercenary.img/6/command2": {
+    "en": "I'll go first!",
+    "zh": "让我先去吧!"
+  },
+  "AbyssExpeditionMercenary.img/23/buff009": {
+    "en": "Close your eyes and feel the power!",
+    "zh": "闭上眼睛,感受这股力量!"
+  },
+  "AbyssExpeditionMercenary.img/22/rest0": {
+    "en": "I know the Abyss very well.",
+    "zh": "深渊我最熟了."
+  },
+  "AbyssExpeditionMercenary.img/3/buff006": {
+    "en": "Amazing! What skill did you just use?",
+    "zh": "不可思议～～！居然还有这种技能？"
+  },
+  "AbyssExpeditionMercenary.img/12/command3": {
+    "en": "Eeeek! No, I didn't scream!",
+    "zh": "伊呀呀呀呀!!! 啊, 这不是尖叫! 什么事都没发生!"
+  },
+  "AbyssExpeditionMercenary.img/11/noItem": {
+    "en": "I can't do this with my bare hands.",
+    "zh": "徒手应对,稍微有点难."
+  },
+  "AbyssExpeditionMercenary.img/17/skill1": {
+    "en": "Heuaaahh!",
+    "zh": "呼…啊啊啊!"
+  },
+  "AbyssExpeditionMercenary.img/15/skill2": {
+    "en": "I'll only need one shot!",
+    "zh": "让我一发结束你!"
+  },
+  "AbyssExpeditionMercenary.img/24/command1": {
+    "en": "I chose this path.",
+    "zh": "这条路,是我选择的路."
+  },
+  "AbyssExpeditionMercenary.img/22/skill0": {
+    "en": "Let's go somewhere safe...",
+    "zh": "愿你去往美好的地方…"
+  },
+  "AbyssExpeditionMercenary.img/25/buff005": {
+    "en": "This is good.",
+    "zh": "不错哦?"
+  },
+  "AbyssExpeditionMercenary.img/2/levelUp1": {
+    "en": "Looks like I got the last laugh.",
+    "zh": "拒绝我的人,估计已经都后悔的肠子都青了."
+  },
+  "AbyssExpeditionMercenary.img/7/rest2": {
+    "en": "The Abyss is less scary when we have each other's support.",
+    "zh": "无论什么情况,让彼此的后背温暖,既是深渊的浪漫, 不是吗?"
+  },
+  "AbyssExpeditionMercenary.img/9/playerLevelUp": {
+    "en": "Congratulations, Captain!",
+    "zh": "恭喜, 队长!"
+  },
+  "AbyssExpeditionMercenary.img/15/buff006": {
+    "en": "Good, hahahaha.",
+    "zh": "很好, 啊哈哈哈哈"
+  },
+  "AbyssExpeditionMercenary.img/6/command1": {
+    "en": "Do you need me?",
+    "zh": "需要我吗?"
+  },
+  "AbyssExpeditionMercenary.img/25/command0": {
+    "en": "Let's hurry and move out!",
+    "zh": "快点走吧!"
+  },
+  "AbyssExpeditionMercenary.img/21/command0": {
+    "en": "I almost pity these monsters that have to face me in battle.",
+    "zh": "在我的力量前面,无力瘫倒的怪物们啊,真是可怜啊."
+  },
+  "AbyssExpeditionMercenary.img/17/command1": {
+    "en": "Looking for me?",
+    "zh": "在找我?"
+  },
+  "AbyssExpeditionMercenary.img/18/buff010": {
+    "en": "That's a big help.",
+    "zh": "帮上大忙了。"
+  },
+  "AbyssExpeditionMercenary.img/24/name": {
+    "en": "Ting Ting",
+    "zh": "婷婷"
+  },
+  "AbyssExpeditionMercenary.img/21/playerLevelup": {
+    "en": "I'm glad to have you as an ally!",
+    "zh": "作为我的同伴,你倒是蛮帅的嘛!"
+  },
+  "AbyssExpeditionMercenary.img/4/buff011": {
+    "en": "Huh? What just happened right now?",
+    "zh": "咦？刚刚看你好像会使用技能，看来并不是那样的！"
+  },
+  "AbyssExpeditionMercenary.img/14/playerLevelup": {
+    "en": "Do I get to meet the captain?",
+    "zh": "恭喜, 难不成队长你就是我要见的贵人?"
+  },
+  "AbyssExpeditionMercenary.img/22/buff006": {
+    "en": "Wow... Thank you!",
+    "zh": "呜.. 谢谢!"
+  },
+  "AbyssExpeditionMercenary.img/24/summon": {
+    "en": "Looking for me?",
+    "zh": "找我?"
+  },
+  "AbyssExpeditionMercenary.img/3/playerLevelup": {
+    "en": "Amazing! You're getting stronger every day!",
+    "zh": "恭喜! 竟然能变得比现在还强啊?!"
+  },
+  "AbyssExpeditionMercenary.img/22/itemChange": {
+    "en": "Wow! I love it!",
+    "zh": "呜哇~ 我好喜欢!"
+  },
+  "AbyssExpeditionMercenary.img/13/playerLevelUp": {
+    "en": "I'm confident our Expedition will reach the End of the Abyss.",
+    "zh": "果然, 太棒了. 按现在这个进度,我们队估计会是第一个到达最底层的队伍."
+  },
+  "AbyssExpeditionMercenary.img/23/skill0": {
+    "en": "Oh! This is going to hurt!",
+    "zh": "哎哟! 会有点痛哦~"
+  },
+  "AbyssExpeditionMercenary.img/4/buff006": {
+    "en": "Wow! What is this?",
+    "zh": "呜哇! 这是什么呀?"
+  },
+  "AbyssExpeditionMercenary.img/1/command1": {
+    "en": "I'm here!",
+    "zh": "我来了!"
+  },
+  "AbyssExpeditionMercenary.img/18/playerLevelup": {
+    "en": "Congratulations. I know you'll have a bright future.",
+    "zh": "恭喜你.祝你前程似锦."
+  },
+  "AbyssExpeditionMercenary.img/4/rest1": {
+    "en": "Wow, you've been to another world? Amazing! What was it like? I heard you even met Magnus there. Awesome! But tell me, what's a Magnus?",
+    "zh": "呜哇, 去了异界回来的吗? 了不起! 异界是什么样的地方? 啊? 还见到了麦格纳斯? 太帅了! 但是麦格纳斯是什么东西?"
+  },
+  "AbyssExpeditionMercenary.img/11/command0": {
+    "en": "I'll sweep them all away.",
+    "zh": "让老哥我,全部帮你扫平."
+  },
+  "AbyssExpeditionMercenary.img/5/buff009": {
+    "en": "Ooh, that was fast!",
+    "zh": "哦哦, 快,真快!"
+  },
+  "AbyssExpeditionMercenary.img/22/buff005": {
+    "en": "Good!",
+    "zh": "好~"
+  },
+  "AbyssExpeditionMercenary.img/20/buff005": {
+    "en": "This supposed power does nothing for me.",
+    "zh": "我才不需要这种虚假的力量？"
+  },
+  "AbyssExpeditionMercenary.img/9/buff007": {
+    "en": "This buff is worth a million Mesos! I could never afford it...",
+    "zh": "额，这可是价值100万金币的buff007！我平时因为心疼钱，可从来都没买过呢……"
+  },
+  "AbyssExpeditionMercenary.img/10/skill2": {
+    "en": "Let's balance things out...",
+    "zh": "为了均衡…"
+  },
+  "AbyssExpeditionMercenary.img/3/summon": {
+    "en": "Hehehe, let's go!",
+    "zh": "欸嘿嘿, 走吧走吧!"
+  },
+  "AbyssExpeditionMercenary.img/24/levelup1": {
+    "en": "I've leveled up!",
+    "zh": "通过探险,就会这样成长!"
+  },
+  "AbyssExpeditionMercenary.img/22/command3": {
+    "en": "The Abyss is a dangerous place!",
+    "zh": "看来深渊并不是那么简单的地方…!"
+  },
+  "AbyssExpeditionMercenary.img/2/skill1": {
+    "en": "Keep it up! No time to rest!",
+    "zh": "不停歇的快速攻击!!!"
+  },
+  "AbyssExpeditionMercenary.img/4/command3": {
+    "en": "Woooo! This is how we shout where I'm from.",
+    "zh": "啊呜呜呜呜~! 啊,在我们村是这么喊叫的."
+  },
+  "AbyssExpeditionMercenary.img/1/rest0": {
+    "en": "It's been a long time since my last expedition... I'm nervous.",
+    "zh": "休息久了，一旦重新探险就会有点紧张… 啊哼"
+  },
+  "AbyssExpeditionMercenary.img/15/buff008": {
+    "en": "Hehe, watch me shoot with my eyes closed.",
+    "zh": "吼吼，闭上眼睛也可以射吗？"
+  },
+  "AbyssExpeditionMercenary.img/13/skill2": {
+    "en": "Faster!",
+    "zh": "快速!"
+  },
+  "AbyssExpeditionMercenary.img/5/summon": {
+    "en": "I wonder what ingredients we'll find today?",
+    "zh": "哎呀, 今天都会有什么食材入账呢?"
+  },
+  "AbyssExpeditionMercenary.img/19/levelup0": {
+    "en": "No one can stop me! Ahaha!",
+    "zh": "谁都无法阻挡我! 呀哈!"
+  },
+  "AbyssExpeditionMercenary.img/4/summon": {
+    "en": "Happy to be here! Hehe.",
+    "zh": "在这里又见面了,还蛮开心的! 嘿嘿"
+  },
+  "AbyssExpeditionMercenary.img/15/name": {
+    "en": "Merriel",
+    "zh": "梅里耶"
+  },
+  "AbyssExpeditionMercenary.img/8/skill1": {
+    "en": "Hup!",
+    "zh": "嘿呀!"
+  },
+  "AbyssExpeditionMercenary.img/5/name": {
+    "en": "Olive",
+    "zh": "奥利弗"
+  },
+  "AbyssExpeditionMercenary.img/4/rest0": {
+    "en": "My twin brother Bill said that I'd make an excellent thief.",
+    "zh": "比尔, 啊! 我的双胞胎兄弟认为我会是非常厉害的游侠."
+  },
+  "AbyssExpeditionMercenary.img/13/command2": {
+    "en": "Got it!",
+    "zh": "收到!"
+  },
+  "AbyssExpeditionMercenary.img/8/itemChange": {
+    "en": "Thank you. I'm not used to such kindness.",
+    "zh": "谢谢. 这种好意, 还挺陌生的."
+  },
+  "AbyssExpeditionMercenary.img/17/rest0": {
+    "en": "Are humans considered bipedal animals?",
+    "zh": "如果人类也划分为动物的话,那我们就是直立双脚动物吧?"
+  },
+  "AbyssExpeditionMercenary.img/18/command3": {
+    "en": "Hehe.",
+    "zh": "呼呼."
+  },
+  "AbyssExpeditionMercenary.img/6/noItem": {
+    "en": "I can't fight in this state.",
+    "zh": "这种状态无法战斗."
+  },
+  "AbyssExpeditionMercenary.img/15/levelup0": {
+    "en": "Hehe, I have a good feeling about this.",
+    "zh": "呼呼,感觉不错"
+  },
+  "AbyssExpeditionMercenary.img/24/command3": {
+    "en": "A true adventurer follows the compass in their heart.",
+    "zh": "真正的探险家会追随心中的罗盘,不是吗?"
+  },
+  "AbyssExpeditionMercenary.img/14/noItem": {
+    "en": "I'm not going anywhere without a weapon.",
+    "zh": "没武器,不出征."
+  },
+  "AbyssExpeditionMercenary.img/25/rest0": {
+    "en": "How will we ever get to the End of the Abyss going so slowly?",
+    "zh": "这么小心翼翼的探险,是要下辈子去深渊?"
+  },
+  "AbyssExpeditionMercenary.img/3/skill1": {
+    "en": "Shaashaaa!",
+    "zh": "唰啦唰啦啊~!"
+  },
+  "AbyssExpeditionMercenary.img/20/rest0": {
+    "en": "Do you want to style your hair like mine?",
+    "zh": "头发不够有型？要给你做和我一样的发型吗？"
+  },
+  "AbyssExpeditionMercenary.img/1/playerLevelup": {
+    "en": "Wow! Congratulations!",
+    "zh": "呜哇!! 祝祝祝祝祝祝祝! 祝贺你!!"
+  },
+  "AbyssExpeditionMercenary.img/14/command2": {
+    "en": "Feel the burn of my passion!",
+    "zh": "奉献我热情之火的时候到了！"
+  },
+  "AbyssExpeditionMercenary.img/12/buff009": {
+    "en": "Slow down, it's too dangerous!",
+    "zh": "这个速度，会出事的！"
+  },
+  "AbyssExpeditionMercenary.img/11/skill2": {
+    "en": "I'll obliterate you, hahaha!",
+    "zh": "让你有去无回, 哈哈哈哈!"
+  },
+  "AbyssExpeditionMercenary.img/2/itemChange": {
+    "en": "What should I name my weapon?",
+    "zh": "要起个名字吧,毕竟伟大冒险家的装备都是有一个像样的名字呢~"
+  },
+  "AbyssExpeditionMercenary.img/5/playerLevelup": {
+    "en": "Ohh! Congratulations! I'll bake you a cake to celebrate!",
+    "zh": "哦哟! 恭喜! 要不我给做个帅气的蛋糕?"
+  },
+  "AbyssExpeditionMercenary.img/1/command2": {
+    "en": "Do you need my help?!",
+    "zh": "需要我帮忙吗!?"
+  },
+  "AbyssExpeditionMercenary.img/22/skill1": {
+    "en": "Do not disturb me!",
+    "zh": "不要妨碍我探险啊啊啊啊!"
+  },
+  "AbyssExpeditionMercenary.img/20/summon": {
+    "en": "Yohohohoho! Let's go defeat them all.",
+    "zh": "呜~吼吼吼吼！要去大干一场吗？"
+  },
+  "AbyssExpeditionMercenary.img/23/command3": {
+    "en": "My arrow cannot be stopped!",
+    "zh": "开弓没有回头箭!"
+  },
+  "AbyssExpeditionMercenary.img/21/buff005": {
+    "en": "You're going to need this to get stronger!",
+    "zh": "要有这种东西才会变强,你知道的吧?"
+  },
+  "AbyssExpeditionMercenary.img/1/rest1": {
+    "en": "Look at my clothes! Don't I look like a competent crew member?!",
+    "zh": "我怎么样!? 这是新配的探险服,我是不是很像有能力的探险家!?"
+  },
+  "AbyssExpeditionMercenary.img/8/levelup1": {
+    "en": "Thank you, everyone.",
+    "zh": "感谢你们."
+  },
+  "AbyssExpeditionMercenary.img/10/skill1": {
+    "en": "It ends here.",
+    "zh": "到此为止了."
+  },
+  "AbyssExpeditionMercenary.img/10/command3": {
+    "en": "Hup!",
+    "zh": "哈啊!"
+  },
+  "AbyssExpeditionMercenary.img/21/levelup0": {
+    "en": "This is boring. Let's hurry to the front!",
+    "zh": "太无聊了吧? 快点去前面看看吧!"
+  },
+  "AbyssExpeditionMercenary.img/24/playerLevelup": {
+    "en": "You're amazing. Thanks for being with me.",
+    "zh": "很帅嘛?, 谢谢你和我经历这一切."
+  },
+  "AbyssExpeditionMercenary.img/3/buff010": {
+    "en": "Now that we're allies, why don't we go hunting together sometime?",
+    "zh": "哇哇！也太快了吧！是我们的伙伴吧？要不要在狩猎期的时候，去我们那玩？"
+  },
+  "AbyssExpeditionMercenary.img/21/skill1": {
+    "en": "How dare that monster block our way!",
+    "zh": "竟然作为怪物,敢挡我路!"
+  },
+  "AbyssExpeditionMercenary.img/9/buff006": {
+    "en": "I'm surging with power, ahhh!",
+    "zh": "浑身是劲儿，加油！"
+  },
+  "AbyssExpeditionMercenary.img/15/rest0": {
+    "en": "What's the plan now?",
+    "zh": "下一个计划是什么?"
+  },
+  "AbyssExpeditionMercenary.img/9/noItem": {
+    "en": "Where's my equipment?",
+    "zh": "我的装备呢? 为了凑齐装备可把我累坏了!"
+  },
+  "AbyssExpeditionMercenary.img/2/summon": {
+    "en": "Ta-da!",
+    "zh": "嗒嗒~!"
+  },
+  "AbyssExpeditionMercenary.img/2/buff011": {
+    "en": "Great! Just a little longer now!",
+    "zh": "太好了！让我们一起加油吧！"
+  },
+  "AbyssExpeditionMercenary.img/15/buff009": {
+    "en": "You can't dodge my bullets!",
+    "zh": "看你怎么躲我的子弹!"
+  },
+  "AbyssExpeditionMercenary.img/24/noItem": {
+    "en": "I can't continue the Expedition without a weapon.",
+    "zh": "没武器,没探险."
+  },
+  "AbyssExpeditionMercenary.img/18/command2": {
+    "en": "Okay!",
+    "zh": "晓得了!"
+  },
+  "AbyssExpeditionMercenary.img/21/skill0": {
+    "en": "Let's finish this Expedition.",
+    "zh": "我来终结这场探险."
+  },
+  "AbyssExpeditionMercenary.img/12/levelup1": {
+    "en": "Research is great, but being out in the field is better.",
+    "zh": "一个人研究虽然好… 但偶尔实战一下也不错."
+  },
+  "AbyssExpeditionMercenary.img/17/buff001": {
+    "en": "Thank you.",
+    "zh": "谢谢。"
+  },
+  "AbyssExpeditionMercenary.img/13/boss": {
+    "en": "Ugh, that one sure is ugly.",
+    "zh": "额, 出现了一个不美丽的东西呢"
+  },
+  "AbyssExpeditionMercenary.img/21/noItem": {
+    "en": "You want me to fight without a weapon?",
+    "zh": "什么?没武器怎么打?"
+  },
+  "AbyssExpeditionMercenary.img/2/rest0": {
+    "en": "It's true that countless Explorers went to the Abyss and never returned. But I'm different!",
+    "zh": "听说无数冒险家进入深渊探险，却再也没有回来！？但是我不一样！"
+  },
+  "AbyssExpeditionMercenary.img/13/itemChange": {
+    "en": "Hmm, it's not great, but it'll do.",
+    "zh": "哼嗯..不如以前的好用,但凑合."
+  },
+  "AbyssExpeditionMercenary.img/11/rest0": {
+    "en": "Break time already? I'm just warming up.",
+    "zh": "身体都没热起来就要休息? 年轻人这么弱怎么可以, 要不要来一杯蛋白饮料?要喝一杯蛋白质奶昔吗？"
+  },
+  "AbyssExpeditionMercenary.img/5/noItem": {
+    "en": "My weapon is in my other hand!",
+    "zh": "我的武器! 我的另一只手!"
+  },
+  "AbyssExpeditionMercenary.img/25/levelup0": {
+    "en": "Did you see?! I just leveled up!",
+    "zh": "看到了吧!?? 我刚刚升级了!!"
+  },
+  "AbyssExpeditionMercenary.img/19/rest1": {
+    "en": "What are you staring at? Leave me alone.",
+    "zh": "这么直勾勾的看什么呢? 别惹我."
+  },
+  "AbyssExpeditionMercenary.img/15/skill1": {
+    "en": "I'm Merriel!",
+    "zh": "我就是梅里耶!"
+  },
+  "AbyssExpeditionMercenary.img/11/command3": {
+    "en": "That powerful shout has energized me.",
+    "zh": "啊哈哈哈, 很好. 这充满力量的呐喊, 正合我意."
+  },
+  "AbyssExpeditionMercenary.img/12/skill1": {
+    "en": "Go away!",
+    "zh": "你走开~~~!"
+  },
+  "AbyssExpeditionMercenary.img/25/rest1": {
+    "en": "You need to be more decisive!",
+    "zh": "人生, 探险 , 某些时候是需要果敢的!"
+  },
+  "AbyssExpeditionMercenary.img/19/itemChange": {
+    "en": "For me? Uh... Th-thanks.",
+    "zh": "我的? 嗯哼…谢,谢谢哦"
+  },
+  "AbyssExpeditionMercenary.img/12/rest2": {
+    "en": "W-wait! What are you eating right now? How do you know that's not poisonous?",
+    "zh": "等,等等! 你在吃什么? 有验证过安全性吗? 啊! 那里,不要瞎碰啊! 空气中万一有毒怎么办!"
+  },
+  "AbyssExpeditionMercenary.img/23/playerLevelup": {
+    "en": "Congratulations! When the Expedition Captain levels up, the whole crew levels up too!",
+    "zh": "恭喜!! 你是最棒的远征队队长! 队长的成长也意味着队员们的成长."
+  },
+  "AbyssExpeditionMercenary.img/5/rest2": {
+    "en": "This tastes like cherry, but... I think it might be poisonous. Blergh.",
+    "zh": "这个吃起来像草莓… 但是好像有毒吧?呜额"
+  },
+  "AbyssExpeditionMercenary.img/16/name": {
+    "en": "Manus",
+    "zh": "马努斯"
+  },
+  "AbyssExpeditionMercenary.img/15/command1": {
+    "en": "Is this the best time to be calling us?",
+    "zh": "现在喊我们来,真的是你能做的最佳选择吗?"
+  },
+  "AbyssExpeditionMercenary.img/20/name": {
+    "en": "Boom",
+    "zh": "波姆"
+  },
+  "AbyssExpeditionMercenary.img/1/levelup0": {
+    "en": "I'm all warmed up?! Why don't we go to the next area?",
+    "zh": "貌似热身完毕了呢!? 去下个地区吧?"
+  },
+  "AbyssExpeditionMercenary.img/14/rest0": {
+    "en": "My life was filled with misfortune! But I've turned my luck around!",
+    "zh": "听了我的坎坷经历，你一定会泪如泉涌的～我能健康地活到今天，多亏了改名和今日运势！"
+  },
+  "AbyssExpeditionMercenary.img/5/command1": {
+    "en": "Ooh? Is that a new ingredient?",
+    "zh": "哦? 新的料理食材?"
+  },
+  "AbyssExpeditionMercenary.img/3/command0": {
+    "en": "Yes, captain!",
+    "zh": "Yes! 老大!"
+  },
+  "AbyssExpeditionMercenary.img/15/levelUp1": {
+    "en": "I'm so strong I scare myself! Hahaha.",
+    "zh": "到底要强到何种地步,我也很怕-啊哈哈"
+  },
+  "AbyssExpeditionMercenary.img/19/command2": {
+    "en": "You're annoying me. I'm gonna take you out!",
+    "zh": "烦我?? 灭了你!"
+  },
+  "AbyssExpeditionMercenary.img/12/levelup0": {
+    "en": "Level up...",
+    "zh": "竟然升级了..."
+  },
+  "AbyssExpeditionMercenary.img/20/levelup1": {
+    "en": "I'm in the mood for a good fight!",
+    "zh": "哈哈哈哈哈！这下有点战斗的乐趣了！"
+  },
+  "AbyssExpeditionMercenary.img/11/itemChange": {
+    "en": "Don't blame the equipment!",
+    "zh": "真男人不会怪装备，但好装备果然很棒啊!"
+  },
+  "AbyssExpeditionMercenary.img/20/buff007": {
+    "en": "Am I going to see heaven?",
+    "zh": "我现在是要去天堂了吗？"
+  },
+  "AbyssExpeditionMercenary.img/23/levelup1": {
+    "en": "I'm getting stronger.",
+    "zh": "在变强."
+  },
+  "AbyssExpeditionMercenary.img/3/itemChange": {
+    "en": "Amazing! I can't believe how good this equipment is!",
+    "zh": "太爆炸了! 我竟然能穿这种装备…!"
+  },
+  "AbyssExpeditionMercenary.img/10/itemChange": {
+    "en": "Thank you.",
+    "zh": "感谢."
+  },
+  "AbyssExpeditionMercenary.img/18/command1": {
+    "en": "Where?",
+    "zh": "在哪里!"
+  },
+  "AbyssExpeditionMercenary.img/4/command0": {
+    "en": "Yes!",
+    "zh": "是!"
+  },
+  "AbyssExpeditionMercenary.img/2/levelup0": {
+    "en": "Now I can explore even further!",
+    "zh": "终于可以去更深的地方探险了!!"
+  },
+  "AbyssExpeditionMercenary.img/4/itemChange": {
+    "en": "Wow! You're giving this to me? For real?",
+    "zh": "呜哇啊! 这个是给我的吗? 真的吗?"
+  },
+  "AbyssExpeditionMercenary.img/8/buff007": {
+    "en": "Thanks, it's good to have allies.",
+    "zh": "谢谢, 果然有同伴是好啊"
+  },
+  "AbyssExpeditionMercenary.img/18/buff006": {
+    "en": "I'm getting lots of help.",
+    "zh": "承蒙照顾啊."
+  },
+  "AbyssExpeditionMercenary.img/7/command2": {
+    "en": "That's a good choice.",
+    "zh": "这是个好的选择."
+  },
+  "AbyssExpeditionMercenary.img/13/command3": {
+    "en": "Give me some love, cuties!",
+    "zh": "给我爱, 小可爱们!"
+  },
+  "AbyssExpeditionMercenary.img/14/skill2": {
+    "en": "Huahhhh!",
+    "zh": "呼啦嚓嚓嚓!"
+  },
+  "AbyssExpeditionMercenary.img/19/skill0": {
+    "en": "Focus on the target!",
+    "zh": "目标已消灭!"
+  },
+  "AbyssExpeditionMercenary.img/12/buff006": {
+    "en": "Do you have anything to raise defense?",
+    "zh": "防御力..有提升防御力的吗?"
+  },
+  "AbyssExpeditionMercenary.img/13/skill0": {
+    "en": "I'm sorry you're stuck with me.",
+    "zh": "竟然遇到我,你们这些可怜虫."
+  },
+  "AbyssExpeditionMercenary.img/25/itemChange": {
+    "en": "This is what I've always wanted! You're really giving it to me?!",
+    "zh": "哦哦! 我一直想要的装备! 这是免费给我的吗!?"
+  },
+  "AbyssExpeditionMercenary.img/22/command0": {
+    "en": "Always stay on your toes during a dangerous Expedition!",
+    "zh": "探险的时候可不要放松警惕啊!"
+  },
+  "AbyssExpeditionMercenary.img/24/skill1": {
+    "en": "Too easy. I need a stronger opponent.",
+    "zh": "太简单了. 都不是对手"
+  },
+  "AbyssExpeditionMercenary.img/2/levelUp0": {
+    "en": "Now I can explore even further!",
+    "zh": "终于可以去更深的地方探险了!!"
+  },
+  "AbyssExpeditionMercenary.img/18/noItem": {
+    "en": "Will you give me a weapon?",
+    "zh": "给我件武器可好?"
+  },
+  "AbyssExpeditionMercenary.img/20/command2": {
+    "en": "I'll blow you away!",
+    "zh": "全飞走吧！"
+  },
+  "AbyssExpeditionMercenary.img/12/rest0": {
+    "en": "Do all adventurers enjoy danger?",
+    "zh": "世界上竟然有这么多冒险家! 这些人是享受危险吗?"
+  },
+  "AbyssExpeditionMercenary.img/13/playerLevelup": {
+    "en": "I'm confident our Expedition will reach the End of the Abyss.",
+    "zh": "果然, 太棒了. 按现在这个进度,我们队估计会是第一个到达最底层的队伍."
+  },
+  "AbyssExpeditionMercenary.img/17/itemChange": {
+    "en": "No way... did you buy it from her?",
+    "zh": "难道… 你从她的手下活着回来了?"
+  },
+  "AbyssExpeditionMercenary.img/5/skill0": {
+    "en": "I'm gonna take these ingredients with me!",
+    "zh": "接招吧, 食材们!"
+  },
+  "AbyssExpeditionMercenary.img/13/levelup1": {
+    "en": "This isn't enough.",
+    "zh": "这种程度一点都不够."
+  },
+  "AbyssExpeditionMercenary.img/24/buff006": {
+    "en": "Never let your guard down!",
+    "zh": "绝对不要轻敌!"
+  },
+  "AbyssExpeditionMercenary.img/25/buff007": {
+    "en": "Wait... Is this that powerful buff I've heard so much about?!",
+    "zh": "难道这是… 只耳闻过的 buff007 !?"
+  },
+  "AbyssExpeditionMercenary.img/14/buff007": {
+    "en": "You gave me a blessing? What a great friend!",
+    "zh": "祝福?给我的? 从现在开始,你就是我的朋友了!"
+  },
+  "AbyssExpeditionMercenary.img/4/skill0": {
+    "en": "Attack!",
+    "zh": "我,我来攻击!"
+  },
+  "AbyssExpeditionMercenary.img/23/noItem": {
+    "en": "How do I fight without a weapon?!",
+    "zh": "怎么?去抡空拳吗!?"
+  },
+  "AbyssExpeditionMercenary.img/5/skill1": {
+    "en": "I'm gonna make a steak out of you!",
+    "zh": "将你们制成牛排!"
+  },
+  "AbyssExpeditionMercenary.img/5/buff008": {
+    "en": "Consistency is key to being a good chef!",
+    "zh": "没有误差,完美平衡的料理师之眼!"
+  },
+  "AbyssExpeditionMercenary.img/19/buff007": {
+    "en": "Very good! You passed the test!",
+    "zh": "好,很好! 非常好! 你合格了!"
+  },
+  "AbyssExpeditionMercenary.img/13/levelUp0": {
+    "en": "...Not even close.",
+    "zh": "… 还远远不够."
+  },
+  "AbyssExpeditionMercenary.img/16/skill1": {
+    "en": "How did my sword taste?",
+    "zh": "我的刀味道如何?"
+  },
+  "AbyssExpeditionMercenary.img/11/buff006": {
+    "en": "Thanks for the buff, friend!",
+    "zh": "给我增益的你，是我永远的朋友！"
+  },
+  "AbyssExpeditionMercenary.img/1/buff008": {
+    "en": "Very reliable!",
+    "zh": "太可靠了！"
+  },
+  "AbyssExpeditionMercenary.img/25/summon": {
+    "en": "Jacob is here!",
+    "zh": "贾克波登场!"
+  },
+  "AbyssExpeditionMercenary.img/10/buff007": {
+    "en": "...This buff dazzles people.",
+    "zh": "…这真是令人着迷的增益啊."
+  },
+  "AbyssExpeditionMercenary.img/6/playerLevelup": {
+    "en": "...I'm happy to see you growing so fast.",
+    "zh": "…让你逐渐壮大, 真是让人愉悦啊."
+  },
+  "AbyssExpeditionMercenary.img/21/command2": {
+    "en": "Let me show you my sword...",
+    "zh": "用我的剑来说就是…"
+  },
+  "AbyssExpeditionMercenary.img/14/command3": {
+    "en": "Luuuuuucky!",
+    "zh": "幸～～运！"
+  },
+  "AbyssExpeditionMercenary.img/13/levelUp1": {
+    "en": "This isn't enough.",
+    "zh": "这种程度一点都不够."
+  },
+  "AbyssExpeditionMercenary.img/23/skill1": {
+    "en": "I'll shoot you right between your eyes!",
+    "zh": "要命中眉心!"
+  },
+  "AbyssExpeditionMercenary.img/18/buff011": {
+    "en": "You're growing so fast.",
+    "zh": "你完成了惊人的成长。"
+  },
+  "AbyssExpeditionMercenary.img/20/rest2": {
+    "en": "Why am I not the Expedition Captain? I'll show these troublemakers who's boss, hahahahaha!",
+    "zh": "为什么不让我当远征队队长？我虽然爱惹事，但很～擅长聚集同伴哦，哈哈哈哈哈！"
+  },
+  "AbyssExpeditionMercenary.img/16/itemChange": {
+    "en": "I can do some damage with just a stick.",
+    "zh": "用那个地上乱滚的木棍就足够了."
+  },
+  "AbyssExpeditionMercenary.img/16/command0": {
+    "en": "I'll protect the weak from danger!",
+    "zh": "小朋友们,不行的时候记得叫我~"
+  },
+  "AbyssExpeditionMercenary.img/13/name": {
+    "en": "Ronnie",
+    "zh": "洛尼"
+  },
+  "AbyssExpeditionMercenary.img/22/buff008": {
+    "en": "Now that's what you call a buff!",
+    "zh": "此乃增益!~"
+  },
+  "AbyssExpeditionMercenary.img/12/skill2": {
+    "en": "We need to get rid of these dangerous things!",
+    "zh": "这,这些,太危险了,全部杀掉!"
+  },
+  "AbyssExpeditionMercenary.img/24/buff007": {
+    "en": "I'm surging with power.",
+    "zh": "充满力量呢."
+  },
+  "AbyssExpeditionMercenary.img/2/playerLevelup": {
+    "en": "Congratulations, #h0#! I'm happy to share this wonderful moment with you!",
+    "zh": "恭喜, #h0#! 在这种绝赞的瞬间能和你在一起,真的太好了!"
+  },
+  "AbyssExpeditionMercenary.img/23/summon": {
+    "en": "I have come!",
+    "zh": "本尊登场!!"
+  },
+  "AbyssExpeditionMercenary.img/24/buff009": {
+    "en": "I've never felt such power. It's awesome!",
+    "zh": "从没见过这种力量。果然不一样。"
+  },
+  "AbyssExpeditionMercenary.img/1/levelup1": {
+    "en": "I want to show off my skills!",
+    "zh": "我..想要展现实力!!"
+  },
+  "AbyssExpeditionMercenary.img/20/command3": {
+    "en": "Well this is interesting!",
+    "zh": "这些朋友真有意思！"
+  },
+  "AbyssExpeditionMercenary.img/21/command1": {
+    "en": "I said get out of my way!",
+    "zh": "不要挡我的路!"
+  },
+  "AbyssExpeditionMercenary.img/22/playerLevelup": {
+    "en": "Woow! Congratulations!",
+    "zh": "哇!! 恭喜啊!!"
+  },
+  "AbyssExpeditionMercenary.img/24/command0": {
+    "en": "A good adventurer never gives up. Remember that!",
+    "zh": "出色的探险家绝对不会轻言放弃,记住了!"
+  },
+  "AbyssExpeditionMercenary.img/20/itemChange": {
+    "en": "Where's the bomb?",
+    "zh": "炸弹呢？"
+  },
+  "AbyssExpeditionMercenary.img/17/rest1": {
+    "en": "Do you have something to confess?",
+    "zh": "有试过… 告白吗?"
+  },
+  "AbyssExpeditionMercenary.img/10/rest0": {
+    "en": "Does free will exist? I think I'd prefer to be happy than free.",
+    "zh": "真正的自由?... 比起自由,我更倾向于调和.即使这狭小阴暗的世界,肯定也会有和谐的存在."
+  },
+  "AbyssExpeditionMercenary.img/11/boss": {
+    "en": "Very suspicious.",
+    "zh": "真是个非常可疑的家伙啊."
+  },
+  "AbyssExpeditionMercenary.img/19/summon": {
+    "en": "If you're not gonna help, stay out of the way.",
+    "zh": "让开. 帮不了忙,就别帮倒忙."
+  },
+  "AbyssExpeditionMercenary.img/16/buff007": {
+    "en": "It's very useful!",
+    "zh": "不错, 好用!"
+  },
+  "AbyssExpeditionMercenary.img/16/command1": {
+    "en": "It was just starting to get fun.",
+    "zh": "哈? 我正打着火热的时候?"
+  }
+}

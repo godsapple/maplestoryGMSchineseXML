@@ -1,0 +1,3846 @@
+{
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ZERO_IN_CASHSHOP": {
+    "en": "\\r(If using a Zero character,\\nitems obtained are based on the selected gender in character preview.)",
+    "zh": "\\r（神之子按照角色预览中选择的性别为准使用）"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_ALREADY_REG5": {
+    "en": "#c이미 등록한 PC명과 기기# 입니다.",
+    "zh": "#c已登记过该PC名和设备#。"
+  },
+  "StringTable.img/SID_HOME_THEME_EXTRACT_ITEM_TOOLTIP_TOP": {
+    "en": "#cExtractable Home Theme",
+    "zh": "#c可提取的我的小屋主题"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_ALREADY_TARGET_MAP": {
+    "en": "This is your current location.",
+    "zh": "此为目前所在的地区。"
+  },
+  "StringTable.img/SID_QUICKMOVE_ERR_ONLY_TOWN": {
+    "en": "You cannot use Quick Move from this location.",
+    "zh": "在当前位置无法使用快速移动。"
+  },
+  "StringTable.img/SID_PLATINUMAPPLE_UI_TEXT_SPECIAL": {
+    "en": "#fc0xfffebefd#Platinum Apple#fc0xffffffff#, the fruit of the gods, glimmers with power.",
+    "zh": "神之果实，#fc0xfffebefd#白金苹果#fc0xffffffff#发挥\\n神秘力量"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_UNION_COIN": {
+    "en": "Claim Legion Coins",
+    "zh": "领取联盟币"
+  },
+  "StringTable.img/SID_UI_FRIEND_LAST_LOGOUT_HOUR": {
+    "en": "Last login: %d hour(s) ago",
+    "zh": "最后登录：%d小时前"
+  },
+  "StringTable.img/SID_GRAND_COLLECTION_UI_TEXT_NORMAL": {
+    "en": "You can obtain a special item\\nfrom the #fc0xfffff660#Grand Collection#fc0xffffffff#.",
+    "zh": "可在#fc0xfffff660#盛大收藏#fc0xffffffff#中\\n获得特殊商品。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_5": {
+    "en": "This item cannot be returned.\\nItems purchased as a gift or with Maple Points cannot be traded.",
+    "zh": "购买后无法取消。\\n无法交换赠送的道具或用抵用券购买的道具。"
+  },
+  "StringTable.img/SID_MONSTER_LIFE_DELETE_OBJECT_ERROR_MAXPOINT": {
+    "en": "You have Waru left to harvest, so you cannot relocate the building at this time.",
+    "zh": "还有可收获的屋币，无法重新配置建筑。"
+  },
+  "StringTable.img/SID_HUB_BOSS_POPULARITY": {
+    "en": "Cannot be used here.",
+    "zh": "在该地点无法使用。"
+  },
+  "StringTable.img/SID_UI_FRIEND_MAX_RECEIVE_REQUEST_OTHER": {
+    "en": "The user's friend request list is full.",
+    "zh": "对方的收到好友申请目录已满。"
+  },
+  "StringTable.img/SID_UNIONROID_EQUIP_BLOCK": {
+    "en": "Tradable items cannot be equipped to Legionroids whose appearance cannot be changed.",
+    "zh": "不能变更外形的联盟机器人无法装备可交换道具。"
+  },
+  "StringTable.img/SID_MINIMAP_FAIL_TRANSFER_TOWN": {
+    "en": "You can't do that right now.",
+    "zh": "目前无法进行。"
+  },
+  "StringTable.img/SID_INVENTORY_SEARCH_NOINPUT_ALERT": {
+    "en": "Enter your search.",
+    "zh": "请输入搜索词。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_DESC_GRADEUP_PROB": {
+    "en": "Rank Increase Chance: %s",
+    "zh": "升级率：%#s"
+  },
+  "StringTable.img/SID_LOGIN_TOOLTIP_LEVEL": {
+    "en": "level",
+    "zh": "等级"
+  },
+  "StringTable.img/SID_TOOLTIP_IMPOSSIBLE_JOB_FORMAT": {
+    "en": "(Excludes %s)",
+    "zh": "（%s无法穿戴）"
+  },
+  "StringTable.img/SID_HOME_ZERO_BLOCK": {
+    "en": "Zero characters must complete Story Quest Act 2 to enter a Maple Home.",
+    "zh": "未完成剧情第2章的神之子角色无法进入冒险岛小屋。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_UNKNWON2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_SECURITY_NOW_RED_PC": {
+    "en": "Warning! Red PC detected! Trade has been restricted!",
+    "zh": "危险！红色PC上线！禁止交易！"
+  },
+  "StringTable.img/SID_TRUNK_AUTOMOVE_FAIL_ALERT_1": {
+    "en": "There are no items that can be automatically\\nstored in your Storage Room.",
+    "zh": "没有可自动保管到仓库中的道具。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_MONSTER_COLLECTION": {
+    "en": "Monster Collection Exploration Complete!",
+    "zh": "完成怪物收藏探险"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_COOLTIME": {
+    "en": "The teleport is still on cooldown.",
+    "zh": "仍处于冷却期间，无法进行。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_UI_COOLTIME": {
+    "en": "Character presets are unavailable right now. \\r\\nPlease try again later.",
+    "zh": "当前无法使用角色预设。\\r\\n请稍后再试。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EXTRACT_FAIL": {
+    "en": "Please enter the text correctly to extract\\nthe Arcane Energy.",
+    "zh": "如果输入不准确，\\n则无法提取结界能量。"
+  },
+  "StringTable.img/SID_MANNEQUIN_DELETE_INPUT_FAILED": {
+    "en": "Because you didn't enter the correct input,\\nthe removal from the mannequin was canceled.",
+    "zh": "输入内容不正确\\n已取消删除模特！"
+  },
+  "StringTable.img/SID_DICE_BUFF_4": {
+    "en": "Critical Rate: +%d%%",
+    "zh": "暴击率提高%d%%"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_STAT_INNOCENT_NORMAL_DESC": {
+    "en": "Star Force Scroll Enhancement Reset",
+    "zh": "星之力、卷轴强化初始化"
+  },
+  "StringTable.img/SID_MANNEQUIN_EXCHANGE_DRESSUP_BEFOR": {
+    "en": "#b#e[Dress-Up Mode]#n\\n%s#r%s#k",
+    "zh": "#b#e[装扮模式]#n\\n%s#r%s#k"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_MAIL_ACCOUNT_CABINET": {
+    "en": "A Maple Storage message has arrived!",
+    "zh": "收到冒险岛保管箱消息"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_CONFIRM": {
+    "en": "Would you like to spend #fc0xffe4ff00#%s Maple Points#fc0xffffffff#\\n to purchase the #fc0xffe4ff00#Premium Hyper Teleport Rock (%d days)#fc0xffffffff#?",
+    "zh": "要使用#fc0xffe4ff00#%s抵用券#fc0xffffffff#，\\n购买#fc0xffe4ff00#专属世界地图传送（%d天）#fc0xffffffff#\\n吗？"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_UPDATE_SUCCESS2": {
+    "en": "변경된 정보가 저장됩니다.",
+    "zh": "保存变更后的信息。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK2": {
+    "en": "Upon resetting the #fcFFE4FF00#Potential#fcFFFFFFFF#, Mesos will be consumed and the item's rank may\\nremain the same or increase.\\n\\nDo you really want to reset the #fcFFE4FF00#Potential#fcFFFFFFFF#\\nof the %s?",
+    "zh": "重新设置#fcFFE4FF00#潜能#fcFFFFFFFF#时，级别可能维持\\n或提升，并将消耗金币。\\n\\n真的要重新设置%s道具的\\n#fcFFE4FF00#潜能#fcFFFFFFFF#吗？"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_TOOLTIP_INSIGNIA_EMPTY": {
+    "en": "No active Champion Insignias.",
+    "zh": "尚未适用冠军徽章。"
+  },
+  "StringTable.img/SID_JUDGEMENT_BUFF_1": {
+    "en": "Critical Rate: +%d%%",
+    "zh": "暴击率提高%d%%"
+  },
+  "StringTable.img/SID_SKILLSEQUENCE_LAYOUT_CLOSE": {
+    "en": "Close without saving changes?",
+    "zh": "是否放弃正在更改的布局？"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_CONFIRM_EXPIRE": {
+    "en": "Can be used until %d/%d/%d.",
+    "zh": "%d年%d月%d日截止前可使用。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_CASHSHOP_PACKAGE": {
+    "en": "Tradable once before it is used if purchased with NX (Bonus items excluded)",
+    "zh": "用冒险券购买后，使用前可与他人交换1次（奖励道具除外）"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_APPLY": {
+    "en": "키세팅 %d번 프리셋에\\n현재 설정한 키세팅을 적용하시겠습니까?",
+    "zh": "是否在按键设置%d号预设中\\n应用当前设置速度按键设置？"
+  },
+  "StringTable.img/SID_NOTICE_REMOTE_PLAY_FIRST_CONNECT": {
+    "en": "If you defeat %d enemies during remote play, you will no longer be able to\\nobtain any more EXP or items while hunting that day.",
+    "zh": "在远程游戏环境中消灭了%d只怪物的情况下，\\n野外狩猎时无法再获得经验值、道具。"
+  },
+  "StringTable.img/SID_UI_SKILLRING_NOTSKILLRING": {
+    "en": "Only special skill rings can be assigned.",
+    "zh": "只能添加特殊技能戒指。"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ASK_PURCHASE": {
+    "en": "Successfully purchased %s.\\rWould you like to #fcFFE4FF00#use it#fcFFFFFFFF# now?",
+    "zh": "成功购买%s。\\r是否现在立即#fcFFE4FF00#使用？#fcFFFFFFFF#"
+  },
+  "StringTable.img/SID_EMOTICON_CMD_ERROR_SLASH": {
+    "en": "The '/' character cannot be utilized.",
+    "zh": "无法包含/'。"
+  },
+  "StringTable.img/SID_MOVE_BOSSWAITINGFIELD_ERR_CANNOTMIGRATE": {
+    "en": "You cannot move in your current state.\\nPlease close any other windows,\\nsuch as NPC Shops, Delivery Packages,\\nor Storage Rooms.",
+    "zh": "当前处于无法移动状态。\\n请在安全模式、NPC商店、快递、仓库等\\n关闭此类UI后重试。"
+  },
+  "StringTable.img/SID_NOT_USABLE_QUICK_MENU_CONTENTS_GUIDE": {
+    "en": "Available upon reaching Lv. 30.",
+    "zh": "达成30级后可使用。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_NOT_REGISTER1": {
+    "en": "OTP에 가입하지 않아 #c가입 페이지로 연결#됩니다.",
+    "zh": "未注册OTP，将#c连接到注册页面#。"
+  },
+  "StringTable.img/SID_UNIONROID_BEAUTY_BLOCK": {
+    "en": "Cannot be used by a Legionroid.",
+    "zh": "联盟机器人无法使用。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SKILL_SAME_EFFECT": {
+    "en": "You've already selected another #cskill of with the same effect#.",
+    "zh": "已选择#c同一效果的其他技能#。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EXTRACT_HIGH": {
+    "en": "You're trying to extract energy from an Arcane Core\\nwith a #fcFFE4FF00#higher rarity#k\\nthan your equipped the Arcane Core.\r\n\r\n\\n\\nIf you want to extract energy from the core,\\nplease enter #fcFFE4FF00#Extract#k in the input window.",
+    "zh": "试图提取\\n比当前装备的结界之核\\n#fcFFE4FF00#稀有度高#k的结界之核。\r\n\r\n\\n\\n如果真的要提取，\\n请在下方输入框中输入“#fcFFE4FF00#提取#k”。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_COOLTIME": {
+    "en": "You can't change the guild name because it has been changed within the past week.",
+    "zh": "上次更改家族名尚不满一周，当前无法更改。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_BLOCK": {
+    "en": "You can't change the current guild name.",
+    "zh": "当前无法更改家族名。"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_FIELD": {
+    "en": "Chat emoticons can't be used in this map.",
+    "zh": "该地图无法使用聊天表情。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_NO_GUILD": {
+    "en": "You can't use this as #cyou haven't joined a guild#.",
+    "zh": "#c未加入家族#，无法使用。"
+  },
+  "StringTable.img/SID_HOME_RESETALL_TILE": {
+    "en": "Your home's platforms have been reset.",
+    "zh": "设置的所有踏板已初始化。"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_PROGRESS_TELEPORT": {
+    "en": "You cannot start this quest from the current map.\\nPlease try again from another map.",
+    "zh": "无法在当前地图开始。\\n请到其他地图尝试。"
+  },
+  "StringTable.img/SID_CONTENTSGUIDE_MOVABLE_FAIL_COOL": {
+    "en": "<Maple Guide> You must wait %s after each use\\nbefore Fast Traveling again.\\n(Remaining Time: %s)",
+    "zh": "距离下次使用<向导>移动前的冷却时间为%s。\\n（剩余时间：%s）"
+  },
+  "StringTable.img/SID_BOSSENTER_MISSION_WARNING": {
+    "en": "#c%s# didn't accept the #c[Genesis Weapon] After the Destined Battle# quest. \\nYou #cwill not be able to progress in the Genesis Weapon Awakening Mission# if you defeat the Black Mage without accepting the quest.",
+    "zh": "#c%s#未接受#c[创世武器]命运决战之后#任务。\\n由于未接受该任务，消灭黑魔法师后将无法执行#c创世武器解放任务#。"
+  },
+  "StringTable.img/SID_LOGINTHEME_REGISTER_SUCCESS": {
+    "en": "The character select theme has been added.",
+    "zh": "已添加角色选择窗主题。"
+  },
+  "StringTable.img/SID_ADRENALINE_SURGE_FAIL": {
+    "en": "Adrenaline Surge cannot be used while Adrenaline Rush is active.",
+    "zh": "在激素狂飙状态下无法使用极度兴奋。"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_COMPLETE": {
+    "en": "The entry on %s has been added to the World Archive.",
+    "zh": "%s的调查记录已添加至世界存档。"
+  },
+  "StringTable.img/SID_TOOLTIP_AUTHENTIC_CONDITION": {
+    "en": "Available for Lv. 260+ characters that have completed the\\n[Cernium] A Divine Power quest.",
+    "zh": "达成260级获得完成“[塞尔提乌] 又一种力量，原初之力”\\n任务后可使用。"
+  },
+  "StringTable.img/SID_EMOTICON_CMD_DUPLICATE": {
+    "en": "That key is registered for use for the %s chat emoticon.",
+    "zh": "%s 在聊天表情中使用的命令语。"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_FRIEND_GROUP": {
+    "en": "Chat emoticons cannot be used in group chat.",
+    "zh": "无法对群组使用聊天表情。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_TOOLTIP_SLOT_BLOCKED": {
+    "en": "Unlock Condition: All Champions in slots 1-%d are rank %s or higher",
+    "zh": "解锁条件：1～%d栏的冠军均在%s级别以上"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_MAIL_PARCEL": {
+    "en": "A Delivery Package has arrived!",
+    "zh": "收到快递"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_ALREADY_REG3": {
+    "en": "#c이미 등록한 기기# 입니다.",
+    "zh": "#c已登记过该设备#。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIALCANNOT_ANOTHER_WORKING": {
+    "en": "You cannot enhance items while in the middle of a task.",
+    "zh": "进行其他作业期间无法进行道具强化。"
+  },
+  "StringTable.img/SID_MSG_PARTY_ALREADY_JOIN": {
+    "en": "Already in this party.",
+    "zh": "已加入该队伍。"
+  },
+  "StringTable.img/SID_ACCOUNT_FRIEND_TRANSFORM": {
+    "en": "This is a request to switch friend status to \"Account Friend.\"",
+    "zh": "账号好友转换请求"
+  },
+  "StringTable.img/SID_EPICDUNGEON_BONUS_REWARD_COMPLETE": {
+    "en": "You already claimed the max bonus rewards this week.\\r\\nCharacter: %s (%s)",
+    "zh": "已领取本周可获得的所有奖励\\r\\n领取角色：%s(%s)"
+  },
+  "StringTable.img/SID_ENCHANT_MVP_USE3_BENEFIT_NO_LONGER_PROPER_TIER": {
+    "en": "Players ranked MVP Gold or higher\\ncan reset 3 additional times.",
+    "zh": "达到MVP黄金以上时\\n才可使用3次重新设置功能。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_BLOCKEDBYSERVERVALUE": {
+    "en": "You cannot access Azmoth Chasm at this time. Please try again later.",
+    "zh": "现在无法使用阿兹摩斯峡谷。请稍后重试。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_USER_DEAD": {
+    "en": "Cannot teleport while dead.",
+    "zh": "死亡状态下无法执行。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_FORCE_ENABLE_2": {
+    "en": "#c넥슨 OTP 가입#을 진행해 주세요.",
+    "zh": "请#c注册OTP#。"
+  },
+  "StringTable.img/SID_BOSSENTER_ENTER_YESNO_MISSION_WARNING": {
+    "en": "#fcFFF9BA05#%s#fcFFFFFFFF# \\ndidn't accept the #fcFFF9BA05#[Genesis Weapon] After the Destined Battle quest. \\n\\nAre you sure you want to enter?",
+    "zh": "#fcFFF9BA05#%s#fcFFFFFFFF#未接受\\n#fcFFF9BA05#[创世武器]命运决战之后\\n#fcFFFFFFFF#任务。\\n\\n确定要进入吗？"
+  },
+  "StringTable.img/SID_GAMEMSG_ONECARD_EXIT_PARTY": {
+    "en": "Forfeiting will be considered a loss.\\nAre you sure you want to continue?",
+    "zh": "放弃游戏时将按失败处理。\\n确定要退出吗？"
+  },
+  "StringTable.img/SID_UI_FRIEND_REJECT_ALL_CONFIRM": {
+    "en": "Are you sure you want to decline all incoming friend requests?",
+    "zh": "是否拒绝当前收到的所有好友邀请？"
+  },
+  "StringTable.img/SID_BEAUTY_CASH_SHOP_COLOR_LENS": {
+    "en": "You can change the eye color to any of the following:",
+    "zh": "可以变更为以下眼睛颜色之一。"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_NOTICE_TEXT_NORMAL2": {
+    "en": "(Standard Entry)",
+    "zh": "的调查记录"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_MSG_MISMATCH2": {
+    "en": "#c갱신된 일회용 비밀번호#를 넥슨플레이에 재입력해 주세요.",
+    "zh": "请重新输入#c更新后的一次性密码#。"
+  },
+  "StringTable.img/SID_JOBFREECHANGE_FAIL_HEXARESET": {
+    "en": "Cannot proceed with Open Advancement while holding\\nSol Erda or Sol Erda Fragments obtained from HEXA Matrix Reset Scrolls.\\n\\nPlease try again once you don't own those items.",
+    "zh": "在持有使用HEXA矩阵重置卷轴获得的\\n索尔艾尔达或索尔艾尔达碎片的状态下，\\n无法进行自由转职。\\n\\n请在未持有该道具的状态下重试。"
+  },
+  "StringTable.img/SID_EPICDUNGEON_COMMON_MITRA_MORPH_SETMORPH": {
+    "en": "Use to change into Mitra.",
+    "zh": "使用后变身为密特拉。"
+  },
+  "StringTable.img/SID_TOOLTIP_EQUIP_COMMON": {
+    "en": "Shared",
+    "zh": "通用"
+  },
+  "StringTable.img/SID_TOOLTIP_PET_SKILL": {
+    "en": "%d Skills Owned (Right-click to Check)",
+    "zh": "拥有%d个技能（单击鼠标右键即可确认）"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_PURCHASE_REQUEST_PRICE": {
+    "en": "Requested Price",
+    "zh": "申请购买价格"
+  },
+  "StringTable.img/SID_MSG_NOTIFY_INCORRECT_SPW2": {
+    "en": "안전한 게임 이용을 위해 OTP 설정 및 비밀번호 변경을 권장합니다.",
+    "zh": "为保证游戏使用安全，建议设置OTP并变更密码。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_MSG_CANNOT_USE": {
+    "en": "You are already receiving the same buff effect from a Practice-Mode-exclusive buff or you currently can't use this skill/item.",
+    "zh": "已通过练习模式专用增益功能应用同一增益效果，或当前无法使用该技能或道具。"
+  },
+  "StringTable.img/SID_LINKED_SKILL_LINK_COST_CHECK": {
+    "en": "Would you like to spend %s Mesos and\\nactivate this Link Skill?\\n(Today's transfer count: %d)",
+    "zh": "是否消耗%s金币\\n接受技能？\\n（今日累积传授次数：%d次）"
+  },
+  "StringTable.img/SID_STAT_DETAIL_TYPE_EXTRA_REMOTE_PLAY_PENALTY": {
+    "en": "%s %d%% reduction effect applied due to daily remote play restrictions.\\r\\n",
+    "zh": "因每日远程游戏限制，应用%s减少%d%%的效果。\\r\\n"
+  },
+  "StringTable.img/SID_BOSSENTER_FAILTYPE_CLEARCOUNTCHECK": {
+    "en": "This boss has already been defeated.",
+    "zh": "已消灭该BOSS。"
+  },
+  "StringTable.img/SID_HOME_ENTER_PHOTOMODE_ERROR": {
+    "en": "Can be used after exiting home management mode.",
+    "zh": "关闭冒险岛小屋管理模式后可使用。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_FIELDSETFAIL": {
+    "en": "Azmoth Chasm seems full right now.\\nI should try again later.",
+    "zh": "目前阿兹摩斯峡谷有些拥挤。\\n请稍后重试。"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_NOTENOUGHSOLERDA": {
+    "en": "You don't have enough Sol Erda.",
+    "zh": "索尔艾尔达不足。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_UNREGISTER_ALERT_NOTCURRENTCHAR": {
+    "en": "Must be unlocked with the Champion that meets the unlock conditions.",
+    "zh": "只在使用要解除冠军状态的角色登录时，才能解除状态。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_NOTHEART": {
+    "en": "This item can't be added.",
+    "zh": "无法添加该道具。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_EQUIP": {
+    "en": "Equip",
+    "zh": "装备"
+  },
+  "StringTable.img/SID_BOSSREWARD_GETALL_FAIL_ALERT": {
+    "en": "Your inventory is full.",
+    "zh": "道具栏中没有空位，无法移动。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_SECURITY_EXIST_OLD_RED_YELLOW_PC": {
+    "en": "Unused PC Notice",
+    "zh": "未使用的PC通知"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_CDPERM": {
+    "en": "Critical Damage",
+    "zh": "暴击伤害"
+  },
+  "StringTable.img/SID_SHOP_SLOT_COUNT": {
+    "en": "You have #%d slots right now#. You can expand #cup to %d#.",
+    "zh": "#目前拥有%d个栏位#。最多可扩展到#c%d个#。"
+  },
+  "StringTable.img/SID_HOME_ENTER_ERROR": {
+    "en": "You cannot enter a Maple Home from the current map. Move to a different map and try again.",
+    "zh": "无法从当前地图进入冒险岛小屋。请移动到其他地图后再试。"
+  },
+  "StringTable.img/SID_GAMEMSG_POTIONCOUNT_NOTENOUGH": {
+    "en": "This item can no longer be used.",
+    "zh": "无法再使用道具。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHTYPE_ERROR1": {
+    "en": "넥슨 OTP 인증을 사용할 수 없습니다.",
+    "zh": "无法使用OTP认证。"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_ALLIANCE": {
+    "en": "Nickname: This is the Alliance Chat font color.",
+    "zh": "昵称：同盟对话的字体颜色。"
+  },
+  "StringTable.img/SID_FARM_SEND_PACKET_ERROR": {
+    "en": "Please try again later.",
+    "zh": "请稍后再试。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIALCANNOT_ANOTHER_WORKING\t": {
+    "en": "You cannot enhance items while in the middle of a task.",
+    "zh": "进行其它作业期间无法进行道具强化。"
+  },
+  "StringTable.img/SID_JUDGEMENT_BUFF_4": {
+    "en": "Defense: +%d%%",
+    "zh": "防御力提高%d%%"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_TOOLTIP_INSIGNIA_DISABLED": {
+    "en": "Unlock Condition: The Champion in slot %d is rank %s or higher",
+    "zh": "解锁条件：第%d栏的冠军在%s排位以上"
+  },
+  "StringTable.img/SID_SKIN_PRISM_HSV_FORMAT": {
+    "en": "(Color Scheme: %s, Hue: %d, Saturation: %d, Brightness: %d)",
+    "zh": "（色系：%s、色调：%d、饱和度：%d、亮度：:%d）"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_3_1": {
+    "en": "Titles",
+    "zh": "称号"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_ALLIANCE": {
+    "en": "Chat emoticons cannot be used in alliance chat.",
+    "zh": "无法在联盟中使用聊天表情。"
+  },
+  "StringTable.img/SID_CMD_EMOTICON_2": {
+    "en": "/emoticon",
+    "zh": "/表情"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_SAME": {
+    "en": "This preset is the same as the one already equipped.",
+    "zh": "与当前应用的预设相同。"
+  },
+  "StringTable.img/SID_JUDGEMENT_BUFF_5": {
+    "en": "Restores up to %d%% HP upon attack",
+    "zh": "攻击时，恢复最大血量的%d%%"
+  },
+  "StringTable.img/SID_DICE_BUFF_5": {
+    "en": "Damage: +%d%%",
+    "zh": "伤害提高%d%%"
+  },
+  "StringTable.img/SID_MQTYPE_SKIN": {
+    "en": "Skin",
+    "zh": "皮肤"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_QUEST_INCOMPLETE": {
+    "en": "The World Archive is available after completing the '[Grand Athenaeum] All the World's a Page 3' quest.",
+    "zh": "完成“[次元图书馆]世界存档项目3”任务后可使用世界存档。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_MONEY": {
+    "en": "Insufficient funds to change presets.",
+    "zh": "预设变更内容不足，无法变更预设。"
+  },
+  "StringTable.img/SID_NOT_USABLE_QUICK_MENU_VMAXTRIX": {
+    "en": "Available after completing the 5th Job Advancement.",
+    "zh": "达成5次转职后可使用。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_MILEAGE": {
+    "en": "Items purchased at the Maple Rewards Shop cannot be refunded, rebated, exchanged for Cash Items, or gifted.",
+    "zh": "在积分商店购买的商品无法取消订购、返现、交换现金道具和赠送礼物。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_FAIRYPENDANT": {
+    "en": "Pendant of the Spirit's cumulative equipped hours will be reset.",
+    "zh": "精灵吊坠累积佩戴时间初始化。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_11": {
+    "en": "These items cannot be returned or traded.",
+    "zh": "购买后无法取消。\\n购买的道具无法用于交换。"
+  },
+  "StringTable.img/SID_UI_FRIEND_MAX_SEND_REQUEST_ME": {
+    "en": "You can only send up to %d friend requests.",
+    "zh": "最多只能发送%d个好友申请。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_STAT_INNOCENT_ARC_DESC": {
+    "en": "Scroll Enhancement Reset",
+    "zh": "卷轴强化初始化"
+  },
+  "StringTable.img/SID_BOSS_RECORD_CLEAR_DAY": {
+    "en": "Daily Clear Count",
+    "zh": "每日通关次数"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_4_7": {
+    "en": "Production",
+    "zh": "制作"
+  },
+  "StringTable.img/SID_GAMEMSG_MIGRATEFAIL_SHOP_BY_ITEM_COUNT": {
+    "en": "If you have more than %s items in your Cash Inventory,\\nyou can only enter the Cash Shop once every %d sec.\\n(Time Remaining: %2d sec.)",
+    "zh": "如果在商城保管箱中保管的道具达到%s个以上，\\n可每隔%d秒进入商城一次。\\n（剩余时间：%2d秒）"
+  },
+  "StringTable.img/SID_TOOLTIP_RECIPE_REQLEVEL": {
+    "en": "Required Level:",
+    "zh": "要求等级："
+  },
+  "StringTable.img/SID_CASH_SHOP_PAYBACK_UNAVAILABLE_MAPLE_POINT_MAX": {
+    "en": "The rebate cannot precede, as the amount of Maple Points owned\\nwould exceed 100 million.",
+    "zh": "返现后，抵用券持有量超过1亿\\n因此无法返现。"
+  },
+  "StringTable.img/SID_CHAT_BUTTON_SETTING": {
+    "en": "Chat Box Settings",
+    "zh": "聊天窗口设置"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_LIVEVALUE_BLOCK_ALERT": {
+    "en": "This feature is not available right now.",
+    "zh": "当前无法使用该功能。"
+  },
+  "StringTable.img/SID_GAMEMSG_COLORING_WEAPON_EFFECT_PRISM_ALREADY_USE": {
+    "en": "The item has been dyed by a\\r\\nWeapon Effect Prism.\\r\\nDo you want to keep the effect dye?\\r\\n(If you select No,\\r\\nthe effect will be re-dyed.)",
+    "zh": "通过武器特效棱镜\\r\\n进行特效换色的道具。\\r\\n是否维持换色的特效？\\r\\n（选择否\\r\\n则对特效重新换色）"
+  },
+  "StringTable.img/SID_MAKING_SKILL_ERR_REDACCOUNT": {
+    "en": "This function can't be used with a #eRed Account#n.",
+    "zh": "#e红色账号#n状态下无法使用该功能。"
+  },
+  "StringTable.img/SID_EMOTICON_CMD_ERROR_CURSE": {
+    "en": "Swear words cannot be utilized.",
+    "zh": "不能含有脏话。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_OTHER_WORK": {
+    "en": "Character presets are unavailable in the middle of a task.",
+    "zh": "处理其他任务时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_MQTYPE_FACE": {
+    "en": "Face",
+    "zh": "整形"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_CONTENT_GUILDBOARD_NOTICE_ALRAM": {
+    "en": "A Guild Notice has arrived!",
+    "zh": "收到家族通知"
+  },
+  "StringTable.img/SID_HOME_INVITE_TUTO_BLOCK": {
+    "en": "You can invite guests to your home after completing the Maple Home tutorial.",
+    "zh": "完成冒险岛小屋的所有教程后可邀请。"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_CONFIRM_CANT_REFUNDABLE": {
+    "en": "Refund unavailable after purchase",
+    "zh": "购买后无法取消购买"
+  },
+  "StringTable.img/SID_BAG_EMPTY_ALL_ALERT": {
+    "en": "Would you like to move all the items in this bag to your Inventory?",
+    "zh": "确定要将该背包中的道具全部移动到道具栏吗？"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_CANT_SELECT_TARGET": {
+    "en": "Only decoration face accessories can be selected, while expression face accessories, face accessories that replace the character's face, transparent face accessories, and items that can't have Prisms used on them cannot.",
+    "zh": "只能选择装饰脸饰，无法选择表情脸饰、代替角色脸型的脸饰、透明脸饰、无法使用棱镜的道具。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SAME_TYPE_POTION": {
+    "en": "You've already selected that #ctype of Boost Potion#.",
+    "zh": "已选择#c同一种类的秘药道具#。"
+  },
+  "StringTable.img/SID_ENCHANT_SOULWEAPON_NOSOULSTAT": {
+    "en": "No Equipped Soul",
+    "zh": "没有装备灵魂结晶"
+  },
+  "StringTable.img/SID_MANNEQUIN_SAVE_QUESTION_EX_KEY": {
+    "en": "Change",
+    "zh": "变更"
+  },
+  "StringTable.img/SID_BOSS_RECORD_ENTER_WEEK": {
+    "en": "Weekly Challenge Count",
+    "zh": "单日挑战次数"
+  },
+  "StringTable.img/SID_WORLDMAP_DOUBLECLICK_CURRENT_MAP": {
+    "en": "The area you are currently in.",
+    "zh": "此为当前所处地区。"
+  },
+  "StringTable.img/SID_SKILL_TAB_TOOLTIP_0": {
+    "en": "Can be used once you reach #cLv. %d# and complete \\n#cthe job advancement quests#.",
+    "zh": "必需达成#c%d级#，\\n完成#c转职任务#才能使用。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_DISCONNETCED": {
+    "en": "Square must be adjacent.",
+    "zh": "请通过点击将所有格子连接起来。"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_BLOCKEDBYLIVEVALUE": {
+    "en": "This feature is not available right now.",
+    "zh": "当前无法使用该功能。"
+  },
+  "StringTable.img/SID_MONSTERJOB_TIMEGIFT_MAX_DIABLE_TOOLTIP": {
+    "en": "Cannot expand the %s UI.",
+    "zh": "无法扩展%s界面。"
+  },
+  "StringTable.img/SID_HOME_SEARCH_MYID": {
+    "en": "You cannot invite yourself or visit your own home.",
+    "zh": "无法邀请自己访问。"
+  },
+  "StringTable.img/SID_GAMEMSG_ONECARD_TIMEOUTMAX_PARTY": {
+    "en": "You played less than 5 times before the time limits, so this match will be counted as loss.",
+    "zh": "规定时间内出牌次数未超过5次，已按失败处理。"
+  },
+  "StringTable.img/SID_TOOLTIP_PET_LIMITEDLIFE": {
+    "en": "Cannot use the Water of Life",
+    "zh": "无法使用生命水"
+  },
+  "StringTable.img/SID_SYNCROID_EQUIP_BLOCK": {
+    "en": "You cannot equip tradable items on Syncroids whose appearance cannot be changed.",
+    "zh": "不能变更外形的同频机器人无法装备可交换道具。"
+  },
+  "StringTable.img/SID_HOME_CHANGE_NOSAVE_THEME": {
+    "en": "Change theme and building structure?\\nAny guests visiting while your home changes\\nwill be moved to the park outside.",
+    "zh": "是否要变更主题和建筑构造？\\n变更事项生效后，\\n正在访问的所有客人将被移动至屋前的公园"
+  },
+  "StringTable.img/SID_EMOTICON_LINK_CHATMSG_NOTICE": {
+    "en": "Select an emoticon to link to the Chat window.",
+    "zh": "请选择要与聊天窗链接的表情。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_0": {
+    "en": "-0-  Your purchase will be available in your Cash Inventory immediately.\\nItems that aren't moved to your character inventory\\nmay be returned for a refund within 7 days of purchase.\\nItems purchased as a gift or with Maple Points cannot be traded.",
+    "zh": "-0-· 购买后可立刻在商城保管箱查看该道具。\\n · 送礼物的道具以及抵用券购买的道具是不能交易的。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_UNKNOWN": {
+    "en": "An unknown error occurred.",
+    "zh": "发生未知错误。"
+  },
+  "StringTable.img/SID_ASCENT_SKILL_DESC": {
+    "en": "Ascent skills can be used without a cooldown a set number of times during boss battles. However, they can only be used when a boss enemy with the highest max HP is present.\\nHitting an enemy with an Ascent skill will not activate additional attacks or combat effects.\\nAscent skills target bosses with the highest max HP first, and are unaffected by attack ignore and attack reflection effects.\\nThe Ignore Defense and Boss Damage Increase effects from the Lv. 10, Lv. 20, and Lv. 30 Ascent skills are added to increases from basic effects.\\n\\nThe damage of Ascent skills is unaffected by stat changes from the following sources:\\n- Equipment: Hat\\n- Equipment: Ring\\n- Conditional passive skill effects\\n- Effects from active skills\\n- Enemy attributes\\n- Enemy attack patterns and debuffs\\n- Usable and Cash items with less than 30 min. duration",
+    "zh": "飞升技能是在首领战斗中无冷却时间且存在指定次数的技能，只能在有最大血量最高的首领怪物时使用。\\n直接攻击命中时不会发动额外的攻击和效果。\\n飞升技能优先攻击最大血量最高的首领怪物，即使是对攻击反射、无视攻击状态的敌人也能造成伤害。\\n晋升技能的10级、20级、30级的无视怪物防御率、攻击首领怪物时的伤害提高效果和基础效果合并应用。\\n\\n因以下效果导致的能力值变动不会对飞升技能的伤害造成影响。\\n- 装备：帽子\\n- 装备：戒指\\n- 有条件发动的被动技能效果\\n- 主动技能使用效果\\n- 怪物的属性\\n- 怪物的模式、减益\\n- 持续时间少于30分钟的消耗、现金道具"
+  },
+  "StringTable.img/SID_CERNIUM_DEFENSE_BOMB_IS_EMPTY": {
+    "en": "You've used all the bombs.",
+    "zh": "炮弹已全部耗尽。"
+  },
+  "StringTable.img/SID_UI_FRIEND_LAST_LOGOUT": {
+    "en": "Last login: %s",
+    "zh": "最后登录：%s"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_NOTENOUGHMESO": {
+    "en": "You don't have enough Mesos.",
+    "zh": "金币不足。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ANGELIC_NORMAL": {
+    "en": "Normal Mode",
+    "zh": "普通模式"
+  },
+  "StringTable.img/SID_HIDDEN_CATCH_KICK_ALERT": {
+    "en": "You received a warning for not spotting the differences in one minute. The next warning will result in an automatic exit.",
+    "zh": "未在1分钟内找到出错的图片，予以警告。下次再被警告时将自动退出。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_MEMO": {
+    "en": "Enter notes regarding the blacklist for\\npersonal reference.",
+    "zh": "输入会记忆特征的便签。"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_NOTREADYTOCOMPLETE": {
+    "en": "The mission completion requirements haven't been met.",
+    "zh": "未满足任务完成条件。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_ADDITIONAL_POTENTIAL_ASK1": {
+    "en": "#fcFFFFFFFF#Reset #fcFFE4FF00#Bonus Potential#fcFFFFFFFF#?",
+    "zh": "是否重设#fcFFE4FF00#附加潜能#fcFFFFFFFF#？"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ZERO_IN_GAME": {
+    "en": "\\r(For Zero characters, #fcFFE4FF00#Alpha#fcFFFFFFFF# will obtain #fcFFE4FF00#unisex or male #fcFFFFFFFF#items and \\n#fcFFE4FF00#Beta#fcFFFFFFFF# will obtain #fcFFE4FF00#unisex or female#fcFFFFFFFF# items.)\\n",
+    "zh": "\\r（用神之子使用时，若使用券的角色为#fcFFE4FF00#阿尔法#fcFFFFFFFF#，则可获得#fcFFE4FF00#共用或男性#fcFFFFFFFF#道具，\\n若为#fcFFE4FF00#贝塔#fcFFFFFFFF#，则可获得#fcFFE4FF00#共用或女性#fcFFFFFFFF#道具）\\n"
+  },
+  "StringTable.img/SID_UNIONROID_EARSENSOR_CLIP_BLOCK": {
+    "en": "Ear Sensor Clips cannot be used by Legionroids.",
+    "zh": "联盟机器人无法使用耳部传感器。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIPT_MAPLE_POINT": {
+    "en": "Deposit Claimed",
+    "zh": "已领取预付款"
+  },
+  "StringTable.img/SID_TOOLTIP_PET_NOSCROLL": {
+    "en": "Cannot use Pet Skill Scrolls or Pet Name Tags",
+    "zh": "无法使用宠物技能卷轴，无法取宠物名"
+  },
+  "StringTable.img/SID_TOOLTIP_SHOW_DETAIL": {
+    "en": "Check the enhancement details by using the Interact/Harvest key.",
+    "zh": "可通过互动/采集键查看强化详情"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_FLATRATEITEM": {
+    "en": "#cThis is a subscription item#",
+    "zh": "#c期限定额制道具#"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TRADING_ROOM_INVITE_NOCHAR": {
+    "en": "This character can't be found on the current map.",
+    "zh": "当前无法再地图中找不到该角色。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_8": {
+    "en": "Items paid for in full with Maple Rewards cannot be refunded, rebated, exchanged for Cash Items, or gifted.",
+    "zh": "用100%积分购买的商品无法取消订购、返现、交换现金道具和赠送礼物。"
+  },
+  "StringTable.img/SID_ENCHANT_LB_HOLD_MESO": {
+    "en": "Mesos Owned:",
+    "zh": "拥有金币："
+  },
+  "StringTable.img/SID_EMOTICON_REMOVE_ERROR_DEFAULT": {
+    "en": "Default chat emoticons cannot be removed.",
+    "zh": "无法删除基本聊天表情。"
+  },
+  "StringTable.img/SID_BALDRIX_USE_PORTAL_SELF": {
+    "en": "The portal will disappear soon.",
+    "zh": "稍后传送口消失。"
+  },
+  "StringTable.img/SID_UI_COLORING_PRISM_INFO1_EFFECT": {
+    "en": "Magic Weapon Effect Prism",
+    "zh": "变为魔法的武器特效棱镜"
+  },
+  "StringTable.img/SID_HONORITEM_WARN_USE_COUNT_ZERO": {
+    "en": "Please enter at least one.",
+    "zh": "需输入1个以上数量。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_USERALREADYBLACKLIST": {
+    "en": "%s already has their %s%s registered.",
+    "zh": "%s已添加%s%s 。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_BLOCK_ITEM_USE": {
+    "en": "Cannot use while resetting Potential.",
+    "zh": "重新设置潜能时，无法使用。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_CANNOT_REGISTER_ALERT": {
+    "en": "You cannot add this skill to your buff Favorites.",
+    "zh": "无法将该技能添加到增益收藏夹。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_TIME_POSTFIX": {
+    "en": "Criteria",
+    "zh": "基准"
+  },
+  "StringTable.img/SID_SKILL_NEED_CRYSTAL_SKILL_FAIL_GAUGE_MAX": {
+    "en": "Since the crystal is charged completely, it cannot be used.",
+    "zh": "已完全被水晶占据，无法使用。"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE3_WHITE": {
+    "en": "Reduces the erosion built up when Limbo changes form through Spirit Purification, and remove a section of the Soul Wall.",
+    "zh": "通过净化气息变更姿势时增加的侵蚀数值减少，部分邪念之墙消失。"
+  },
+  "StringTable.img/SID_NOTICE_NAVIGATION_FAIL": {
+    "en": "The destination could not be found.",
+    "zh": "未能找到目的地。"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_EXTREME": {
+    "en": "Extreme",
+    "zh": "极限"
+  },
+  "StringTable.img/SID_CHAT_CMD_DELETE_YESNO": {
+    "en": "Are you sure you want to delete registered chat shortcut?",
+    "zh": "是否删除添加的聊天缩略语？"
+  },
+  "StringTable.img/SID_BOSSREWARD_GETALL_COMPLETE_ALERT": {
+    "en": "Items moved to your inventory: %d",
+    "zh": "已将%d个道具移动到道具栏。"
+  },
+  "StringTable.img/SID_GAMEMSG_END_MIRACLETIME_2": {
+    "en": "Miracle Time ended at %s %s.",
+    "zh": "奇迹时间已于%s%s结束。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_ENABLE": {
+    "en": "Tradable once before it is used",
+    "zh": "使用前可与他人交换1次"
+  },
+  "StringTable.img/SID_HOME_EXIT": {
+    "en": "Are you sure you want to leave this Maple Home?",
+    "zh": "确定要退出冒险岛小屋吗？"
+  },
+  "StringTable.img/SID_PLASMAHEART_AMAZINGHYPER": {
+    "en": "Miraculous Equip Scrolls can't be used on this item.",
+    "zh": "该道具无法使用惊奇装备强化卷轴。"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_HIDDEN_COMPLETE": {
+    "en": "The special entry on %s has been added to the World Archive.",
+    "zh": "%s的特别调查记录已添加至世界存档。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_SIT": {
+    "en": "Character presets are unavailable while sitting in a chair.",
+    "zh": "坐在椅子上时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_GAMEMSG_WORLDMAP_TELEPORT_CONFIRM_FORMAT3": {
+    "en": "Would you like to teleport to %s?",
+    "zh": "是否使用传送世界地图，前往%s？"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_NOTENOUGHTOREQSKILL": {
+    "en": "Please check the skill requirements to activate the skill and enhance.",
+    "zh": "请确认激活与强化技能所需的技能条件。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_FURNITURE_RESTORE": {
+    "en": "Removed furniture has been restored by the reversion.",
+    "zh": "已通过还原恢复删除的道具。"
+  },
+  "StringTable.img/SID_TOOLTIP_CASHRANDOMITEM_PREVIEWDESC": {
+    "en": "#cBy double-clicking on it, you can preview the items inside the box, in order, every %d seconds.#",
+    "zh": "#c双击后，可在预览中每隔%d秒查看一次箱子中的道具。#"
+  },
+  "StringTable.img/SID_WORLDMAP_NAVI_FAIL_FIND_PATH": {
+    "en": "Cannot route to this destination.",
+    "zh": "该区域无法导航。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_LEVEL_HYPER_STAT": {
+    "en": "Hyper Stat presets are unavailable under Lv. 140.",
+    "zh": "等级不足140时无法使用超级属性预设。"
+  },
+  "StringTable.img/SID_UI_FRIEND_LAST_LOGOUT_MIN": {
+    "en": "Last login: %d minute(s) ago",
+    "zh": "最后登录：%d分钟前"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SAME_EFFECT_POTION": {
+    "en": "You've already selected an item that gives the #csame type of buff effect#.",
+    "zh": "已选择可获得#c同一种类增益效果#的道具。"
+  },
+  "StringTable.img/SID_SOLERDATRANSFORM_TEXT_BLOCKUI": {
+    "en": "Cannot convert right now.",
+    "zh": "当前无法变换索尔艾尔达。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_NOTMASTER": {
+    "en": "Only the guild leader can change the guild name.",
+    "zh": "只有家族管理员才能更改家族名。"
+  },
+  "StringTable.img/SID_HUNTEVENT_MODE_CHANGE_MANUAL": {
+    "en": "The %s skill has switched to manual mode.",
+    "zh": "%s技能已变更为手动模式。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_TILE_DELETE": {
+    "en": "Unsaved platforms have been removed by the reversion.",
+    "zh": "已通过还原删除添加的踏板。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_3": {
+    "en": "Your purchase will be available immediately in your Cash Inventory. Items that aren't moved to your character inventory may be returned for a refund within 7 days of purchase. Items purchased as a gift or with Maple Points cannot be traded.",
+    "zh": "购买后可立刻在商城保管箱查看该道具。\\n送礼物的道具以及抵用券购买的道具是不能交易的。"
+  },
+  "StringTable.img/SID_BOSSENTER_FAILTYPE_WEEKLYCOUNTCHECK": {
+    "en": "You've met the weekly boss limit and cannot enter any more today.",
+    "zh": "达到每周首领消灭上限，无法继续入场。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHFAIL_TIMEOVER2": {
+    "en": "발급 받을 수 있는 개수를 #c초과#하였습니다. 다시 시도해 주세요.",
+    "zh": "#c超过#了可获得的数量。请重新尝试。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHFAIL_TIMEOVER1": {
+    "en": "#c일회용 비밀번호(넥슨 OTP)#를 입력하지 않고",
+    "zh": "未输入#c一次性密码（OTP）#的情况下"
+  },
+  "StringTable.img/SID_BLOCK_MENU_TYPE_MAP_INFO": {
+    "en": "You can't do that right now.",
+    "zh": "目前无法进行。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_LIVEVALUE": {
+    "en": "You can't enter right now. Please try again later.",
+    "zh": "当前无法使用。请稍后再试。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_UNKOWN": {
+    "en": "An error occurred. Unable to change character presets.",
+    "zh": "因不明原因无法变更角色预设。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_ACTIVATION_ALERT": {
+    "en": "Please select all the stats to apply to this Stat Node.",
+    "zh": "请选择所有希望适用于该属性核心的能力值。"
+  },
+  "StringTable.img/SID_UI_FRIEND_REJECT_GROUPNAME_EMPTYGROUP": {
+    "en": "All groups, excluding unassigned groups,\\nmust contain at least one friend.\\n\\n[Groups with No Friends]\\n#fcFFE4FF00#%s",
+    "zh": "除未分组以外的所有分组\\n至少需要包含1名好友。\\n\\n[无好友的分组]\\n#fcFFE4FF00#%s"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_PROTECTED": {
+    "en": "Locked items can't be added.",
+    "zh": "锁定状态的道具无法添加。"
+  },
+  "StringTable.img/SID_MQ_TOOLTIP_OVERMAX": {
+    "en": "You can't expand any more slots.",
+    "zh": "无法继续扩展栏位。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_NORESEULT": {
+    "en": "No results found. Reselect the areas and/or members, then try again.",
+    "zh": "无法通过该设置找到结果。请重新选择配置区域或攻击队队员，再次尝试。"
+  },
+  "StringTable.img/SID_QUEST_CAN_START": {
+    "en": "Available",
+    "zh": "[可开始]"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_EQUIP_CASHSHOP": {
+    "en": "Tradable once before it is equipped if purchased with NX",
+    "zh": "用冒险券购买后，装备前可与他人交换1次"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_UNKNOWN": {
+    "en": "An unknown error occurred.",
+    "zh": "发生未知错误。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_FULL_MACHINE1": {
+    "en": "#c등록 가능한 PC개수를 초과#하였습니다.",
+    "zh": "已#c超过可登记的PC个数#。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ANDROID": {
+    "en": "Android",
+    "zh": "智能机器人"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_RAID_DEBUFF_FLAME": {
+    "en": "Max flame stacks cause you to take more damage.",
+    "zh": "火焰叠加达到最大值，所受伤害增加。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_SEEDRING_REGISTER_ALERT": {
+    "en": "You cannot add this skill.\\n(Adding a Ring Activation skill\\nwill activate the buff from the special skill ring\\ncurrently equipped in that location.)",
+    "zh": "无法添加该技能。\\n（添加戒指激活技能后\\n相应位置将显示\\n当前所佩戴特殊技能戒指的增益。）"
+  },
+  "StringTable.img/SID_REDACCOUNT_BLOCK_MSG_NORMAL_USER": {
+    "en": "You cannot trade items with the target character.",
+    "zh": "与目标角色无法交易道具。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ANGELIC_CHOICE": {
+    "en": "Use a coupon to pick a new appearance.",
+    "zh": "使用优惠券，选择要变更的外形。"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ASK_IN_CASH_SHOP": {
+    "en": "You have fewer than 5 %s in your Cash Inventory.",
+    "zh": "商城保管箱中持有的%s不足5个。"
+  },
+  "StringTable.img/SID_UI_COLORING_PRISM_INFO1_ALL": {
+    "en": "Using a Coloring Prism Pro",
+    "zh": "使用专业魔法七彩棱镜"
+  },
+  "StringTable.img/SID_UI_SKILLRING_EMPTY_SLOT": {
+    "en": "No reserve special skill ring found. Please check the reserve slot.",
+    "zh": "未确认到预备特殊技能戒指，解除登记。请确认预备栏位。"
+  },
+  "StringTable.img/SID_ARTIFACT_MISSION_SYNCHRON_DISALBE_TOOLTIP": {
+    "en": "Special Missions have been synchronized.\\r\\nThe sync button will be available again in %d min.",
+    "zh": "特殊任务已同步。\\r\\n%d分钟后可再次使用同步按钮。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_TOOLTIP_SLOT_MAX": {
+    "en": "This slot cannot be used right now.",
+    "zh": "当前无法使用该栏位。"
+  },
+  "StringTable.img/SID_MEMORIAL_CUBE_SELECT_GRADE_WARN": {
+    "en": "#e#fcFFFFEA00#Your selection is not the highest rank available.#n\\n#fcFFFFFFFF#Are you sure you want to choose it?",
+    "zh": "#e#fcFFFFEA00#不属于已上升品级的选项。#n\\n#fcFFFFFFFF#确定要选择吗？"
+  },
+  "StringTable.img/SID_BAG_EMPTY_PARTIAL_ALERT": {
+    "en": "Your inventory can only hold %d. Are you sure you want to move the items in this bag?",
+    "zh": "仅能移动%d个到道具栏。确定要移动吗？"
+  },
+  "StringTable.img/SID_MANNEQUIN_EXCHANGE_MSG": {
+    "en": "The mannequin's %s\\nand your character's %s have been swapped.",
+    "zh": "模特的%s\\n角色的%s已完成变更。"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_MACRO": {
+    "en": "HARASS",
+    "zh": "宏"
+  },
+  "StringTable.img/SID_FIND_USER_LOCATION_BLOCK_FIELD": {
+    "en": "Location tracking is disabled in their area.",
+    "zh": "当前位于无法查询位置的区域，无法查询。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_LIVEVALUEBLOCK": {
+    "en": "You can't use automatic placement\\nright now.",
+    "zh": "当前无法使用\\n联盟攻击队自动配置功能。"
+  },
+  "StringTable.img/SID_ALREADY_DISPLAYED_LIMITED_LABEL": {
+    "en": "This Limited Label item is already in another display case.\\nAdding it to this display case will remove it from the previous one.\\nDo you still want to add it?",
+    "zh": "其他陈列柜中添加的限定标签。\\n添加在本陈列柜中时，将解除原有陈列柜中的添加。\\n是否进行添加？"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_OPEN_FAIL_DEAD": {
+    "en": "That cannot be done while incapacitated.",
+    "zh": "死亡时无法执行。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_COMMAND_TARGET_USER_NOT_EXIST": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_LIMITED_LABEL_TRADE_BLOCK": {
+    "en": "Items cannot be traded while included in a Display Case.\\nPlease try again after removing the item from\\n%s in Home.",
+    "zh": "已添加至陈列柜，无法交易。\\n请在我的小屋中的%s处\\n解除添加后重试。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_EXCL_REQUEST": {
+    "en": "Character presets are unavailable right now. \\r\\nPlease try again later.",
+    "zh": "当前无法使用角色预设。\\r\\n请稍后再试。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_REROLL": {
+    "en": "Are you sure you want to exchange chasm items?",
+    "zh": "确定要更换副本道具吗？"
+  },
+  "StringTable.img/SID_PREMIUM_DEFAULT_DESC": {
+    "en": "- PC방 접속 시간 MVP 누적 금액 반영\\r\\n- %d%% 추가 경험치 적용\\r\\n- 아이템 드롭률 %d%% 증가\\r\\n- 스타포스 강화비용 %d%% 할인 (1성부터 17성까지만 적용, 슈페리얼 장비 미적용)\\r\\n- 보스 몬스터 처치 시 솔 에르다 획득량 %d%% 증가\\r\\n- 주문의 흔적 피버 타임 상시 적용\\r\\n- 프리미엄 PC방 퀵슬롯 제공\\r\\n- 프리미엄 PC방 전용 메이플 유니온 주간 퀘스트 이용 가능\\r\\n- 메이플 옥션 판매 수수료 3%%로 감소, 구매/판매 추가 슬롯 혜택 제공\\r\\n- 사망 시 제자리 부활\\r\\n- 전문기술 채집, 제작 레벨 10 미만 시 숙련도 20%% 추가 증가, 제작 시 성공 확률 최대 10%% 증가, 장비 제작 시 잠재능력 및 에디셔널 잠재능력 에픽 등급 부여 확률 2배, 장비 합성 시 잠재능력 및 에디셔널 잠재능력 에픽 이하 등급에서 승급 확률 2배\\r\\n- 채집, 채광 시 프리미엄 황금삽, 프리미엄 황금 곡괭이 자동 이용",
+    "zh": "- 反映网吧登录时间MVP累积金额\\r\\n- 应用%d%%额外经验值\\r\\n- 道具掉落率增加%d%%\\r\\n- 星之力强化费用优惠%d%%（仅适用于1星~17星，极真装备不适用）\\r\\n- 消灭首领怪物时，索尔艾尔达获得量增加%d%%\\r\\n- 咒语痕迹热力时间长期生效\\r\\n- 提供专属网吧快捷栏\\r\\n- 可使用专属网吧专用冒险岛联盟每周任务\\r\\n- 提供冒险岛拍卖场出售手续费减少至3%%，购买/出售额外栏位的福利\\r\\n- 死亡时原地复活\\r\\n- 专业技术采集，制作等级低于10时，熟练度额外提高20%%，制作时成功率最大提高10%%，制作装备时，潜能及附加潜能A级赋予率X2，合成装备时，潜能及附加潜能从A级以下升级的概率为2倍\\r\\n- 采集、采矿时自动使用专属黄金铲、专属黄金十字镐"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_UNLOCK_1": {
+    "en": "Do you want to use #fcFFE4FF00#1 Sealing Wand#k\\nto open the barrier?\r\n\r\n\\n\\nYou can obtain Arcane Cores based on\\na fixed probability.",
+    "zh": "确定使用#fcFFE4FF00#1个结界操纵杆#k\\n解除结界？\r\n\r\n\\n\\n可按既定概率获得结界之核。"
+  },
+  "StringTable.img/SID_HOME_INVITE_MESSAGE_2": {
+    "en": "Send a Maple Home invitation.",
+    "zh": "冒险岛小屋邀请。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_IP_ERROR2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_SOLERDATRANSFORM_TEXT_NOTENOUGHINVENTORY": {
+    "en": "Make sure you have\\nenough inventory space.",
+    "zh": "请确认剩余道具栏\\n数量是否足够。"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_ALREADYCOMPLETE": {
+    "en": "You have already completed this mission.",
+    "zh": "该任务已完成。"
+  },
+  "StringTable.img/SID_QUEST_CAN_NOT_PROGRESS": {
+    "en": "Cannot Proceed",
+    "zh": "[无法进行]"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_BDR": {
+    "en": "Boss Damage",
+    "zh": "攻击首领怪物时造成的伤害"
+  },
+  "StringTable.img/SID_FIND_USER_LOCATION_BLOCK_COOLTIME": {
+    "en": "Please try checking the location again.",
+    "zh": "请重新尝试查询位置。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_EXPLN_2": {
+    "en": "The skin color has changed.",
+    "zh": "皮肤颜色已变更。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_SHOOTING": {
+    "en": "In the Routing Operation stage, stamina is recovered based on clear time and progression.",
+    "zh": "在阿兹摩斯歼灭战关卡里，会根据通关时间/进度来恢复抵抗力。"
+  },
+  "StringTable.img/SID_BALDRIX_USE_PORTAL_OTHER": {
+    "en": "The portal was created somewhere else.",
+    "zh": "已在其他空间生成传送口。"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_NOTENOUGH": {
+    "en": "Your gauge is too low to use Spirit Purification right now.",
+    "zh": "能量值不足，无法使用净化气息。"
+  },
+  "StringTable.img/SID_HOME_DEAD_USER": {
+    "en": "You cannot move to a Maple Home while incapacitated.",
+    "zh": "在死亡状态下无法前往冒险岛小屋。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_NO_CHANGABLE": {
+    "en": "There are no presets that can be changed.",
+    "zh": "当前没有可变更的预设。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK1": {
+    "en": "#fcFFFFFFFF#Reset #fcFFE4FF00#Potential#fcFFFFFFFF#?",
+    "zh": "是否重设#fcFFE4FF00#潜能#fcFFFFFFFF#？"
+  },
+  "StringTable.img/SID_BOSSREWARD_GET_CONFIRM": {
+    "en": "Are you sure you want take the rewards?",
+    "zh": "真的要拿出来吗？"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_INVALID_TOKEN1": {
+    "en": "#c넥슨 OTP 정보#와 #c넥슨 ID가 일치하지 않습니다.#",
+    "zh": "#cOTP信息#与#c账号不一致。#"
+  },
+  "StringTable.img/SID_PREMIUM_SPECIAL_TITLE": {
+    "en": "New Leaf Mall PC Cafe Opening Celebration Perk",
+    "zh": "冒险岛营地网吧开放纪念福利"
+  },
+  "StringTable.img/SID_MANNEQUIN_DELETE_KEY": {
+    "en": "Delete",
+    "zh": "删除"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_GENESIS": {
+    "en": "Genesis Mission",
+    "zh": "创世任务"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_NOTSELECTED": {
+    "en": "No areas selected.",
+    "zh": "没有所选领域。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_UPDATE_SUCCESS1": {
+    "en": "변경에 성공하였습니다.",
+    "zh": "变更成功。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK_ITEM": {
+    "en": "Relevant Item: %s\\n",
+    "zh": "该道具：%s\\n"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ANGELIC_DRESSUP": {
+    "en": "Dress Up Mode",
+    "zh": "装扮模式"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_EXPIREDREQUEST": {
+    "en": "Update required. Information related to this request has expired. Please try again.",
+    "zh": "与请求相关的信息已到期，需要进行更新。请重试。"
+  },
+  "StringTable.img/SID_NOT_USABLE_MENU_ON_HUB": {
+    "en": "This cannot be done here.",
+    "zh": "无法在这里进行。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ABILITY": {
+    "en": "Ability",
+    "zh": "内在能力"
+  },
+  "StringTable.img/SID_GUILD_RENAME_CHECK": {
+    "en": "Would you like to change the guild's name\\nfrom %s to #fcFFE4FF00#%s#fcFFFFFFFF#%s?",
+    "zh": "是否要将家族名称\\n从%s\\n改为#fcFFE4FF00#%s#fcFFFFFFFF#%s？"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_APPLY": {
+    "en": "The selected skill and item effects \\nare applied upon entering practice mode. \\n\\nThe selected effects\\nonly apply to the #fcFFF9BA05#character themselves#fcFFFFFFFF#.\\n\\nWhen entering with\\na #fcFFF9BA05#skill or item with the same effect#fcFFFFFFFF#,\\nthe #fcFFF9BA05#effect that was applied previously is removed#fcFFFFFFFF#\\nand the Practice Mode exclusive effect is applied.\\n\\nThe #fcFFF9BA05#effects of Boost Potions used before entry are removed#fcFFFFFFFF#\\nif you use #fcFFF9BA05#Practice-Mode-exclusive Boost Potions#fcFFFFFFFF#\\nor if you use a #fcFFF9BA05#Weapon Tempering Skill#fcFFFFFFFF#.",
+    "zh": "进入练习模式后，\\n所选的技能和道具的效果生效。\\n\\n选择的效果仅适用于\\n#fcFFF9BA05#角色本人#fcFFFFFFFF#。\\n\\n使用#fcFFF9BA05#效果相同的技能或道具#fcFFFFFFFF#\\n入场时，\\n#fcFFF9BA05#之前应用的效果失效#fcFFFFFFFF#，\\n应用练习模式专用效果。\\n\\n使用#fcFFF9BA05#练习模式专用秘药道具#fcFFFFFFFF#\\n或\\n#fcFFF9BA05#武器精炼技能#fcFFFFFFFF#时，\\n#fcFFF9BA05#入场前使用的秘药道具效果将\\n全部失效#fcFFFFFFFF#。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_MAP_LIMIT": {
+    "en": "You can't go to that area right now.",
+    "zh": "当前无法前往该地区。"
+  },
+  "StringTable.img/SID_GLOBALMARKET_ALERT_BUY_TRADEONCE_GENDER": {
+    "en": "Purchasing this item will make it #euntradable#n upon being claimed.\\nItems for different genders can only be used after applying a #eFreestyle Coupon#n.\\nAre you sure you want to purchase it?",
+    "zh": "购买该道具后，领取时变更为#e无法交换#n状态。\\n性别不同的道具需要应用#e自由券#n才能使用。\\n确定要购买吗？"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_TILE_RESTORE": {
+    "en": "Removed platforms have been restored by the reversion.",
+    "zh": "已通过还原恢复删除的踏板。"
+  },
+  "StringTable.img/SID_CMD_USERINFO_SHORT": {
+    "en": "/info",
+    "zh": "/信息"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_TELEPORT": {
+    "en": "You cannot move from the current map.\\nPlease try again from another map.",
+    "zh": "无法从当前地图移动。\\n请到其他地图尝试。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_FAIL_0": {
+    "en": "Hm? I'm in another location!",
+    "zh": "嗯？我在别的地方~"
+  },
+  "StringTable.img/SID_TOOLTIP_GENDER_FREE_COUPON_BUNDLE": {
+    "en": "Gender Restrictions Removed (Freestyle Coupon Applied)",
+    "zh": "解除性别限制的道具（应用自由券）"
+  },
+  "StringTable.img/SID_GAMEMSG_WORLDMAP_TELEPORT_USE": {
+    "en": "You will be teleported to %s.",
+    "zh": "使用传送世界地图前往%s。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_UNKNWON_ERR2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_EPICDUNGEON_COMPLETE": {
+    "en": "You cleared High Mountain this week.\\r\\nCharacter: %s (%s)",
+    "zh": "你已通关本周的近天峰。\\r\\n通关角色：%s(%s)"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_DISABLED_TOOLTIP_2": {
+    "en": "This stat is already equipped on #%s# and #%s#.",
+    "zh": "该能力值已适用于#%s#和#%s#。"
+  },
+  "StringTable.img/SID_MANNEQUIN_EXCHANGE_AFTER": {
+    "en": "#b#e[Mannequin]#n\\n%s#r%s#k",
+    "zh": "#b#e[模特]#n\\n%s#r%s#k"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_MSG_TIMEOVER2": {
+    "en": "하단 #c넥슨 OTP메뉴#에서 #c인증#을 완료해 주세요.",
+    "zh": "在#cOTP菜单#中完成#c验证#。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_10": {
+    "en": "Your purchase will be available in your Cash Inventory immediately. Items that aren't moved to your character inventory may be returned for a refund within 7 days of purchase. Gifted and purchased items cannot be traded.",
+    "zh": "购买后可立刻在商城保管箱查看该道具。\\n送礼物的道具以及购买的道具是不能交易的。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHKEY_ERROR1": {
+    "en": "인증에 오류가 발생하였습니다.",
+    "zh": "验证出现错误。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_MAIL_MEMO": {
+    "en": "A note has arrived!",
+    "zh": "收到消息"
+  },
+  "StringTable.img/SID_CHAT_BUTTON_CHAT_COMMAND": {
+    "en": "Chat Hotkeys",
+    "zh": "聊天缩略语"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NEXONPLAY_UNDERINSPECTION1": {
+    "en": "#c넥슨 플레이 서버 점검 중#입니다.",
+    "zh": "#c服务器维护中#。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_UNION": {
+    "en": "Legion",
+    "zh": "联盟"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_UI_TEXT_WARNING": {
+    "en": "You don't have enough stamina for an expedition in this area.\\r\\nYou'll need to choose another area.",
+    "zh": "因抵抗力不足，无法勘探此区域。\\r\\n去勘探其他区域吧。"
+  },
+  "StringTable.img/SID_MSG_NOTIFY_INCORRECT_SPW1": {
+    "en": "#c2차 비밀번호#를 #c%d회 잘못 입력#하였습니다.",
+    "zh": "已#c输错%d次##c二级密码#。"
+  },
+  "StringTable.img/SID_DICE_BUFF_7": {
+    "en": "Ignore Defense: +%d%%",
+    "zh": "无视怪物防御率效果提高%d%%"
+  },
+  "StringTable.img/SID_EPICDUNGEON2_COMPLETE": {
+    "en": "You cleared the Angler Company this week.\\r\\nCharacter: %s (%s)",
+    "zh": "你已通关本周的垂钓者公司。\\r\\n通关角色：%s(%s)"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_BLOCK_TRADE_BOXRESULT": {
+    "en": "\\r\\n#The reward from the box cannot be traded with others.#",
+    "zh": "\\r\\n#从箱子中获得的奖品无法与他人交换。#"
+  },
+  "StringTable.img/SID_HOME_INVITE_MESSAGE_1": {
+    "en": "'s",
+    "zh": "某玩家的"
+  },
+  "StringTable.img/SID_ENCHANT_SELECT_COST_ITEM": {
+    "en": "Select a material item to use.",
+    "zh": "请选择要使用的道具"
+  },
+  "StringTable.img/SID_JOB_SLOT_BOARD_TOOLTIP": {
+    "en": "Only shows the highest level character per job.\\r\\nCharacters without confirmed jobs will not be shown.",
+    "zh": "只显示各职业养成的最高等级的角色。\\r\\n 未确定职业的角色将不显示。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NOUSE_USER2": {
+    "en": "#c넥슨 OTP 설정# 후 다시 시도해 주세요.",
+    "zh": "请在#c设置OTP#后重试。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_EXPLN_3": {
+    "en": "The #fc0xffe4ff00#skin's colors can be adjusted#fc0xffaaaaaa#. If you adjust #fc0xffffffff#a non-existing\\r\\ncolor scheme option#fc0xffaaaaaa#, #fc0xffffffff#some changes might not occur.",
+    "zh": "#fc0xffe4ff00#可在皮肤所具有的颜色中#fc0xffaaaaaa#调整颜色，选择#fc0xffffffff#不存在的\\r\\n色系选项#fc0xffaaaaaa#时，#fc0xffffffff#可能无法成功变更。"
+  },
+  "StringTable.img/SID_TOOLTIP_SKILLLV_ENHANCE_CURRENT_ZERO": {
+    "en": "[Current System Level: 0]",
+    "zh": "[当前系统等级：未进行强化]"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_4_1": {
+    "en": "Herbs",
+    "zh": "植物"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_ERROROCCUREDONINCMONEY": {
+    "en": "There was an error with the Mesos used.",
+    "zh": "金币消耗出错。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_WRN_ZERO_BESIDE": {
+    "en": "The selected %s color matches the currently applied color.",
+    "zh": "%s的颜色与当前颜色相同。"
+  },
+  "StringTable.img/SID_HOME_THEME_FURNITURE_MAXCOUNT": {
+    "en": "The current theme can hold up to %s pieces of furniture.",
+    "zh": "最多可在当前主题中布置%个家具。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_OVERFILL": {
+    "en": "Too many squares are selected.",
+    "zh": "请选择不超过可选数量上限的格子。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_SUCCESS_RESTORE": {
+    "en": "The Change Default Face feature has been removed from the %s item.",
+    "zh": "已删除%s道具的基本表情变更功能。"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_MACRO_CHECK": {
+    "en": "%d번 매크로에 아래와 같은 스킬이 설정됩니다.",
+    "zh": "%d号宏设置有如下技能。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_INVALID_INPUT1": {
+    "en": "잘못된 입력 방식입니다.",
+    "zh": "输入方式有误。"
+  },
+  "StringTable.img/SID_TEXT_PREMIUM_TELEPORT_DATE_EXPIRE": {
+    "en": "Premium Benefits in Use (From %04d-%02d-%02d %02d:%02d)",
+    "zh": "专属福利生效中（截至%04d-%02d-%02d %02d:%02d）"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_ADDITIONAL_POTENTIAL_ASK2": {
+    "en": "Upon resetting the item's #fcFFE4FF00#Bonus Potential#fcFFFFFFFF#, Mesos will be consumed and the item's rank may\\nremain the same or increase.\\n\\nDo you really want to reset the #fcFFE4FF00#Bonus Potential#\\nof the %s?",
+    "zh": "重新设置#fcFFE4FF00#附加潜能#fcFFFFFFFF#时，级别可能维持\\n或提升，并将消耗金币。\\n\\n真的要重新设置%s道具的\\n#fcFFE4FF00#附加潜能#fcFFFFFFFF#吗？"
+  },
+  "StringTable.img/SID_HOME_SAVE_SCREENTEXT": {
+    "en": "Your changes have been saved.",
+    "zh": "变更事项已生效。"
+  },
+  "StringTable.img/SID_GLOBAL_MARKET_TOP_MESSAGE_SOLD_PRICE": {
+    "en": "%s Mesos",
+    "zh": "%s金币"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_FINISHED_COUNT": {
+    "en": "Final Price",
+    "zh": "成交金额"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_RESULT_NONE": {
+    "en": "Failed to change presets.",
+    "zh": "预设变更失败。"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_HARD": {
+    "en": "Hard",
+    "zh": "困难"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_FAIL_SERVER_VALUE": {
+    "en": "You can't enter right now.\\nPlease try again later.",
+    "zh": "当前无法使用。\\n请稍后再试。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SKILL_LEVEL_NONE": {
+    "en": "You can't use this due to #cinsufficient skill level#.",
+    "zh": "#c技能等级不足#，无法使用。"
+  },
+  "StringTable.img/SID_MYSTIC_COLLECTION_UI_TEXT_NORMAL": {
+    "en": "You can obtain a special item\\nfrom the #fc0xfffff660#Mystic Collection#fc0xffffffff#.",
+    "zh": "可在#fc0xfffff660#神秘收藏#fc0xffffffff#中\\n获得特殊商品。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_OTP_FAILED2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_UNKNWON1": {
+    "en": "알 수 없는 에러가 발생하였습니다.",
+    "zh": "发生未知错误。"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_PARTY": {
+    "en": "Nickname: This is the Party Chat font color.",
+    "zh": "昵称：队伍对话的具体颜色。"
+  },
+  "StringTable.img/SID_DIMENSION_MIRROR_DISABLE_LEVEL": {
+    "en": "You must reach the required level before participating the event.",
+    "zh": "请先达成内容所需的等级后再参加。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_IS_REQUESTER": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_TOOLTIP_RECIPE_OPENED": {
+    "en": "Known Recipe",
+    "zh": "已经熟悉的配方"
+  },
+  "StringTable.img/SID_CHARACETER_PRESET_ERR_OVER_DRIVE": {
+    "en": "You can't change weapons or equipment presets during Overdrive's cooldown.",
+    "zh": "因超速传动冷却时间生效期间无法变更武器，所以无法变更装备预设。"
+  },
+  "StringTable.img/SID_HOME_NEED_NAME": {
+    "en": "Please enter a character name.",
+    "zh": "请输入角色名。"
+  },
+  "StringTable.img/SID_JUDGEMENT_BUFF_3": {
+    "en": "Status Resistance: %d, Elemental Resistance: +%d",
+    "zh": "异常状态抗性增加%d，属性抗性增加%d"
+  },
+  "StringTable.img/SID_TOOLTIP_SKILLLV_ENHANCE_CURRENT": {
+    "en": "[Current System Level: %d]",
+    "zh": "[当前系统等级：%d阶段]"
+  },
+  "StringTable.img/SID_CANNOT_ENTER_FIELDSET_PARTY_CRAFTING": {
+    "en": "If someone in your party is using one of the following systems: Enhancement Scroll, Star Force Enhancement, Equipment Transfer, Profession, V Matrix, HEXA Matrix, Zero Weapon Enhancement, Ability Reset, Potential Reset, Black Rebirth Flame, Return Scroll, Black Circulator, Miracle Circulator, Grindstone, Royal Maple Style, or Heart Upgrade Module windows, you cannot enter.",
+    "zh": "有队员正在使用卷轴强化、星之力强化、装备传承、专业技术、V矩阵、HEXA矩阵、神之子武器强化、重设内在能力、重设潜能、黑暗涅槃火焰、回归卷轴、黑色还原器、神奇还原器界面、研磨石界面、冒险岛皇家造型、心脏升级模块之一，或者处于安全模式下，则无法入场。"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_4_2": {
+    "en": "Minerals",
+    "zh": "矿物"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIVE_PURCHASE_MAPLE_POINT_FORMAT": {
+    "en": "You claimed %s Maple Points. (Deposit refund)",
+    "zh": "已领取%s抵用券。（返还预付款）"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_4": {
+    "en": "A non-refundable item is included in your purchase.\\nItems purchased as a gift or with Maple Points cannot be traded.",
+    "zh": "包含无法取消订购的道具。\\n无法交换赠送的道具或用抵用券购买的道具。"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_EXTENDREQUEST_EXPIRED": {
+    "en": "The extension cost has changed. Please try again.",
+    "zh": "已超时，延长期限所需的费用已变更。请重试。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_EMPTY": {
+    "en": "The selected preset is empty.",
+    "zh": "所选预设为空。"
+  },
+  "StringTable.img/SID_NOTICE_QUICK_MENU_WSR_CONFIRM": {
+    "en": "Apply the new Quick Menu settings\\nto every character in your account?",
+    "zh": "是否将变更的快捷菜单设置\\n应用于账号内的所有角色。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_BLOCK_LIVE_VALUE": {
+    "en": "That feature is under maintenance.",
+    "zh": "该功能正在维护中。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_REQUEST_COUNT": {
+    "en": "Requested Quantity",
+    "zh": "申请数量"
+  },
+  "StringTable.img/SID_FIND_USER_LOCAITON_FRIEND_DEFAULT": {
+    "en": "Click on a friend to check their location.",
+    "zh": "点击好友可查看位置。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_BETA": {
+    "en": "Beta",
+    "zh": "贝塔"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ALPHA": {
+    "en": "Alpha",
+    "zh": "阿尔法"
+  },
+  "StringTable.img/SID_EPICDUNGEON_SUBBOSS_BARRIER_FAIL": {
+    "en": "You failed to defend with Barrier, and your death count decreased.",
+    "zh": "由于屏障防御失败，死亡计数被扣除。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_SERIALCODE_MODIFIED2": {
+    "en": "#c[보안센터>넥슨 OTP>시리얼번호 변경]에서 변경# 후 시도해 주세요.",
+    "zh": "请在#c[安全中心>OTP>更改序号]中更改#后重新尝试。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_MSG_TIMEOVER1": {
+    "en": "#c모바일 넥슨플레이 앱#을 실행하시고",
+    "zh": "请运行#c手机应用#，"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_ENABLE_BOXRESULT": {
+    "en": "Rewards obtained from boxes are tradable once before they are used",
+    "zh": "通过箱子获得的奖励品在使用前可与他人交换1次"
+  },
+  "StringTable.img/SID_BOSSREWARD_GETALL_CONFIRM_ALERT": {
+    "en": "Are you sure you want to recover all of these items?",
+    "zh": "确定要寻找所有道具吗？"
+  },
+  "StringTable.img/SID_VIPSAUNA_WEATHER_MESSAGE_REDPC": {
+    "en": "A 50% reduction in Luxe Sauna EXP has been applied.\\nYou can clear this by increasing your security rank through signing up for Nexon OTP or verifying your identity.",
+    "zh": "贵宾桑拿经验值获得量减少50%生效中！"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SKILL_NOT_EQUIP_MASTER_ARTISAN": {
+    "en": "Usable by a Smithing #cMeister#.",
+    "zh": "只有装备制作#c名匠#才可使用。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_NOT_IN_FIELD": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_POINTCOST": {
+    "en": "%d Points",
+    "zh": "%d点"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_INVALIDHEART": {
+    "en": "Only Fairy Hearts, Titanium Hearts, or Liquid-Metal Hearts\\ncan be added.",
+    "zh": "仅可添加妖精心脏、钛心脏\\n或液体金属之心。"
+  },
+  "StringTable.img/SID_FARM_WHISPER_BLOCKED": {
+    "en": "is not someone you can Message.",
+    "zh": "您无法参与1:1聊天。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_MSG_MISMATCH1": {
+    "en": "#c잘못된 번호#를 입력하였습니다.",
+    "zh": "输入的#c号码错误#。"
+  },
+  "StringTable.img/SID_SOLERDATRANSFORM_TEXT_BLOCKITEM": {
+    "en": "Cannot convert right now.",
+    "zh": "当前无法变换为该道具。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_HUNTING": {
+    "en": "In the Vanguard Defense stage, stamina is recovered based on clear time and progression.",
+    "zh": "在裂缝防御关卡里，会根据通关时间/进度来恢复抵抗力。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_HYPER_STAT": {
+    "en": "Hyper Stats",
+    "zh": "超级属性"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_NOMP": {
+    "en": "You don't have enough Maple Points to change the guild name.",
+    "zh": "抵用券不足，无法更改家族名。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_CANCLED_COUNT": {
+    "en": "Minimum Quantity",
+    "zh": "取消数量"
+  },
+  "StringTable.img/SID_BOSSREWARD_GET_HOWMANY": {
+    "en": "How many would you like to take?",
+    "zh": "要拿出几个？"
+  },
+  "StringTable.img/SID_HOME_RESETALL_FURNITURE": {
+    "en": "Your home's furniture has been reset.",
+    "zh": "布置的所有家具已初始化。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_USERNAME": {
+    "en": "Enter a character name.",
+    "zh": "请输入角色名"
+  },
+  "StringTable.img/SID_TOOLTIP_WORLD_DUPLICATION_EFFECT": {
+    "en": "[Active Within World (%d/%d)]",
+    "zh": "[世界内重复穿戴效果（%d / %d）]"
+  },
+  "StringTable.img/SID_RECIPE_OPEN_ITEM_VALID_DAY": {
+    "en": "(Use Within: %d days)",
+    "zh": "（可制作时间：%d天）"
+  },
+  "StringTable.img/SID_TOOLTIP_PET_SKILL_TITLE": {
+    "en": "Pet Skill",
+    "zh": "宠物技能"
+  },
+  "StringTable.img/SID_ENCHANT_UNENCHANTABLE_TYPE": {
+    "en": "The item has been removed, \\nas it cannot be enhanced through the selected method.",
+    "zh": "无法使用所选的强化手段，已解除选择。"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE2_C": {
+    "en": "Spirit Purification weakens the Soul Blossom.",
+    "zh": "邪念之花因净化气息而被削弱。"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_FRIEND": {
+    "en": "Chat emoticons cannot be used in friend chat.",
+    "zh": "无法对好友使用聊天表情。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_POP_REQUEST_NOCHAR": {
+    "en": "This character can't be found on the current map.",
+    "zh": "当前无法再地图中找不到该角色。"
+  },
+  "StringTable.img/SID_MESO_EXCHANGE_REFUND": {
+    "en": "Meso and Maple Point search complete.\\n%d x100M Mesos/%d Points",
+    "zh": "寻找金币与抵用券完毕。\\n%d亿金币/%d点"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_NICKANME_SPACE": {
+    "en": "Names cannot contain spaces.",
+    "zh": "名称中不能含有空格。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_FURNITURE_POSITION": {
+    "en": "Furniture has been moved its previous location by the reversion.",
+    "zh": "家具已通过还原移动至之前的位置。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_SAMEEFFET_REGISTER_ALERT": {
+    "en": "You have already added a skill with the same effect.\\n(You cannot add a skill that has the same effect\\nas an existing skill.)",
+    "zh": "已登记相同效果的技能。\\n（也无法同时登记\\n具有同一效果的好用的技能和已有技能。）"
+  },
+  "StringTable.img/SID_CASH_SHOP_PAYBACK_UNAVAILABLE": {
+    "en": "Rebate unavailable",
+    "zh": "不能返现"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_ADVANCE_ALERT_NOTCURRENTCHAR": {
+    "en": "You must be logged in as the character you want to increase the Champion rank of.",
+    "zh": "只在使用要提升冠军级别的角色登录时，才能提升级别。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ERR_UNABLE": {
+    "en": "Cannot be used while resetting Potential. Please try again after closing the Potential Reset window.",
+    "zh": "重新设置潜能时无法使用。请关闭潜能重新设置UI后再试。"
+  },
+  "StringTable.img/SID_CANNOT_ENTER_FIELDSET_CRAFTING": {
+    "en": "You cannot enter while Enhancement Scroll, Star Force Enhancement, Equipment Transfer, Profession, V Matrix, HEXA Matrix, Zero Weapon Enhancement, Ability Reset, Potential Reset, Black Rebirth Flame, Return Scroll, Black Circulator, Miracle Circulator, Grindstone, Royal Maple Style, Wisp's Wondrous Wonderberry, or Heart Upgrade Module windows are in use.",
+    "zh": "使用卷轴强化、星之力强化、装备传承、专业技术、V矩阵、HEXA矩阵、神之子武器强化、重设内在能力、重设潜能、黑暗涅槃火焰、回归卷轴、黑色还原器、神奇还原器界面、研磨石界面、冒险岛皇家造型、威舍奇趣梅、心脏升级模块期间无法入场。"
+  },
+  "StringTable.img/SID_HOME_NO_FIELD": {
+    "en": "You cannot enter the home right now.",
+    "zh": "当前无法进入。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_EXPLN": {
+    "en": "Use magic Skin Prisms for custom skin colors.",
+    "zh": "通过魔法皮肤棱镜变更颜色。"
+  },
+  "StringTable.img/SID_SOLERDATRANSFORM_TEXT_NOTENOUGHSOLERDA": {
+    "en": "Make sure you have\\nenough Sol Erda.",
+    "zh": "请确认持有的索尔艾尔达\\n数量是否足够。"
+  },
+  "StringTable.img/SID_GAMEMSG_COLORING_PRISM_CANT_USE": {
+    "en": "Coloring Prisms can only be used on untradable Special Label, Red Label, Black Label, and Master Label items that are not time-restricted.",
+    "zh": "七彩棱镜仅能用于非限期道具的无法交换的可染色道具。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_NOT_EMOTION_FACE_ACC": {
+    "en": "Non-expression face accessory items cannot be used.",
+    "zh": "无法放入非表情脸饰的道具。"
+  },
+  "StringTable.img/SID_MSG_NAVIGATION_BEFORE_TARGET_MAP_NOT_EXIST": {
+    "en": "There is no previous destination.",
+    "zh": "没有转移目标地。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_STAT_INNOCENT_PERPECT_DESC": {
+    "en": "Star Force, Scrolls, and Bonus Stat Enhancements have been reset\\nand the scissors use limit has been removed.",
+    "zh": "星之力、卷轴、额外属性强化初始化\\n清除剪刀使用限制"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_COPY": {
+    "en": "Furniture copied!",
+    "zh": "已复制所选家具。"
+  },
+  "StringTable.img/SID_TOOLTIP_REQLEVEL": {
+    "en": "Required Level:",
+    "zh": "要求等级："
+  },
+  "StringTable.img/SID_CMD_EMOTICON_1": {
+    "en": "/emoticon",
+    "zh": "/表情"
+  },
+  "StringTable.img/SID_QUEST_PROGRESS": {
+    "en": "In Progress",
+    "zh": "[进行中]"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHFAIL_OVERTRY1": {
+    "en": "#c넥슨 OTP 인증#에 #c3회 이상 실패#하였습니다.",
+    "zh": "#cOTP验证#已#c失败3次以上#。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_TOKEN_ERROR2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_HOME_VISIT_AUTHORITY": {
+    "en": "You cannot visit the home of %s at this time.",
+    "zh": "%s当前拒绝访问冒险岛小屋。"
+  },
+  "StringTable.img/SID_JUDGEMENT_BUFF_2": {
+    "en": "Item Drop Rate: +%d%%",
+    "zh": "道具掉落率提高%d%%"
+  },
+  "StringTable.img/SID_BOSSENTER_ENTER_ALERT_NO_DIFFICULTY": {
+    "en": "Select a difficulty.",
+    "zh": "请选择难度。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_PROB_PLUS_LIVE_EVENT": {
+    "en": "Sunny Sunday has increased the success rate by %.1f%% (additive).",
+    "zh": "成功率因周日冒险岛效果增加%.1f%%p。"
+  },
+  "StringTable.img/SID_DI_ERREQUIP_BLOODALLIANCE": {
+    "en": "You can only equip one Kinship Ring.",
+    "zh": "仅能装备1个血盟戒指。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_EMPTY_EACH": {
+    "en": "The selected %s preset is empty.",
+    "zh": "所选%s预设为空。"
+  },
+  "StringTable.img/SID_CASH_SHOP_PURCHASE_NOTICE_12": {
+    "en": "A non-refundable item is included in your purchase. Purchased items cannot be traded.",
+    "zh": "包含无法取消订购的道具。\\n无法交换购买的道具。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EXTRACT_RESULT": {
+    "en": "You obtained #fcFFE4FF00#%d Arcane Energy#k.",
+    "zh": "已获得#fcFFE4FF00#%d个结界能量#k。"
+  },
+  "StringTable.img/SID_BOSS_RECORD_ENTER_DAY": {
+    "en": "Daily Challenge Count",
+    "zh": "每日挑战次数"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_UI_TEXT_FAIL": {
+    "en": "You've run out of stamina. You can't start any further expeditions.\\nReturn to Azmoth Boundary.",
+    "zh": "抵抗力已耗尽，无法再进行勘探。\\n返回阿兹摩斯边界吧。"
+  },
+  "StringTable.img/SID_BOSS_RECORD_CLEAR_WEEK": {
+    "en": "Weekly Clear Count",
+    "zh": "周通关次数"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_NOTFILLCENTER": {
+    "en": "Select more than 1 of the 4 squares in the center.",
+    "zh": "请选择中央4格中的至少1格。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_LIST_FULL_ALERT": {
+    "en": "The selected list is full.",
+    "zh": "无法再添加到所选列表。"
+  },
+  "StringTable.img/SID_HUB_BOSS_HYPER_STAT_POPUP": {
+    "en": "Cannot be used here.",
+    "zh": "在该地点无法使用。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_REFUND_POINT": {
+    "en": "Deposit Refund",
+    "zh": "返还预付款"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_NOTCONDITION": {
+    "en": "You cannot use Spirit Purification right now.",
+    "zh": "当前无法使用净化气息。"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_2_1": {
+    "en": "Recipe",
+    "zh": "配方"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_CURSE": {
+    "en": "Names cannot contain profanity.",
+    "zh": "名称中包含禁用词，无法使用。"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_ASK_EXPIRE": {
+    "en": "This item has an effect applied\\nuntil %d/%d/%d %d:%d.\\n Would you still like to purchase the item?",
+    "zh": "该道具效果\\n有效期至%d年%d月%d日%d时%d分。\\n确定购买吗？"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_TOKENTIME_OVER2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EQUIP": {
+    "en": "Equip #e#fcFFE4FF00#%s#k#n?",
+    "zh": "确定要立即\\n装备#e#fcFFE4FF00#%s#k#n吗？"
+  },
+  "StringTable.img/SID_TOOLTIP_BOSS_MESO_WORTH_COIN2": {
+    "en": "Date Obtained: %s",
+    "zh": "获得的时间：%s"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_PROB_PLUS_DILIGENCE": {
+    "en": "Diligence has increased the success rate by %.1f%% (additive).",
+    "zh": "成功率因手技效果增加%.1f%%p。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_CHANGE_ALERT": {
+    "en": "Either no Stat Node was changed, or there is a Node where the stats haven't been completely set.",
+    "zh": "没有已更改的属性核心，或存在尚未完成能力值设置的核心。"
+  },
+  "StringTable.img/SID_ENCHANT_UNENCHANTABLE_ITEM": {
+    "en": "This item cannot be enhanced.",
+    "zh": "当前无法强化该道具。"
+  },
+  "StringTable.img/SID_TOOLTIP_GENDER_FREE_COUPON_EQUIP": {
+    "en": "Gender Restrictions Removed (Freestyle Coupon Applied)",
+    "zh": "解除性别限制的道具（应用自由券）"
+  },
+  "StringTable.img/SID_FONT_EXAMPLE_SPEAKER": {
+    "en": "This is the Megaphone Message color.",
+    "zh": "喇叭消息的颜色。"
+  },
+  "StringTable.img/SID_UI_COLORING_PRISM_INFO1": {
+    "en": "Using a Coloring Prism",
+    "zh": "使用魔法七彩棱镜"
+  },
+  "StringTable.img/SID_MANNEQUIN_FACE_SAVE_QUESTION_EX": {
+    "en": "\\n#r#e#fs15#[Caution] This face hasn't been saved to the Beauty Salon.#n#fs12# \\n#kIf you continue, your #rcurrent %s's face will #edisappear.#n\\n%s #fs12##n#b\\nIf you'd still like to use '%s'#k x1 to change the face of %s,\\r\\nplease enter #b#e%s#n#k in the box below.",
+    "zh": "\\n#r#e#fs15#[警告]该“脸型”未保存在模特上。#n#fs12# \\n#k继续操作后，#r当前%s的脸型#e将消失。#n\\n%s #fs12##n#b\\n若您想消耗相应数量的'%s'#k，变更%s的脸型，你确认要继续吗？"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_INVALID_NAME": {
+    "en": "That name is unavailable.",
+    "zh": "无法使用该名称。"
+  },
+  "StringTable.img/SID_EMOTICON_GROUP_PAGE_TOOLTIP": {
+    "en": "Use the left and right arrow keys or the mouse wheel \\r\\nto change pages.",
+    "zh": "通过左右方向键或鼠标滚轮\\r\\n可切换页面。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_RAPID_SYSTEM": {
+    "en": "Character presets are unavailable while swimming in the Torrent Zone.",
+    "zh": "在激流地带游泳时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_MSG_UNABLE_TELEPORT_FIELD": {
+    "en": "Cannot teleport to this location.",
+    "zh": "无法通过传送世界地图前往该地区。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NOUSE_USER1": {
+    "en": "#c넥슨 OTP를 사용하지 않는 사용자#입니다.",
+    "zh": "#c未使用OTP的用户#。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_DEFAULT": {
+    "en": "Click on the shining stages to start an expedition to Azmoth Chasm.",
+    "zh": "点击发光的关卡，即可勘探阿兹摩斯峡谷。"
+  },
+  "StringTable.img/SID_EPICDUNGEON_COMMON_MITRA_MORPH_RESETMORPH": {
+    "en": "Use to change back from Mitra.",
+    "zh": "使用后解除密特拉变身。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_NOT_REGISTER2": {
+    "en": "OTP 가입 후 다시 시도해 주세요.",
+    "zh": "请注册OTP后重新尝试。"
+  },
+  "StringTable.img/SID_FORESTTRAINING_BUFFSETTING_MSG_CANNOT_USE": {
+    "en": "You are either already receiving the same buff effect from a Training Grounds-exclusive buff or are unable to use this skill/item.",
+    "zh": "已通过修炼场专用增益功能应用同一增益效果，或当前无法使用该技能或道具。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_ONLYCASH": {
+    "en": "Can only be purchased with NX",
+    "zh": "只能通过冒险券购买"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_LIVE_VALUE_ALL": {
+    "en": "Character presets are unavailable right now.",
+    "zh": "当前无法使用角色预设。"
+  },
+  "StringTable.img/SID_MSG_PARTY_INVITE": {
+    "en": "Enter the name of the character you want to invite.",
+    "zh": "请输入准备邀请参加队伍的角色名。"
+  },
+  "StringTable.img/SID_ENCHANT_FAILED_USING_COST_ITEM": {
+    "en": "The selected material item cannot be used due to an unknown error.\\nPlease try again later.",
+    "zh": "因未知错误，无法使用所需货币。\\n请稍后再试。"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_SUCCESS": {
+    "en": "#fc0xffe4ff00#Premium Hyper Teleport Rock(%d Day(s))#fc0xffffffff# purchased.\\r\\n#fc0xffe4ff00#Duration: %d/%d/%04d %02d:%02d UTC",
+    "zh": "已成功购买#fc0xffe4ff00#专属世界地图传送（%d天）#fc0xffffffff#。\\r\\n#fc0xffe4ff00#有效时间：截至%04d年%d月%d天%02d点%02d分"
+  },
+  "StringTable.img/SID_HOME_SHOWITEM_CHANGE_NOTICE": {
+    "en": "Your changes have been saved.",
+    "zh": "已保存变更事项。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_ADVANCE_ALERT_COMMON": {
+    "en": "An unknown error has occurred. Please try again later.",
+    "zh": "发生未知错误，请稍后再试。"
+  },
+  "StringTable.img/SID_TRUNK_AUTOMOVE_CONFIRM_ALERT": {
+    "en": "Do you want to move the duplicates of items already\\nin your Storage Room to the Storage Room?",
+    "zh": "是否要将与当前保管到仓库中的道具相同的道具\\n全部保存在仓库中？"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_INVALIDREQUEST": {
+    "en": "Processing failed. Incorrect request information.",
+    "zh": "请求信息错误，无法处理。"
+  },
+  "StringTable.img/SID_UI_AWAKE_TRAIN_PROGRESS": {
+    "en": "%s Training ( %d / %d )",
+    "zh": "%s修炼中（ %d / %d ）"
+  },
+  "StringTable.img/SID_INVENTORY_ALCHEMY_BLOCK_COMPOSE_ALERT": {
+    "en": "You cannot use item fusion with the extractor.",
+    "zh": "无法通过分解器使用道具合成。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_CHANGE_SUCCEESS": {
+    "en": "All the stats set on the Stat Node have changed.",
+    "zh": "设置于属性核心的能力值已全部变更。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_XENON": {
+    "en": "STR/DEX/LUK",
+    "zh": "力量/敏捷/运气"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_DELETE": {
+    "en": "Furniture placed in storage.",
+    "zh": "所选家具已被删除。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ERR_INVALID_SKIN": {
+    "en": "Skin Prisms can only be applied to custom skins. Please check the skin currently equipped to the selected character.",
+    "zh": "仅能在自定义皮肤上使用皮肤棱镜。请查看所选角色当前“应用中”的皮肤。"
+  },
+  "StringTable.img/SID_HUNTEVENT_MODE_CHANGE_BLOCK": {
+    "en": "You cannot change modes at this time.",
+    "zh": "当前无法变更模式。"
+  },
+  "StringTable.img/SID_FLAG_RACE_CANNOT_JOIN_TIMEOUT": {
+    "en": "No further participants can join the Flag Race at this time.",
+    "zh": "入场时间已结束，无法参与跑旗赛。"
+  },
+  "StringTable.img/SID_HONORITEM_ERR_ZERO_BAD_FIELD": {
+    "en": "If your Zero character has not completed Act 1-1 of the main quest, this item must be used in  <Zero's Temple>.",
+    "zh": "请未完成剧情任务第1-1章的神之子在<神之子神殿>使用道具。"
+  },
+  "StringTable.img/SID_ADRENALINE_BOOST_FAIL": {
+    "en": "Adrenaline Rush cannot activate while Adrenaline Surge is active.",
+    "zh": "在极度兴奋状态下无法发动激素狂飙。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_SPECIAL_SERVER": {
+    "en": "Link Skill presets are unavailable in %s.",
+    "zh": "无法在%s使用链接技能预设。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_MAIL_GM_PARCEL": {
+    "en": "A GM Delivery Package has arrived!",
+    "zh": "收到GM快递"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_ALREADYMAXGRADE": {
+    "en": "This artifact is already max rank.",
+    "zh": "该神奇已到达最高等级。"
+  },
+  "StringTable.img/SID_HOME_PLACE_COUNT": {
+    "en": "Furniture: %d/%d",
+    "zh": "布置的家具：%d / %d"
+  },
+  "StringTable.img/SID_TRUNK_MESOIN_FULL_FAIL_ALERT": {
+    "en": "You have reached the maximum amount of Mesos that can be stored\\nin your Storage Room.",
+    "zh": "保管在仓库中的金币达到最大限制，\\n无法再保管金币。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_ACCESSORY_AUGMENT": {
+    "en": "You can't do that while the Polish window is open.",
+    "zh": "使用研磨界面期间无法进行。"
+  },
+  "StringTable.img/SID_EQUIP_PRESET_CANNOT_CHANGE_ALERT_1": {
+    "en": "Cannot use preset due to Medal/Title visibility settings.",
+    "zh": "设定勋章/称号外观期间，无法更改装备预设。"
+  },
+  "StringTable.img/SID_CONFIG_RESOLUTION_EXCEED_COMBO": {
+    "en": "Not Recommended",
+    "zh": "不推荐"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_BUYLEVELLIMIT": {
+    "en": "Can be purchased at Lv. %d or higher",
+    "zh": "%d级以上可购买"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ASK_IN_CASH_INVENTORY": {
+    "en": "You have fewer than 5 %s in your Cash Inventory.",
+    "zh": "其他背包栏中持有的%s不足5个。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_REMAIN_COUNT": {
+    "en": "Remaining Quantity",
+    "zh": "剩余数量"
+  },
+  "StringTable.img/SID_SHOP_BUYLIMIT_WORLD": {
+    "en": "Can only be purchased #c%d times per world#.",
+    "zh": "#c世界内只能购买%d次#。"
+  },
+  "StringTable.img/SID_WORLDMAP_SEARCH_MOB_EMPTY": {
+    "en": "Please check the search conditions.\\nWith the enemy filter on, at least one from Search term,\\nminimum level, or maximum level must selected.",
+    "zh": "请确认搜索条件。\\n启用怪物筛选时，必须至少输入搜索词、最低等级、最高等级之一，\\n才能进行搜索。"
+  },
+  "StringTable.img/SID_MAPLEHOME_CAN_DISPLAY_ONLY_LIMITED_LABEL_ITEM": {
+    "en": "Only Limited Label items can be added.",
+    "zh": "只能添加限定标签道具。"
+  },
+  "StringTable.img/SID_FONT_EXAMPLE_SYSTEM": {
+    "en": "This is the System Message color.",
+    "zh": "系统消息的颜色。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_CONFIRM_YESNO": {
+    "en": "Do you want to fuse the decoration face accessory and expression face accessory?\\nFace accessories used in the fusion will vanish.",
+    "zh": "是否合成装饰脸饰和表情脸饰？\\n用于合成的表情脸饰消失。"
+  },
+  "StringTable.img/SID_LOGIN_TOOLTIP_MAX_LEVEL_POSTFIX": {
+    "en": "reached by this character.",
+    "zh": "达成的角色。"
+  },
+  "StringTable.img/SID_AUCTION_ALERT_PREVIEW_INVALID_BEAUTY_ITEM": {
+    "en": "The item preview is unavailable for unknown reasons.",
+    "zh": "因未知原因无法使用道具预览。"
+  },
+  "StringTable.img/SID_HOME_UNKNOWN_ERROR": {
+    "en": "An unknown error has occurred. Please try again.",
+    "zh": "发生未知错误。请重试。"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_INVALIDREQUEST": {
+    "en": "The request was not processed because the player info is inconsistent.",
+    "zh": "玩家信息不一致，请求处理失败。"
+  },
+  "StringTable.img/SID_BEAUTY_ANDROID_CHOICE_COLOR_LENS": {
+    "en": "Select an eye color\\nthat suits your android.\\n(One-Time Eye Color items will be used in the order that they are stored in your inventory.)",
+    "zh": "请挑选与你的智能机器人\\n相称的眼睛颜色吧。\\n（使用位于其他背包栏最前方的1次性彩瞳道具。）"
+  },
+  "StringTable.img/SID_MSG_RECIPE_USE_CONFIRM": {
+    "en": "Are you sure you want to use the recipe?",
+    "zh": "是否要使用配方？"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_UI_TEXT_FAIL2": {
+    "en": "You don't have enough stamina for the next expedition.\\nReturn to Azmoth Boundary.",
+    "zh": "抵抗力不足以支持\\n下一次勘探，无法进行。\\n返回阿兹摩斯边界吧。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_LINKED_SKILL_OVER": {
+    "en": "A Link Skill cannot be transferred any more today.",
+    "zh": "有链接技能的传授次数已超出每日上限。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_SUCCESS": {
+    "en": "The guild name has been changed to [%s]%s.",
+    "zh": "家族名已更改为[%s]%s。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_START_MAP": {
+    "en": "Cannot teleport from this location.",
+    "zh": "当前所在未知无法使用传送世界地图。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_DISABLED_TOOLTIP_1": {
+    "en": "This stat is already equipped on #%s#.",
+    "zh": "该能力值已适用于#%s#。"
+  },
+  "StringTable.img/SID_ALLIANCE_SKILL_LEVEL_UP": {
+    "en": "skill learned.",
+    "zh": "获得了技能。"
+  },
+  "StringTable.img/SID_ENCHANT_ITEM_INVENTORY_COUNT": {
+    "en": "(Currently Owned: %s)",
+    "zh": "（当前持有%s个）"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_LUCKY": {
+    "en": "You can find a special monster with a golden glow in the Luck Stage.",
+    "zh": "在幸运关卡里，可以遇到散发着黄金气息的特殊怪物。"
+  },
+  "StringTable.img/SID_HUB_BOSS_GUILD_POPUP": {
+    "en": "Cannot be used here.",
+    "zh": "在该地点无法使用。"
+  },
+  "StringTable.img/SID_INVENTORY_ALCHEMY_BLOCK_MAP_ALERT": {
+    "en": "Item extraction/fusion can only be done inside a town or Ardentmill.",
+    "zh": "仅能在村庄或匠人街执行道具分解/合成。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NEXONPLAY_NOT_EXIST1": {
+    "en": "넥슨플레이에 #c로그인 되어 있지 않거나, 시리얼번호가#",
+    "zh": "#c未登录或序号#"
+  },
+  "StringTable.img/SID_NOTICE_REMOTE_PLAY_DAILY_MOB_KILL_UNDER": {
+    "en": "You have defeated %d enemies during remote play. (Max: %d)\\nIf you reach the daily limit, you cannot obtain any more EXP or items while hunting.",
+    "zh": "在远程游戏环境中消灭了%d只怪物。（最多%d只）\\n达到每日限制的情况下，野外狩猎时无法再获得经验值、道具。"
+  },
+  "StringTable.img/SID_INVENTORY_SEARCH_NORESULT_ALERT": {
+    "en": "Your inventory does not contain that item.",
+    "zh": "道具栏中没有该道具。"
+  },
+  "StringTable.img/SID_UI_SKILLRING_NOTUNTRADABLE": {
+    "en": "Only untradable special skill rings can be assigned.",
+    "zh": "只能登记处于无法交换状态的特殊技能戒指。"
+  },
+  "StringTable.img/SID_HOME_SEARCH_NOCHAR": {
+    "en": "Failed to find the character. Please try again later.",
+    "zh": "当前找不到相应角色。请稍后再试。"
+  },
+  "StringTable.img/SID_ORIGIN_SKILL_DESC": {
+    "en": "The Origin Skill absolutely stuns all enemies (including enemies immune to stun).\\nThe resistance duration of the absolute stun is not shared with other stun statuses.",
+    "zh": "根源技能会使所有敌人（包括免疫无法行动异常状态的敌人）进入绝对禁足状态。\\n绝对禁足状态的抵抗时间不同于其他无法行动状态。"
+  },
+  "StringTable.img/SID_ENCHANT_TRY_RELEASE_TOOLTIP": {
+    "en": "You can remove a registered items by double-clicking\\nor right-clicking its equipment icon.",
+    "zh": "双击或右击装备图标\\n可解除添加的装备道具。"
+  },
+  "StringTable.img/SID_GLOBAL_MARKET_SELL_MESSAGE": {
+    "en": "[Auction House] %s %d have been sold for %s Mesos.",
+    "zh": "[冒险岛拍卖场] %s %d个以%s金币完成了出售。"
+  },
+  "StringTable.img/SID_UI_FRIEND_MAX_FRIEND_ME": {
+    "en": "Your Friends List is full.",
+    "zh": "好友目录已满。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_FAIL_1": {
+    "en": "It seems I'm quite hard to find!",
+    "zh": "看来你确实不太能轻易找到我！"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_SERIALCODE_ERROR2": {
+    "en": "#c[보안센터>넥슨 OTP>시리얼번호 변경]에서 변경# 후 시도해 주세요.",
+    "zh": "请在#c[安全中心>OTP>更改序号]中更改#后重新尝试。"
+  },
+  "StringTable.img/SID_SKILLSEQUENCE_NAMEREJECT": {
+    "en": "[Sequence %d] That name is unavailable.",
+    "zh": "[序列%d]该名字无法使用。"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_PERFECT": {
+    "en": "Supreme Challenge",
+    "zh": "完美挑战"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_BLOCK": {
+    "en": "Chat emoticons can't be used right now.",
+    "zh": "目前无法使用表情。"
+  },
+  "StringTable.img/SID_GRAND_COLLECTION_UI_TEXT_SPECIAL": {
+    "en": "You can obtain a special item\\nfrom the #fc0xfffff660#Grand Collection#fc0xffffffff#.",
+    "zh": "可在#fc0xfffff660#盛大收藏#fc0xffffffff#中\\n获得特殊商品。"
+  },
+  "StringTable.img/SID_COORDI_PRESET_TOOLTIP": {
+    "en": "Character's equip status can be changed after clicking the Apply button. The items equipped on the 1st preset will be automatically equipped on the rest of the presets. 2nd and 3rd presets can be replaced with other items apart from the 1st preset, and you can double-click the automatically equipped items to equip or unequip them.",
+    "zh": "点击“适用”按钮后，即可变更角色的装备状态。装备在1号预设的道具自动装备至其余预设。也可代替2、3号预设中自动装备的1号预设道具装备其他道具，双击自动装备的道具，即可变更为未装备或装备状态。"
+  },
+  "StringTable.img/SID_SHOP_BUYLIMIT_ACCOUNT": {
+    "en": "Can only be purchased #c%d times per account#.",
+    "zh": "#c冒险岛账号的每个大区内只能购买%d次#。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_UNKNOWN": {
+    "en": "This character's information could not be found. Please try again later.",
+    "zh": "当前无法确认该角色的信息。请稍后再试。"
+  },
+  "StringTable.img/SID_DECOMPOSER_BLOCKED_BY_ALONE": {
+    "en": "Cannot be placed in areas only visible to yourself or guild members.",
+    "zh": "无法安装在只有自身或家族成员才能看到的地方。"
+  },
+  "StringTable.img/SID_LOGINTHEME_REGISTER_FAIL_ALREADY_EXIST": {
+    "en": "This theme is already added.",
+    "zh": "已添加的主题。"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_TOOMANYCHANGEINFO": {
+    "en": "Failed to change stats.",
+    "zh": "能力值更改失败。"
+  },
+  "StringTable.img/SID_ADD_FRIEND_ERROR_CURSE": {
+    "en": "Profanity can't be used in nicknames or memos.",
+    "zh": "别名及备注中不得含有敏感词汇。"
+  },
+  "StringTable.img/SID_MANNEQUIN_SAVE_QUESTION_EX_FAILED": {
+    "en": "You didn't enter 'Change,'\\nso the item use was canceled.",
+    "zh": "未输入“变更”\\n已取消使用道具。"
+  },
+  "StringTable.img/SID_FIND_USER_LOCATION_PARTY_DEFAULT": {
+    "en": "Click on a different party member to check their location.",
+    "zh": "点击其他队员可查看位置。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_PAY_COSTS": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知错误失败。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_NICKNAME_CURSE": {
+    "en": "Names cannot contain profanity.",
+    "zh": "名称中不得含有敏感词汇。"
+  },
+  "StringTable.img/SID_HIDDEN_CATCH_KICK": {
+    "en": "You failed to spot the differences 2x in one minute. You will automatically exit.",
+    "zh": "2次都未在1分钟内找出出错的图片，将自动退出。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_INVALID_MEMORIAL_INFO": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知错误失败。"
+  },
+  "StringTable.img/SID_ENCHANT_EXCEPTIONAL_ACHIEVE_ZERO_LEVEL": {
+    "en": "The equipment item has been removed, as there are no more\\nExceptional Hammers for extraction.",
+    "zh": "没有可以提取的卓越之锤，\\n已解除添加的装备道具。"
+  },
+  "StringTable.img/SID_SOUL_STEAL_2": {
+    "en": "Invincibility: %d sec",
+    "zh": "%d秒无敌"
+  },
+  "StringTable.img/SID_CHECK_ACTIVE_STATE_PET_CONFIRM_MULTI": {
+    "en": "Includes the following pet.\\nWould you like to go to the Cash Inventory?\\n",
+    "zh": "包含当前正在装备的以下宠物。\\n是否移动到商城保管箱？\\n"
+  },
+  "StringTable.img/SID_TOOLTIP_GUILD_MASTER_TIMEOUT": {
+    "en": "Since the Guild Leader has not logged in for a long time, you can force-change the Guild Leader at the Guild Base <Hall of Heroes>.",
+    "zh": "家族管理员长时间未登录时，可在家族中心 <英雄公馆>中强制变更家族管理员。"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_CHAOS": {
+    "en": "Chaos",
+    "zh": "混沌"
+  },
+  "StringTable.img/SID_CHAT_BUTTON_LINK": {
+    "en": "Item/Achievement/Emoticon Link",
+    "zh": "道具/成就/表情链接"
+  },
+  "StringTable.img/SID_SKILLSEQUENCE_UNDERTHREESKILLS": {
+    "en": "[Sequence %d] Must have three or more skills.",
+    "zh": "[序列%d]中登记的技能不满3个以上，无法使用。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_SUCCESS_4": {
+    "en": "Uh, you're too good... I don't know if I can win...",
+    "zh": "嗯，找得太准了……能赢吗……"
+  },
+  "StringTable.img/SID_CHARACTER_INFO_NOCHAR": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_PREMIUM_TIME_GIFT": {
+    "en": "프리미엄 PC방 접속 보상",
+    "zh": "专属网吧登录奖励"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_UI_TOOLTIP_NOEFFECT": {
+    "en": "The chasm item effect doesn't apply due to the Emergency Protection Spell.",
+    "zh": "受到临时保护卷轴影响，不适用副本道具效果。"
+  },
+  "StringTable.img/SID_EVENTLIST_LIVEVALUE_BLOCK": {
+    "en": "Unable to load the event list right now. Please try again later.",
+    "zh": "当前无法载入活动列表。请稍后再试。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_RESULT": {
+    "en": "The %s preset has been changed.",
+    "zh": "%s预设已变更。"
+  },
+  "StringTable.img/SID_GAMEMSG_COLORING_PRISM_ALL_CANT_USE": {
+    "en": "You can only use a Coloring Prism Pro can on untradable decoration items. They cannot be used on temporary items, Rings, Pet Equipment, or items that cannot use prisms.",
+    "zh": "专业七彩棱镜只能用于无法交换的装饰道具，无法用于限时道具、无法使用棱镜的道具、戒指、宠物装备道具。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_RESET_ITEM_OPTION": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知错误失败。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_SAMENAME": {
+    "en": "You are already using that guild name.",
+    "zh": "更改的名称不得与当前名称相同。"
+  },
+  "StringTable.img/SID_HONORITEM_RESULT": {
+    "en": "You have gained Honor EXP (+%d)",
+    "zh": "已获得声望 (+%d)"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ASK": {
+    "en": "Do you want to #fcFFE4FF00#use#fcFFFFFFFF# %s?",
+    "zh": "是否#fcFFE4FF00#使用#fcFFFFFFFF#%s？"
+  },
+  "StringTable.img/SID_UI_FRIEND_GROUPNAME_ADD": {
+    "en": "Enter the name of the group you want to add.",
+    "zh": "请输入想要增加的分组名。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_DESC_GRADE": {
+    "en": "Current Rank: %s",
+    "zh": "当前潜能级别：%s"
+  },
+  "StringTable.img/SID_BOSSREWARD_GETALL_PARTIAL_COMPLETE_ALERT": {
+    "en": "Items moved to your inventory: %d\\n\\nAt least one item couldn't be moved to your inventory.\\nPlease check your inventory slots.",
+    "zh": "已将%d个道具移动到道具栏。\\n\\n部分道具无法移动到道具栏中。\\n请确认道具栏。"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_MONTHLYONCE": {
+    "en": "Can be purchased once a month",
+    "zh": "每月可购买1次"
+  },
+  "StringTable.img/SID_MSG_DUPLICATE_OID_1": {
+    "en": "This account is #ccurrently logged in#.",
+    "zh": "#c当前登录的账号#。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK_MONEY": {
+    "en": "Reset Cost: %s Mesos\\n",
+    "zh": "重设费用：%s金币\\n"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_UNKNOWN": {
+    "en": "An unknown error occurred.",
+    "zh": "发生未知错误。"
+  },
+  "StringTable.img/SID_CHATSETTING_FONTCOLOR_CHANGE_ALERT": {
+    "en": "The %s chat font color is already in use. Do you want to change the color of this chat type?",
+    "zh": "已用作%s对话字体颜色。要与该对话互换字体颜色吗？"
+  },
+  "StringTable.img/SID_LOGINTHEME_REGISTER_FAIL_WRITE_WSR": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知原因失败。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_ADVANCE_ALERT_OTHER_PROCESS": {
+    "en": "You cannot do that while in the middle of a task.",
+    "zh": "在进行其他工作时无法进行。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_SEMICOLON": {
+    "en": "Names cannot contain a semicolon (;).",
+    "zh": "无法使用包含(;)的名称。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_INVALID_TOKEN2": {
+    "en": "고객 센터에 문의해 주세요.",
+    "zh": "请咨询客服中心。"
+  },
+  "StringTable.img/SID_ENCHANT_STARFORCE_ACHIEVE_MAX_LEVEL": {
+    "en": "You've completed the requirements\\nfor Star Force Enhancement!",
+    "zh": "已完成所有\\n可进行的星之力强化！"
+  },
+  "StringTable.img/SID_HOME_INVITE_BLACKLIST": {
+    "en": "You cannot send invitations to characters on your blacklist.",
+    "zh": "请移出黑名单中后再邀请。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHKEY_ERROR2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_UNION_BLOCK": {
+    "en": "Legion is unavailable in %s.",
+    "zh": "无法在%s世界使用联盟。"
+  },
+  "StringTable.img/SID_DICE_BUFF_6": {
+    "en": "EXP Obtained: +%d%%",
+    "zh": "经验值获得量增加%d%%"
+  },
+  "StringTable.img/SID_EQUIP_MTSKIN_HUB_CANNOTUSE_ALERT": {
+    "en": "Medal/Title visibility settings\\ncan't be used here.",
+    "zh": "在此处无法使用\\n勋章/称号外形设置功能。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_BAD_FIELD": {
+    "en": "Character presets are unavailable here.",
+    "zh": "无法在这里使用角色预设。"
+  },
+  "StringTable.img/SID_MANNEQUIN_DELETE_ASK": {
+    "en": "#rRemove %s: %s#k\\nIf you'd like to delete the #b%s#k that's saved on the mannequin, please enter #b%s#k on the below entry window.\\n \\n",
+    "zh": "#r删除%s: %s#k\\n若想要删除模特保存的#b%s#k，请在下方输入栏输入#b%s#k。\\n \\n"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_FAIL_EXCEED_DATE": {
+    "en": "Premium Hyper Teleport Rock duration\\ncan be extended up to 1 year.",
+    "zh": "专属世界地图传送的有效期\\n最多可延长至1年。"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_PROGRESS_ALERT": {
+    "en": "You have not met the requirements to start\\nthis quest and cannot view its information.",
+    "zh": "未达到开始条件，\\n无法查看该任务信息。"
+  },
+  "StringTable.img/SID_TEXT_PREMIUM_TELEPORT_DATE_EXPIRE_1": {
+    "en": "The Premium Hyper Teleport Rock is unavailable.",
+    "zh": "当前未使用专属世界地图传送。"
+  },
+  "StringTable.img/SID_TEXT_WORLDMAP_TELEPORT_AVAILABLE": {
+    "en": "Available",
+    "zh": "可使用"
+  },
+  "StringTable.img/SID_INVENTORY_ALCHEMY_BLOCK_MAP_ALERT_ZERO": {
+    "en": "Item extraction/fusion can only be done in town, Ardentmill, or Zero's Temple.",
+    "zh": "仅能在村庄、匠人街或神之子神殿执行道具分解/合成。"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_ASK_EXPIRE_PACKAGE": {
+    "en": "Your selection includes durational items. \\nWould you still like to purchase the item?",
+    "zh": "包含存在使用期限的道具。\\n确定要购买吗？"
+  },
+  "StringTable.img/SID_TOOLTIP_SETLIST_EQUIPPED": {
+    "en": "Equipped",
+    "zh": "穿戴中"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_BLOCK": {
+    "en": "The World Archive is not available right now.",
+    "zh": "现在无法使用世界存档。"
+  },
+  "StringTable.img/SID_MSG_SCRIPTRUN_FAIL": {
+    "en": "You can't do that right now.",
+    "zh": "目前无法进行。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_STAT_FORCED": {
+    "en": "Character presets are unavailable here.",
+    "zh": "无法在这里使用角色预设。"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_FAIL_TIMEOUT": {
+    "en": "Search timed out. Reselect the areas and/or members, then try again.",
+    "zh": "已超出探索时间。请重新选择配置区域或攻击队队员，再次尝试。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_SUCCESS": {
+    "en": "Expression face accessory fusion complete.",
+    "zh": "表情脸饰合成完毕。"
+  },
+  "StringTable.img/SID_SKILLSEQUENCE_LAYOUT_ASK": {
+    "en": "Saving will overwrite the existing sequence. Are you sure you want to save?",
+    "zh": "保存布局后，已登记的序列可能被删除。仍要保存吗？"
+  },
+  "StringTable.img/SID_UNIONROID_COSTUME_COUPON_BLOCK": {
+    "en": "You cannot change the face, hair, or skin of Legionroids.",
+    "zh": "联盟机器人无法变更整形、发型、皮肤。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_IS_MASTER_ACCOUNT": {
+    "en": "This character's information could not be found. Please try again later.",
+    "zh": "当前无法确认该角色的信息。请稍后再试。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_BLOCK_ITEM_SORT": {
+    "en": "Cannot sort while resetting Potential.",
+    "zh": "重新设置潜能时，无法排列。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_LUCKY": {
+    "en": "Golden energy is overflowing.\\nChase after this mysterious energy.",
+    "zh": "到处弥漫着黄金气息。\\n循着未知的气息进去吧。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_ENCOUNTER": {
+    "en": "You'll make a special connection with someone in the Interloper stage.",
+    "zh": "在阿兹摩斯的异邦人关卡里，将会遇到特别的缘分。"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_2_2": {
+    "en": "Soul",
+    "zh": "灵魂结晶"
+  },
+  "StringTable.img/SID_BUFFSEQUENCE_UNDERTHREE_SAVE": {
+    "en": "Sequence %d does not have 3 or more buff skills or items, and cannot be used.",
+    "zh": "[序列%d]中登记的增益技能或道具不满3个以上，无法使用。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_UNIT_MESO": {
+    "en": "x100M",
+    "zh": "亿金币"
+  },
+  "StringTable.img/SID_GAMEMSG_NAVI_CANT_FIND_REWARDMOB": {
+    "en": "You cannot search destinations\\nwith this quest item.",
+    "zh": "无法通过该任务的所需道具\\n搜索目的地。"
+  },
+  "StringTable.img/SID_NOTICE_REMOTE_PLAY_DAILY_MOB_KILL_OVER": {
+    "en": "You have defeated the maximum amount of enemies you can in daily remote play.\\nIf you continue hunting today, you will be unable to obtain any more EXP or items.",
+    "zh": "在每日远程游戏环境中尽可能消灭了所有怪物。\\n今日野外狩猎时无法再获得经验值、道具。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_LIVEVALUE": {
+    "en": "You can't do that right now. Please try again later.",
+    "zh": "当前无法使用，请稍后重试。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NEXONPLAY_UNDERINSPECTION2": {
+    "en": "점검 종료 후 다시 시도해 주세요.",
+    "zh": "请在维护结束后重新尝试。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK_COSTITEM": {
+    "en": "Used Item: %s %d\\n",
+    "zh": "使用道具：%d个%s\\n"
+  },
+  "StringTable.img/SID_EQUIP_OPTION_NO_DIFF": {
+    "en": "There are no stats for the changed item.",
+    "zh": "没有已变更的道具属性。"
+  },
+  "StringTable.img/SID_LOGIN_CHAR_INFO_CAN_MAKE_CHAR": {
+    "en": "Click to create a character of the relevant job class (#c%s#).",
+    "zh": "点击后可创建相应职业系(#c%s#) 角色。"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_NORMAL": {
+    "en": "Nickname: This is the General Chat font color.",
+    "zh": "昵称：普通对话的字体颜色。"
+  },
+  "StringTable.img/SID_LOGIN_CHAR_INFO_NEED_UPDATE_ATK_POWER": {
+    "en": "You need to update your Combat Power by logging in with the relevant character.",
+    "zh": "需登录相应角色更新战斗力。"
+  },
+  "StringTable.img/SID_GATHER_LOW_MOB_COUNT": {
+    "en": "You can harvest or mine after defeating 1,000 enemies near your level.",
+    "zh": "消灭1000只等级范围怪物后可进行采集或采矿。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_TAX": {
+    "en": "Fee",
+    "zh": "手续费"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_TRY_NEXT_TIME": {
+    "en": "Try again later.",
+    "zh": "请稍后再试。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_TRADEBLOCK": {
+    "en": "Untradable even if purchased with NX",
+    "zh": "即使用冒险券购买也无法与他人交换"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_NOCHANGE": {
+    "en": "Request processing failed. There are no changes.",
+    "zh": "没有变更事项，无法处理请求。"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_NOT_FOUND": {
+    "en": "That emoticon has been deleted and cannot be used.",
+    "zh": "表情已删除，无法使用。"
+  },
+  "StringTable.img/SID_GAMEMSG_ONECARD_EXIT": {
+    "en": "If you forfeit the game, it will be counted as a loss\\nand you will be unable to play another game for 10\\nminutes. Are you sure you want to forfeit?",
+    "zh": "放弃游戏时将按失败处理，\\n同时15分钟内不能使用游戏匹配登记。\\n确定要退出吗？"
+  },
+  "StringTable.img/SID_CHAT_CMD_DUPLICATE": {
+    "en": "That chat shortcut is registered as %s.",
+    "zh": "%s在聊天缩略语中使用的命令语。"
+  },
+  "StringTable.img/SID_BOSS_RECORD_CLEAR_MONTH": {
+    "en": "Monthly Clear Count",
+    "zh": "月通关次数"
+  },
+  "StringTable.img/SID_UNIONAUTOSETTING_MSG_WARNING_EXCESS": {
+    "en": "You can't select more members.",
+    "zh": "无法选择更多攻击队队员。"
+  },
+  "StringTable.img/SID_NOTICE_PARCEL_GO_TO_DEWEY": {
+    "en": "See Duey in town.",
+    "zh": "去找村庄里的剧情角色杜宜吧。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_INVALID_TARGET_ITEM": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知错误失败。"
+  },
+  "StringTable.img/SID_TOOLTIP_EVENTLIST": {
+    "en": "Check the active events here.",
+    "zh": "可查看进行中的活动。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_EXISTENTNAME": {
+    "en": "There is already a guild with that name in your world.",
+    "zh": "该世界内存在同名家族。"
+  },
+  "StringTable.img/SID_QUICK_MOVE_DISABLE": {
+    "en": "This feature is not available right now.",
+    "zh": "当前无法使用该功能。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_ENCHANT": {
+    "en": "#fcFFE4FF00#Consumed Arcane Energy: %d#k\\n\\n\r\nAttempt the Arcane Core enhancement?",
+    "zh": "#fcFFE4FF00#消耗的结界能量 %d个#k\\n\\n\r\n确定尝试强化结界之核？"
+  },
+  "StringTable.img/SID_REDACCOUNT_WARNING_DROP_ITEM": {
+    "en": "The account currently in use is a #eRed Account#n.\\nDropped items#ecannot be restored#n\\nand #ewill vanish regardless of their tradability#n.\\nDo you still want to drop the item?",
+    "zh": "当前登录账号为#e红色账号#n状态。\\n若丢弃道具则#e无法恢复#n，\\n#e无论能否交换，都将消失#n。\\n确定要丢弃吗？"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_CASHSHOP_EXCHANGEABLE_ONCE": {
+    "en": "Tradable once before it is used",
+    "zh": "使用前可与他人交换1次"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_PROGRESS_QUEST": {
+    "en": "You cannot start this quest,\\nas you haven't completed its prerequisite quests.",
+    "zh": "未完成前置任务，\\n无法开始该任务。"
+  },
+  "StringTable.img/SID_CHAT_BUTTON_EMOTICON": {
+    "en": "Emoticons",
+    "zh": "表情"
+  },
+  "StringTable.img/SID_PLATINUMAPPLE_UI_TEXT_NORMAL": {
+    "en": "#fc0xff9ff9ff#Platinum Apple#fc0xffffffff#, the fruit of the gods, glimmers with power.",
+    "zh": "神之果实，#fc0xff9ff9ff#白金苹果#fc0xffffffff#发挥\\n神秘力量"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_SELL_REQUEST_PRICE": {
+    "en": "Requested Price",
+    "zh": "申请出售价格"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_GUILD": {
+    "en": "Nickname: This is the Guild Chat font color.",
+    "zh": "昵称：家族对话的字体颜色。"
+  },
+  "StringTable.img/SID_ASK_MONSTER_LIFE_MOVE_FOR_REWARD": {
+    "en": "Move to this farm to get your reward?",
+    "zh": "是否前往该农场领取奖励？"
+  },
+  "StringTable.img/SID_TRUNK_AUTOMOVE_FAIL_ALERT": {
+    "en": "Your Storage Room is full.",
+    "zh": "仓库中没有空位，无法移动。"
+  },
+  "StringTable.img/SID_BEAUTY_RESULT_COLOR_LENS": {
+    "en": "The eye color has been changed as you selected.",
+    "zh": "已变更为所选眼睛颜色。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_IN_BLOCK_FIELD": {
+    "en": "This character's information could not be found. Please try again later.",
+    "zh": "当前无法确认该角色的信息。请稍后再试。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REACTOR": {
+    "en": "Eat fruit to heal all abnormal statuses and recover HP and MP.",
+    "zh": "食用芬芳果实，所有异常状态均得到治愈，血量与魔量也得以恢复。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_FURNITURE_FLIP": {
+    "en": "Furniture has been flipped by the reversion.",
+    "zh": "已通过还原调转家具。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EQUIP_HIGH": {
+    "en": "Do you want to extract the energy of\\nthe equipped #fcFFE4FF00##e%s (+%d)#k#n \\nand equip\\nthe #fcFFE4FF00##e%s#k#n?\\n\\n\r\n\r\nThe energy previously extracted from the Arcane Core\\nwill disappear.\r\n\\n\\n#fcFFE4FF00#Obtained Arcane Energy: %d#k",
+    "zh": "是否要提取正在装备的\\n\r\n\r\n#fcFFE4FF00##e%s (+%d)#k#n的能量，\r\n\r\n\\n并装备您持有的\r\n\r\n#fcFFE4FF00##e%s#k#n？\\n\\n\r\n\r\n\r\n\r\n被提取能量的\\n\r\n\r\n结界之核将消失。\r\n\r\n\r\n\\n\\n#fcFFE4FF00#获得的结界能量：%d个#k"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_INVALID_COST": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知错误失败。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_TOKEN_ERROR1": {
+    "en": "인증 결과 오류가 발생하였습니다.",
+    "zh": "验证结果出现错误。"
+  },
+  "StringTable.img/SID_UI_FRIEND_GROUP_EDIT_CLOSE": {
+    "en": "Your changes may not be saved.\\nDo you really want to exit?",
+    "zh": "变更内容可能未保存。\\n确定要结束吗？"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_ALREADY_REG4": {
+    "en": "다른 컴퓨터에서 등록을 다시 시도해 주세요.",
+    "zh": "请在其他电脑上重新尝试等级。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_ASK_NOT_SAVE_MSG": {
+    "en": "Close without saving your changes?",
+    "zh": "编辑中的内容尚未保存，确定要退出吗？"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_SERIALCODE_ERROR1": {
+    "en": "로그인한 #c넥슨플레이의 시리얼번호가 일치하지 않습니다.#",
+    "zh": "登录的#c序号不一致。#"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_BAD_FIELD_UNION": {
+    "en": "Legion presets are unavailable here.",
+    "zh": "无法在这里使用联盟预设。"
+  },
+  "StringTable.img/SID_HUNTEVENT_MODE_CHANGE_AUTO": {
+    "en": "The %s skill has switched to auto mode.",
+    "zh": "%s技能已变更为自动模式。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_CASHSHOP_RANDOMITEM": {
+    "en": "Double-click this item in the cash inventory to use it. Boxes cannot be traded.\\nRewards obtained from boxes are tradable once before they are used if purchased with NX.",
+    "zh": "可在商城保管箱中双击使用，箱子无法交换。\\n如果用冒险券购买，从箱子中获得的奖励品在使用前可与他人交换，仅限1次。"
+  },
+  "StringTable.img/SID_TOOLTIP_CASHITEM_PRISM_CANT": {
+    "en": "Cannot Use Prisms",
+    "zh": "无法使用棱镜"
+  },
+  "StringTable.img/SID_CHARACTERINFO_CUSTOMBG_REGISTER_FAIL_SLOT_MAX": {
+    "en": "No available background slots.",
+    "zh": "没有可保存的自定义背景栏位。"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_NOMOVETOLOCKER": {
+    "en": "Cannot move to Cash Inventory",
+    "zh": "无法移动到商城保管箱"
+  },
+  "StringTable.img/SID_UI_FRIEND_ENTER_GROUPNAME_MOVE": {
+    "en": "Select which group to move them to.",
+    "zh": "请选择要移动的分组。"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_EXPIREONLOGOUT": {
+    "en": "This item will disappear once the connection ends.",
+    "zh": "退出登录时消失的道具"
+  },
+  "StringTable.img/SID_SHOP_ALERT_ENTER_BUY_COUNT": {
+    "en": "Enter how many you want to purchase.",
+    "zh": "请输入要购买的数量。"
+  },
+  "StringTable.img/SID_VIP_BENEFIT_EXPIRE_5MIN": {
+    "en": "The VIP Membership effect has 5 min remaining.",
+    "zh": "VIP会员效果的有效时间剩余5分钟。"
+  },
+  "StringTable.img/SID_NOTICE_NAVIGATION_CONFIRM": {
+    "en": "Begin navigation?",
+    "zh": "是否开始导航？"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_NEXONPLAY_NOT_EXIST2": {
+    "en": "#c일치하지 않습니다.# 넥슨플레이 상태를 확인해 주세요.",
+    "zh": "#c不一致。#请确认状态。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_WARNING_SOUL_WEAPON": {
+    "en": "The Soul Weapon's Soul Gauge will be reset.",
+    "zh": "重置灵魂武器的灵魂能量值。"
+  },
+  "StringTable.img/SID_HEXASKILL_CORE_ENFORCE": {
+    "en": "Enhance",
+    "zh": "强化"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_LEVEL_ABILITY": {
+    "en": "Ability presets are unavailable under Lv. 50.",
+    "zh": "等级不足50时无法使用内在能力预设。"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_EASY": {
+    "en": "Easy",
+    "zh": "简单"
+  },
+  "StringTable.img/SID_MQTYPE_SELECT_EX": {
+    "en": "#e- Enter '%s':#n Stores mannequin in the %s space.\\n",
+    "zh": "#e- '%s' 输入:#n将模特保管至%s空间\\n"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_BLOCK_ITEM_EQUIP": {
+    "en": "Cannot equip or unequip\\nduring a Potential Reset.",
+    "zh": "重新设置潜能时，\\n无法装备或解除。"
+  },
+  "StringTable.img/SID_HOME_NOT_CREATED": {
+    "en": "Please create a Maple Home first.",
+    "zh": "请创建冒险岛小屋。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_LEAVE_WITHOUT_SAVE": {
+    "en": "Do you want to save your changes?",
+    "zh": "是否保存变更后的内容？"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_MHP": {
+    "en": "Max HP",
+    "zh": "最大血量"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_DAMR": {
+    "en": "Damage",
+    "zh": "伤害"
+  },
+  "StringTable.img/SID_BOSSENTER_ENTER_YESNO": {
+    "en": "Enter\\n<%s (%s)>?",
+    "zh": "是否要进入\\n<%s (%s)>？"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_ALREADY_REG2": {
+    "en": "이름을 수정하려면 삭제 후 다시 등록해 주세요.",
+    "zh": "如果想要修改名称，请删除后重新登记。"
+  },
+  "StringTable.img/SID_MANNEQUIN_SAVE_QUESTION_EX_TARGET_NOMARL": {
+    "en": "Character",
+    "zh": "角色"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_ALREADY_OPENED_REMOTE_UI": {
+    "en": "This character information is being searched.",
+    "zh": "正在确认该角色的信息。"
+  },
+  "StringTable.img/SID_BAG_ERROR_UNIVERSE": {
+    "en": "You cannot open the bag here.",
+    "zh": "无法在这里使用背包UI。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_NO_SPECIAL_LETTER2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_SECURITY_NOW_RED_PC_FRESH_USER": {
+    "en": "Warning! Red PC detected! Trade restrictions will be put into place!",
+    "zh": "危险！红色PC上线！将禁止交易！"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_FAIL": {
+    "en": "Failed to purchase. Please try again later.",
+    "zh": "购买失败。请稍后再试。"
+  },
+  "StringTable.img/SID_EMOTICON_CMD_ERROR_SYSTEM_CMD": {
+    "en": "A command scheduled by the %s system.",
+    "zh": "该命令语已在%s系统中预约。"
+  },
+  "StringTable.img/SID_EMOTICON_CMD_ERROR_SPACE": {
+    "en": "Spaces cannot be included.",
+    "zh": "不能含有空格。"
+  },
+  "StringTable.img/SID_ENCHANT_EQUIP_CANT_USE_ON_COST_ITEM": {
+    "en": "The equipment item has been removed, as it cannot be used with the selected material item.",
+    "zh": "添加的装备无法使用所选货币，已解除添加。"
+  },
+  "StringTable.img/SID_EQUIP_MTSKIN_LIVEVALUE_CANNOTUSE_ALERT": {
+    "en": "Medal/Title visibility settings\\ncan't be used right now.",
+    "zh": "当前无法使用\\n设置勋章/称号外形功能。"
+  },
+  "StringTable.img/SID_TOOLTIP_ITEM_EXPIREONNONPREMIUMLOGIN": {
+    "en": "This item will disappear if you don't log in from a PC Cafe.",
+    "zh": "在非网吧的地方登录时消失的道具"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_AMAZINGHYPER": {
+    "en": "Items that used a Miraculous Equip Scroll\\ncannot be added.",
+    "zh": "使用惊奇装备强化卷轴的道具\\n无法添加。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SKILL_TWO_SPECIAL_POTION": {
+    "en": "You can't use a Smithing skill due to having selected #c2# Boost Potions.",
+    "zh": "已选择#c2个#秘药道具，无法使用武器精炼技能。"
+  },
+  "StringTable.img/SID_TOOLTIP_LUCKY_ITEM_HELP": {
+    "en": "#c%s#%s will be applied for all sets with three or more parts. However only 1 lucky item will have the effect applied, even when equipping 2 or more lucky items.",
+    "zh": "穿戴3个部位以上的所有套装认可#c%s#%s。注意，装备两个以上幸运道具时，仅应用一个幸运道具的效果。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_PERMANANTLYATTRIBUTED": {
+    "en": "Items with a Mark of Binding applied can't be added.",
+    "zh": "无法添加应用绑定标记的道具。"
+  },
+  "StringTable.img/SID_BOSSENTER_ENTER_YESNO_PRACTICEMODE": {
+    "en": "Enter\\n<%s (%s)> (Practice Mode)?",
+    "zh": "是否要进入\\n<%s (%s)>（练习模式）？"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_AVERAGE_TRADED_PRICE": {
+    "en": "Average Price",
+    "zh": "平均缔结价格"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIPT_MESO": {
+    "en": "Amount Claimed",
+    "zh": "已领取金额"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_NOT_IN_GAME": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_MANNEQUIN_HAIR_COOL_TIME": {
+    "en": "Cannot complete your action right now.\\nPlease try again after %d seconds.",
+    "zh": "现在无法尝试。\\n请%d秒后重试。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_DISABLED_TOOLTIP_3": {
+    "en": "This stat is already equipped on the same Node.",
+    "zh": "该能力值已适用于相同核心。"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE1_B": {
+    "en": "Reduces the erosion built up when switching spaces with Spirit Purification. Restores platforms that dissolved into the subconscious.",
+    "zh": "通过净化气息切换空间时增加的侵蚀数值减少，恢复沉入潜意识的踏板。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_RAID_CANNOT_TAG": {
+    "en": "You can't change Champions right now. Please try again later.",
+    "zh": "无法更换当前冠军。请稍后再试。"
+  },
+  "StringTable.img/SID_INVENTORY_FILTER_BLOCKFUNCTION_ALERT": {
+    "en": "This feature cannot be used while a Decoration tab filter is active.",
+    "zh": "装饰标签筛选正在生效，无法使用该功能。"
+  },
+  "StringTable.img/SID_HOME_MAX_PLACE_COUNT_NOTICE": {
+    "en": "The current home theme can hold up to %d pieces of furniture.",
+    "zh": "最多可在当前主题中布置%d个家具。"
+  },
+  "StringTable.img/SID_DI_ERREQUIP_CASHRINGEXPRATE": {
+    "en": "You can only equip one kind of Boost Ring.",
+    "zh": "仅能装备1个增长戒指类的戒指。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHFAIL_OVERTRY2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EXTRACT": {
+    "en": "Do you want to extract Arcane Energy from the selected Arcane Cores?\\n\\n\r\n\r\nArcane Cores disappear after their\\nenergy is extracted.\r\n\\n\\n#fcFFE4FF00#Obtained Arcane Energy: %d#k",
+    "zh": "确定提取登记的所有结界之核的能量并获得结界能量吗？\\n\\n\r\n\r\n被提取能量的结界之核\\n将消失。\r\n\\n\\n#fcFFE4FF00#获得的结界能量：%d个#k"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_MEMO_CURSE": {
+    "en": "Profanity can't be used in memos.",
+    "zh": "不可以在备注中使用脏话。"
+  },
+  "StringTable.img/SID_WORLDMAP_NAVI_CURRENT_MAP": {
+    "en": "The area you are currently in.",
+    "zh": "此为当前所处地区。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_ADVANCE_ALERT_RANKMAX": {
+    "en": "This Champion is already max rank.",
+    "zh": "已达到最高级别冠军。"
+  },
+  "StringTable.img/SID_TOOLTIP_SETLIST_NOT_EXIST": {
+    "en": "(None)",
+    "zh": "（无）"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_IGNOREMOBPDPR": {
+    "en": "Ignore Defense",
+    "zh": "无视防御率"
+  },
+  "StringTable.img/SID_MANNEQUIN_SKIN_SAVE_QUESTION_EX": {
+    "en": "\\n#r#e#fs15#[Caution] This skin hasn't been saved to the Beauty Salon.#n#fs12# \\n#kIf you continue, your #rcurrent %s character's skin will #edisappear.#n\\n%s #fs12##n#b\\nIf you'd still like to use '%s'#k x1 to change the skin of %s,\\r\\nplease enter #e#b%s#k#n in the box below.",
+    "zh": "\\n#r#e#fs15#[警告]该“皮肤”未保存于模特身上。#n#fs12# \\n#k若继续操作，#r目前%s的皮肤#e将会消失。#n\\n%s #fs12##n#b\\n若您希望消耗1个“%s”#k继续变更%s的皮肤，请下方输入栏中输入#e#b%s#k#n。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_UNREGISTER_ALERT_COMMON": {
+    "en": "An unknown error has occurred. Please try again later.",
+    "zh": "发生未知错误，请稍后再试。"
+  },
+  "StringTable.img/SID_HOME_RESETALL_FURNITURE_ALERT": {
+    "en": "All of your home's furniture will be placed in storage.\\nCertain furniture items may have the items displayed on them removed.\\nAre you sure you want to reset?",
+    "zh": "将清除布置的所有家具。\\n保存在部分家具中的信息可能会被一并清除。\\n确定要初始化吗？"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_EXPIRED": {
+    "en": "That emoticon has expired and cannot be used.",
+    "zh": "表情已到期，无法使用。"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_UI_FAIL": {
+    "en": "추천 키세팅 정보를 받아오지 못했습니다.\\n잠시 후에 다시 시도해주세요.",
+    "zh": "推荐按键设置信息接收失败。\\n请稍后再试。"
+  },
+  "StringTable.img/SID_CHARACTERINFO_CUSTOMBG_REGISTER_FAIL_WRITE_QREX": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知原因失败。"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_WHISPER": {
+    "en": "Nickname >> This is the Whisper font color.",
+    "zh": "昵称 >> 悄悄话字体颜色。"
+  },
+  "StringTable.img/SID_GAMEMSG_COLORING_PRISM_EFFECT_CANT_USE": {
+    "en": "Weapon Effect Prisms can only be used on untradable decoration weapon items that include effects, and cannot be used on duration items or items that cannot have prisms applied.",
+    "zh": "武器特效棱镜只能用于包括特效的无法交换装饰武器道具，无法用于限时、无法使用棱镜的道具。"
+  },
+  "StringTable.img/SID_ZERO_DESTINYWEAPON_CREATE_WORLDMSG": {
+    "en": "%s has become the master of the Destiny Weapon, strengthened by the Adversary's Determination to defy fate.",
+    "zh": "%s成为了含有超越命运的对抗者的决心的命运武器的主人。"
+  },
+  "StringTable.img/SID_INVENTORY_SHOP_ALREADY_OPEN_ALERT": {
+    "en": "Another shop is already open.",
+    "zh": "已有打开的其他商店UI。"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_LIMIT_FIELD": {
+    "en": "현재 맵에서는 사용할 수 없는 기능입니다.",
+    "zh": "当前无法在地图中使用该功能。"
+  },
+  "StringTable.img/SID_GAMEMSG_ONECARD_TIMEOUTMAX": {
+    "en": "You have not played your cards 5 or more times within the time limit, so the game will be counted as a loss. You cannot participate in another game for 10 minutes.",
+    "zh": "规定时间内出牌次数未超过5次，已按失败处理。15分钟内不能参加游戏。"
+  },
+  "StringTable.img/SID_HOME_ENTER_PHOTOMODE_ERROR_EXCHANGE": {
+    "en": "You cannot do that while trading.",
+    "zh": "交换中无法进行。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_IP_ERROR1": {
+    "en": "알 수 없는 오류가 발생하였습니다.",
+    "zh": "发生未知错误。"
+  },
+  "StringTable.img/SID_HOME_MANNEQUIN_CHANGE_ALERT": {
+    "en": "The items displayed on the mannequin will be removed. Remove mannequin?",
+    "zh": "保存的外形信息将消失，确定要解除吗？"
+  },
+  "StringTable.img/SID_EMOTICON_GROUP_FAVORITE": {
+    "en": "View emoticons you've set as Favorites.",
+    "zh": "可集中查看收藏的表情。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_SUCCESS": {
+    "en": "Potential reset.",
+    "zh": "已成功重新设置潜能。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_RAID_DEBUFF_ACID": {
+    "en": "Max acid stacks deal continuous damage and reduces healing.",
+    "zh": "酸性叠加达到最大值，恢复效果降低，每秒受到伤害。"
+  },
+  "StringTable.img/SID_PRESET_ERROR_DEAD": {
+    "en": "The preset can't be changed while incapacitated.",
+    "zh": "死亡后，无法变更预设。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_TRADE_GLOBAL_MARKET": {
+    "en": "End Auction House Trade",
+    "zh": "冒险岛拍卖场交易结束"
+  },
+  "StringTable.img/SID_HOME_NOT_AVAILABLE_SERVER_TYPE": {
+    "en": "You cannot use that in the current world.",
+    "zh": "无法在当前世界里使用。"
+  },
+  "StringTable.img/SID_DI_ASK_DRESS_UP_CASH_EQUIP": {
+    "en": "Which of Angelic Buster's modes would you\\nlike to equip the cash item for?",
+    "zh": "爆莉萌天使可指定所选现金道具\\n装备的模式类型。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_FAIL_3": {
+    "en": "Over here, not there! Haha!",
+    "zh": "不是那边，是这边！哈哈！"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_LONG_NAME": {
+    "en": "That name exceeds the character limit.",
+    "zh": "该名称超过字数限制，无法使用。"
+  },
+  "StringTable.img/SID_LOGINTHEME_REMOVE_SUCCESS": {
+    "en": "The character select theme has been extracted.",
+    "zh": "已提取角色选择窗主题。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_COMMON": {
+    "en": "An unknown error has occurred. Please try again later.",
+    "zh": "发生未知错误，请稍后再试。"
+  },
+  "StringTable.img/SID_MOVE_BOSSWAITINGFIELD_ERR_STAUS": {
+    "en": "You cannot move in your current state.\\nPlease try again later.",
+    "zh": "当前处于无法移动状态。\\n请稍后重试。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_UNKNWON_ERR1": {
+    "en": "알 수 없는 오류입니다.",
+    "zh": "未知错误。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_CANNOT_USE_BOTH": {
+    "en": "You've already selected an #citem of the same type#.",
+    "zh": "已选择#c同一种类的道具#。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SKILL_NOT_EQUIP_ARTISAN": {
+    "en": "Usable by a Smithing #cCraftsman#.",
+    "zh": "只有装备制作#c工匠#才可使用。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_ARTIFACT_MISSON_READY": {
+    "en": "Artifact Mission Reward",
+    "zh": "神器任务完成奖励"
+  },
+  "StringTable.img/SID_MANNEQUIN_EMPTY_NAMETAG": {
+    "en": "Mannequin can be stored.",
+    "zh": "可保管模特"
+  },
+  "StringTable.img/SID_DICE_BUFF_2": {
+    "en": "Defense: +%d%%",
+    "zh": "防御力提高%d%%"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_GUILD": {
+    "en": "Chat emoticons cannot be used in guild chat.",
+    "zh": "无法对家族使用聊天表情。"
+  },
+  "StringTable.img/SID_MAPLESCHEDULER_EXP_ALREADY_GET_TOOLTIP": {
+    "en": "You have already claimed today's EXP rewards. \\n#c(Character: %s)#",
+    "zh": "今天已领取经验值奖励。\\n#c（领取角色： %s）#"
+  },
+  "StringTable.img/SID_EMOTICON_EXPIRE": {
+    "en": "The %s chat emoticon has been expired and will be deleted.",
+    "zh": "%s聊天表情到期，将删除该表情。"
+  },
+  "StringTable.img/SID_TRUNK_MESOOUT_FULL_FAIL_ALERT": {
+    "en": "You have reached the maximum amount of Mesos that can be stored\\nin your inventory.",
+    "zh": "道具栏中的金币达到最大限制，\\n无法再寻找金币。"
+  },
+  "StringTable.img/SID_CHARACTERBOUND_ADDITIONALEPIC_ALERT": {
+    "en": "Mesos are used when\\nresetting #fcFFE4FF00#Bonus Potential#fcFFFFFFFF#.\\n\\nIf the #fcFFE4FF00#Bonus Potential#fcFFFFFFFF# of items with a\\n#fcFFE4FF00#Mark of Binding#fcFFFFFFFF# is Epic or higher,\\nthe rank increase guarantee and\\nrank increase chance won't be applied upon reset.\\n\\nDo you really want to reset the %s item's\\n#fcFFE4FF00#Bonus Potential#fcFFFFFFFF#?",
+    "zh": "重设#fcFFE4FF00#附加潜能#fcFFFFFFFF#时\\n使用金币。\\n\\n应用#fcFFE4FF00#绑定标记#fcFFFFFFFF#的道具\\n如果#fcFFE4FF00#附加潜能#fcFFFFFFFF#为A级及以上，\\n重设时不应用等级提升保障次数\\n和品级提升概率。\\n\\n确定重设%s道具的\\n#fcFFE4FF00#附加潜能#fcFFFFFFFF#吗？"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SPECIALPOTION_USE_EQUIP_EFFECT": {
+    "en": "You can only use #c1# Boost Potion if you use a Smithing skill.",
+    "zh": "使用武器精炼技能后，只能使用#c1个#秘药道具。"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_PROGRESS_MAP": {
+    "en": "This quest can only be started in certain maps.",
+    "zh": "仅能在特定地图进行的任务。"
+  },
+  "StringTable.img/SID_TRUNK_AUTOMOVE_COMPLETE_ALERT": {
+    "en": "Items moved to your Storage Room: %d",
+    "zh": "已将%d个道具移动到仓库。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_SUCCESS_2": {
+    "en": "Oh my, you found me very quickly!",
+    "zh": "天哪，你居然这么快就找到了！"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_FULL_MACHINE2": {
+    "en": "등록된 PC개수를 확인 후 다시 시도해 주세요.",
+    "zh": "请确认登记的PC个数后重新尝试。"
+  },
+  "StringTable.img/SID_KARMA_MSG_ENABLEITEM": {
+    "en": "#c-Items that can be used-#",
+    "zh": "#c-我的可用道具-#"
+  },
+  "StringTable.img/SID_HEXASKILL_CORE_ACTIVATE": {
+    "en": "Gain Skill",
+    "zh": "获得技能"
+  },
+  "StringTable.img/SID_NOTICE_PREMIUM_TELEPORT_BUY_FAIL_MAPLE_POINT": {
+    "en": "Not enough Maple Points.",
+    "zh": "抵用券不足。"
+  },
+  "StringTable.img/SID_MAINQUEST_DESC": {
+    "en": "Click #fcFFF9BA05#%s #fcFFFFFFFF# to start this quest.\\nRight-click to view the quest information.",
+    "zh": "#fcFFF9BA05#%s #fcFFFFFFFF#\\n点击后将进行相应任务。\\n也可通过右击鼠标查看任务信息。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_RESET_ALERT": {
+    "en": "%s's enhancement level has been reset.",
+    "zh": "%s的强化等级已全部初始化。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_SLOT_DISABLED": {
+    "en": "Champions cannot be assigned to locked slots.",
+    "zh": "栏位尚未解锁，无法登记冠军。"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_4_5": {
+    "en": "Coins",
+    "zh": "纪念币"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_ADDITIONAL_POTENTIAL_DESC_GRADE": {
+    "en": "Current Bonus Potential Rank: %s",
+    "zh": "当前附加潜能级别：%s"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_CONFIRM_PERIOD": {
+    "en": "Expires in: %d days",
+    "zh": "%d天以内可使用"
+  },
+  "StringTable.img/SID_BALDRIX_USE_PORTAL_NOT_ENOUGH_TIME_LEFT": {
+    "en": "Can't create the portal while Baldrix is gathering magic.",
+    "zh": "瓦尔德里克斯的魔力正在汇聚，无法生成传送口。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_UNIVERSE": {
+    "en": "Character presets are unavailable here.",
+    "zh": "无法在这里使用角色预设。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_FURNITURE_DELETE": {
+    "en": "Unsaved furniture has been removed by the reversion.",
+    "zh": "已通过还原删除添加的家具。"
+  },
+  "StringTable.img/SID_CHARACETER_PRESET_ERR_WEAPON_RING": {
+    "en": "You can't change weapons or equipment presets during the Weapon Jump (S, D, I, and L) Ring skill duration.",
+    "zh": "因武器增益-(S,D,I,L)戒指技能持续时间生效时无法变更武器，所以无法变更装备预设。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_CONFIRM": {
+    "en": "Do you want to transfer the %s's stats\\nand upgrade to a Plasma Heart?",
+    "zh": "是否继承%s的能力值，\\n用等离子之心升级？"
+  },
+  "StringTable.img/SID_SOUL_STEAL_1": {
+    "en": "100% chance to block and reflect %d%% damage",
+    "zh": "有100%的概率防御，反射防御伤害的%d%%"
+  },
+  "StringTable.img/SID_SKILL_TAB_TOOLTIP_1": {
+    "en": "Must complete the #job advancement quest# to use.",
+    "zh": "必须完成#转职任务#才能使用。"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE3_BLACK": {
+    "en": "Reduces the erosion built up when Limbo changes form by enveloping you in the power of Spirit Purification, prevents erosion from building further even in eroded areas, and removes Polluted Areas.",
+    "zh": "净化气息笼罩全身，变更姿势时增加的侵蚀数值减少，侵蚀区域中的侵蚀数值也不会增加，污染地带消失。"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_CONFIRM_EXPIRE_PACKAGE": {
+    "en": "You selection includes durational items.",
+    "zh": "包含存在使用期限的道具。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_RAID_DEBUFF_FROZEN": {
+    "en": "Max ice stacks greatly reduces your Speed.",
+    "zh": "寒气叠加达到最大值，移动速度大幅降低。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_COLOR_CHANGED": {
+    "en": "[%s]'s skin color has changed.",
+    "zh": "[%s]的皮肤颜色已变更。"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_NO_SPECIAL_LETTER1": {
+    "en": "#c특수문자#는 사용할 수 없습니다.",
+    "zh": "无法使用#c特殊文字#。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_MESO_VEHICLE": {
+    "en": "Character presets are unavailable right now.",
+    "zh": "当前无法使用角色预设。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIVE_SELL_MESO_FORMAT": {
+    "en": "You claimed 100M x%s Mesos. (Deposit refund)",
+    "zh": "已领取%s亿金币。（返还预付款）"
+  },
+  "StringTable.img/SID_TOOLTIP_EXCHANGABLEONCE_ITEM_CASHEQUIP": {
+    "en": "Tradable once before equipping (Untradable once equipped)",
+    "zh": "装备前可交换1次（装备后无法交换）"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_SAME_EMOTION": {
+    "en": "This expression face accessory is the same as\\nthe default expression set to the decoration face accessory.",
+    "zh": "该表情脸饰与装饰脸饰中设置的\\n基本表情相同。"
+  },
+  "StringTable.img/SID_USE_CASH_ITEM_DLG_ASK_MOVE_TO_CASH_SHOP": {
+    "en": "You don't have enough.\\nWould you like to go to the Cash Shop\\nto purchase %s?",
+    "zh": "持有数量不足。\\n是否前往商城\\n购买%s？"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE2_D": {
+    "en": "Spirit Purification has laid low a section of the Soul Wall.",
+    "zh": "部分邪念之墙因净化气息消失。"
+  },
+  "StringTable.img/SID_HEXAMATRIX_MSG_REQUESTRESULT_INVALIDCHARACTERSTAT": {
+    "en": "The request was not processed because the player is either too low level or dead.",
+    "zh": "角色已死亡，或玩家等级过低，请求处理失败。"
+  },
+  "StringTable.img/SID_HOME_GO_PARK": {
+    "en": "Move to Neighborhood Park?",
+    "zh": "是否前往屋前的公园？"
+  },
+  "StringTable.img/SID_ANDROID_SHOP_NO_HEART": {
+    "en": "The Android Shop can only be used while a Mechanical Heart is equipped.",
+    "zh": "在装备机械心脏的状态下才能使用智能机器人商店。"
+  },
+  "StringTable.img/SID_REDACCOUNT_BLOCK_MSG": {
+    "en": "The account currently in use is a #eRed Account#n.\\n#eItem trading with other characters is limited.#n",
+    "zh": "当前登录账号为#e红色账号#n状态。\\n与其他角色#e无法交易道具#n。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_MapleM_Mileage": {
+    "en": "MapleStory M Reward Points",
+    "zh": "冒险岛M积分奖励"
+  },
+  "StringTable.img/SID_RECIPE_OPEN_ITEM_USE_COUNT": {
+    "en": "(%d can be Crafted)",
+    "zh": "（可制作次数：%d次）"
+  },
+  "StringTable.img/SID_HOME_THEME_EXTRACT_ITEM_TOOLTIP_BOTTOM": {
+    "en": "\\r\\n\\r\\n* Maple Home Theme Extraction Coupons can only be used inside a Home.#",
+    "zh": "\\r\\n\\r\\n※ 我的小屋主题提取券仅可在我的小屋中使用。#"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EQUIP_LOW": {
+    "en": "Arcane Cores that have a lower rank or the same \\nrarity as your equipped Arcane Core\\ncannot be equipped.\\n\\nArcane Energy can be extracted\\nfrom unused Arcane Cores.",
+    "zh": "如果结界之核的稀有度比正在装备的结界之核低或相同，\\n则无法装备该结界之核。\\n\\n提取无用结界之核的能量，\\n可获得结界能量。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_LEVEL": {
+    "en": "Only Lv. 260+ characters can be Champions.",
+    "zh": "只有260级以上角色可以登记为冠军。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_TRADEBLOCK_SERVER": {
+    "en": "Untradable even if purchased with NX",
+    "zh": "即使用冒险券购买也无法与他人交换"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_ALREADY_REG1": {
+    "en": "#c이미 등록한 PC명# 입니다.",
+    "zh": "#c已登记过该PC名#。"
+  },
+  "StringTable.img/SID_SOUL_STEAL_4": {
+    "en": "Attack Power: +%d",
+    "zh": "攻击力增加%d"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_DEC_BASE_DAMAGE": {
+    "en": "Character presets are unavailable right now.",
+    "zh": "当前无法使用角色预设。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_NICKNAME": {
+    "en": "Enter a name to add to the blacklist.",
+    "zh": "请输入黑名单中显示的名称。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ERR_NOMONEY": {
+    "en": "Not enough Mesos. (Required Mesos: %s)",
+    "zh": "金币不足。（所需金币：%s）"
+  },
+  "StringTable.img/SID_FONTCHANGE_EXAMPLE_FRIEND": {
+    "en": "Nickname: This is the Friend Chat font color.",
+    "zh": "昵称：好友对话的字体颜色。"
+  },
+  "StringTable.img/SID_UI_FRIEND_GROUPNAME_REJECT_SAMENAME": {
+    "en": "That group name is already being used.",
+    "zh": "已存在相同的分组名。"
+  },
+  "StringTable.img/SID_UI_FRIEND_REJECT_ALL_DONE": {
+    "en": "Declined all incoming requests.",
+    "zh": "已拒绝收到的所有好友申请。"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_INVALIDDATA": {
+    "en": "Failed to find information.",
+    "zh": "找不到信息。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_FORCE_ENABLE_1": {
+    "en": "#c넥슨 OTP 인증이 필요한 넥슨ID#입니다.",
+    "zh": "#c该账号需要OTP验证#。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_MAIL_QUICK_PARCEL": {
+    "en": "A Quick Delivery has arrived!",
+    "zh": "收到特快"
+  },
+  "StringTable.img/SID_ENCHANT_ACCESSORY_AUGMENT_ACHIEVE_MAX_LEVEL": {
+    "en": "You've reached the Max Level!",
+    "zh": "已达成最大等级！"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_SAVE_ALERT": {
+    "en": "This is the same as the current saved info.",
+    "zh": "与当前已储存信息相同。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_CANNOT_USE1": {
+    "en": "넥슨 OTP 인증을 사용할 수 없습니다.",
+    "zh": "无法使用OTP认证。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_SHORTCUT_SETTING": {
+    "en": "Key Bindings",
+    "zh": "快捷键设置"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_3_2": {
+    "en": "Chairs",
+    "zh": "椅子"
+  },
+  "StringTable.img/SID_HONORITEM_ERR_UNKNOWN": {
+    "en": "An unknown error has occurred. Please try again later.",
+    "zh": "发生未知错误。请稍后再试。"
+  },
+  "StringTable.img/SID_HOME_INVITE_REJECT": {
+    "en": "%s has declined the invitation to your Maple Home.",
+    "zh": "%s拒绝了冒险岛小屋的访问邀请。"
+  },
+  "StringTable.img/SID_ADD_BLACKLIST_NICKALREADYUSE": {
+    "en": "%s%s is already being used.",
+    "zh": "正在使用%s%s名称。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_STAT_WHITE_DESC": {
+    "en": "Restores scroll count lost through\\nfailed scrolls.",
+    "zh": "恢复因卷轴应用失败\\n而扣除的卷轴剩余次数"
+  },
+  "StringTable.img/SID_FORESTTRAINING_BUFFSETTING_ALERT_APPLY": {
+    "en": "The Training Grounds-exclusive buff will remove\\nany existing effects when used.\\n\\n#fcFFF9BA05#<Buff Currently Active>#fcFFFFFFFF#\\n%s\\n\\nAre you sure you want to use buff support?",
+    "zh": "使用修炼场专用增益时，\\n解除原有效果。\\n\\n#fcFFF9BA05#<当前生效的增益>#fcFFFFFFFF#\\n%s\\n\\n确定要使用增益支援吗？"
+  },
+  "StringTable.img/SID_UIEQUIP_TOOLTIP_CASH_BULLET": {
+    "en": "Double-click to turn it ON/OFF",
+    "zh": "双击可关闭/开启"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_FAIL_4": {
+    "en": "You couldn't find me... I must be a hide-and-seek master.",
+    "zh": "你居然没找到我……我果然是玩捉迷藏的高手！"
+  },
+  "StringTable.img/SID_SHOP_BUY_NOTSALE": {
+    "en": "This item #ccannot be resold# to the shop after purchase.",
+    "zh": "购买该道具后，无法在商店#c再次出售#道具。"
+  },
+  "StringTable.img/SID_CHECK_ACTIVE_STATE_PET_CONFIRM": {
+    "en": "The pet is currently equipped.\\nWould you like to go to the Cash Inventory?",
+    "zh": "当前正在装备该宠物。\\n是否移动到商城保管箱？"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_SECURITY_RED_PC_CONNECTED": {
+    "en": "Recent Red PC Logins",
+    "zh": "近日红色PC在线记录"
+  },
+  "StringTable.img/SID_BAG_NAME_DEFAULT_2_3": {
+    "en": "Scroll",
+    "zh": "卷轴"
+  },
+  "StringTable.img/SID_ENCHANT_COST_ITEM_CANT_USE_ON_EQUIP": {
+    "en": "The material item has been removed, as it cannot be used on the selected equipment.",
+    "zh": "所选货币无法用于添加的装备道具，已解除选择。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ENABLE_NOLINEFEED_BOXRESULT": {
+    "en": "#cRewards obtained from boxes are tradable once before they are used#",
+    "zh": "#c从箱子中获得的奖励品在使用前可与他人交换1次#"
+  },
+  "StringTable.img/SID_FIND_USER_LOCATION_OFFLINE": {
+    "en": "This character is offline.",
+    "zh": "该角色处于离线状态"
+  },
+  "StringTable.img/SID_TOOLTIP_SHOWCASE_TRADE_BLOCK": {
+    "en": "Tradable after removing from the Home %s",
+    "zh": "解除我的小屋%s的登记后可交换"
+  },
+  "StringTable.img/SID_WORLDMAP_NAVI_FAIL_MAP_LIMIT": {
+    "en": "Cannot travel to this destination right now.",
+    "zh": "当前无法前往该地区。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_ACHIEVEMENT_COMPLETE": {
+    "en": "New Achievement Reward",
+    "zh": "新的成就达成奖励"
+  },
+  "StringTable.img/SID_GROWHELP_QUEST_CAN_NOT_PROGRESS_LEVEL": {
+    "en": "You have not reached the start level for this quest.",
+    "zh": "未达到开始等级，\\n无法开始该任务。"
+  },
+  "StringTable.img/SID_HOME_LEVEL_BLOCK": {
+    "en": "Only Lv. 101+ characters can enter a Maple Home.",
+    "zh": "仅限101级以上角色进入冒险岛小屋。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_TOKENTIME_OVER1": {
+    "en": "#c일회용 비밀번호(넥슨 OTP)#의 #c제한 시간이 만료#되었습니다.",
+    "zh": "#c一次性密码（OTP）#已#c超时#。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_ASK_NONE_MEMORIAL": {
+    "en": "#fcFFE4FF00#* The new Potential will be applied immediately.#fcFFFFFFFF#",
+    "zh": "#fcFFE4FF00#※ 立即应用重设的潜能。#fcFFFFFFFF#"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_RIDING": {
+    "en": "Character presets are unavailable while mounted.",
+    "zh": "搭乘骑宠时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_LINKED_SKILL": {
+    "en": "Link Skills",
+    "zh": "链接技能"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_STR": {
+    "en": "STR",
+    "zh": "力量"
+  },
+  "StringTable.img/SID_MSG_OTP_SIMPLIFY_OTP_FAILED1": {
+    "en": "잘못된 OTP 입력입니다.",
+    "zh": "OTP输入错误。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_TRADE_MESO_MARKET": {
+    "en": "End Meso Market Trade",
+    "zh": "完成金币市场交易"
+  },
+  "StringTable.img/SID_HOME_CHANGE_NOSAVE": {
+    "en": "Exit without applying your design changes?\\nAny unsaved changes will be reset.",
+    "zh": "确定要放弃应用吗？\\n未保存的内容将全部初始化。"
+  },
+  "StringTable.img/SID_HOME_INVITE_BLACKLIST_MESSAGE": {
+    "en": "%s is not accepting any Maple Home invitations at this time.",
+    "zh": "%s当前拒绝冒险岛小屋的邀请。"
+  },
+  "StringTable.img/SID_PREMIUM_DEFAULT_TITLE": {
+    "en": "프리미엄 PC방 혜택",
+    "zh": "专属网吧福利"
+  },
+  "StringTable.img/SID_GAMEMSG_ONECARD_TIMEOUTNOTICE": {
+    "en": "You played less than 5 times before the time limit, so this match will be counted as loss.",
+    "zh": "规定时间内出牌次数未超过5次，已按失败处理。"
+  },
+  "StringTable.img/SID_BOSS_RECORD_ENTER_MONTH": {
+    "en": "Monthly Challenge Count",
+    "zh": "月挑战次数"
+  },
+  "StringTable.img/SID_HONORITEM_ERR_TOO_MANY_HONOR": {
+    "en": "You cannot use this item because your Honor EXP has reached the max limit.",
+    "zh": "使用道具时，因拥有声望值超过最大值，所以无法使用道具。"
+  },
+  "StringTable.img/SID_TRUNK_AUTOMOVE_PARTIAL_COMPLETE_ALERT": {
+    "en": "Items moved to your Storage Room: %d\\n\\nAt least one item could not be moved to your Storage Room.\\nPlease check your Storage Room slots.",
+    "zh": "已将%d个道具移动到仓库中。\\n\\n部分道具无法移动到仓库中。\\n请确认仓库栏位。"
+  },
+  "StringTable.img/SID_EMOTICON_SEND_ERROR_WHISPER": {
+    "en": "Chat emoticons cannot be used in whispers.",
+    "zh": "无法对悄悄话使用聊天表情。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_NOMONEY": {
+    "en": "You don't have enough Mesos.",
+    "zh": "金币不足。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_LIVE_VALUE": {
+    "en": "Link Skill presets aren't available right now.",
+    "zh": "当前无法使用预设链接技能。"
+  },
+  "StringTable.img/SID_PLASMAHEART_CANNOTBUY": {
+    "en": "You must have a Plasma Heart to make this purchase.",
+    "zh": "未持有等离子之心，无法购买。"
+  },
+  "StringTable.img/SID_VIP_BENEFIT_EXPIRED": {
+    "en": "The VIP Membership effect has ended.",
+    "zh": "有效期结束，VIP会员效果消失。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_CASHSHOP_PACKAGE2": {
+    "en": "Tradable once before it is used if purchased with NX (Bonus items included)",
+    "zh": "用冒险券购买后，使用前可与他人交换1次（包含奖励道具）"
+  },
+  "StringTable.img/SID_ASCENT_SKILL_H": {
+    "en": "Can be used in a boss battle 3 times\\nHas a cooldown of 240 sec. when used in other areas",
+    "zh": "首领战斗中可使用3次\\n在其他区域使用时冷却时间240秒"
+  },
+  "StringTable.img/SID_MSG_DUPLICATE_OID_2": {
+    "en": "Press [OK] to see the details.",
+    "zh": "点击[确认]时，可以查看详细内容。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_AUTHTYPE_ERROR2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_CONTENT_ARTIFACT_EXPIRE": {
+    "en": "Artifact Stats Expired",
+    "zh": "神器能力值到期"
+  },
+  "StringTable.img/SID_UI_FRIEND_MAX_FRIEND_OTHER": {
+    "en": "The user's Friends List is full.",
+    "zh": "对方的好友目录已满。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIVE_PURCHASE_MESO_FORMAT": {
+    "en": "You claimed 100M x%s Mesos. (Final amount)",
+    "zh": "已领取%s亿金币。（成交金额）"
+  },
+  "StringTable.img/SID_HONORITEM_ERR_LIVEVALUE": {
+    "en": "You can't use that right now.",
+    "zh": "当前无法使用。"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_NOT_ALCHEMIST": {
+    "en": "You can only use #c1# Boost Potion at a time, #cunless you are an Alchemist#.",
+    "zh": "#c如果不是炼金术师#，则一次只能使用#c1个#秘药道具。"
+  },
+  "StringTable.img/SID_UNIONROID_ERROR_ON_CHAIR": {
+    "en": "Unavailable while sitting on a chair.",
+    "zh": "坐在椅子上的状态下无法执行。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_SUCCESS_1": {
+    "en": "How did you find this place?",
+    "zh": "你是怎么找到这儿的？"
+  },
+  "StringTable.img/SID_HOME_MOVABLE_FAIL_COOL": {
+    "en": "<Maple Home> You must wait %s after each use\\nbefore Fast Traveling again.\\n(Remaining Time: %s)",
+    "zh": "距离下次使用<冒险岛小屋>移动前的冷却时间为%s。\\n（剩余时间：%s）"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_NORMAL": {
+    "en": "Normal",
+    "zh": "C级"
+  },
+  "StringTable.img/SID_TRUNK_ITEMIN_FAIL_ALERT": {
+    "en": "The items could not be traded, as the number you own is lower than the number you entered.",
+    "zh": "当前持有的道具数量比输入的数字小，无法进行交易。"
+  },
+  "StringTable.img/SID_ENCHANT_EXCEPTIONAL_ACHIEVE_MAX_LEVEL": {
+    "en": "You've completed the requirements\\nfor an Exceptional Enhancement!",
+    "zh": "已完成所有\\n可进行的卓越强化！"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_ITEM_CASHSHOP": {
+    "en": "Tradable once before it is used if purchased with NX",
+    "zh": "用冒险券购买后，使用前可与他人交换1次"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_UPGRADED": {
+    "en": "%s has been upgraded to a\\nPlasma Heart.",
+    "zh": "%s可用等离子之心\\n升级。"
+  },
+  "StringTable.img/SID_ENCHANT_SCORLL_PROB_PLUS_LUCKY_DAY": {
+    "en": "Lucky Day has increased the success rate by %.1f%% (additive).",
+    "zh": "成功率因幸运日效果增加%.1f%%p。"
+  },
+  "StringTable.img/SID_MOVE_BOSSWAITINGFIELD_ERR_MOVEFAIL": {
+    "en": "Either you cannot move in your current state or there is no channel you can change to.",
+    "zh": "当前处于无法移动状态或没有可移动的频道。"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_NOTICE_TEXT_BOTTOM": {
+    "en": "has been added to the World Archive.",
+    "zh": "已添加至世界存档。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_EMPTY_NAME": {
+    "en": "Preset names must be at least 1 character long.",
+    "zh": "预设名称不能少于1个字。"
+  },
+  "StringTable.img/SID_KEYRECOMMEND_CHECK_EDIT": {
+    "en": "%s번 추천 키세팅을 확인하시겠습니까?\\n수정한 키세팅 정보가 초기화 됩니다.",
+    "zh": "确定要使用%s号推荐按键设置吗？\\n修改后的按键设置信息将初始化。"
+  },
+  "StringTable.img/SID_HOME_CHANGE_VISIT": {
+    "en": "The owner of the house you were visiting has changed their home's theme, structure, or permission settings, and you have been moved outside.",
+    "zh": "屋主变更冒险岛小屋的主题、构造、访问权限后被移动至屋前的公园。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_FAIL": {
+    "en": "Expression face accessory fusion failed.",
+    "zh": "表情脸饰合成失败。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_SUCCESS_0": {
+    "en": "Ah, you found me!",
+    "zh": "啊，被发现了！"
+  },
+  "StringTable.img/SID_UI_FRIEND_GROUPNAME_EDIT": {
+    "en": "Enter the name of the group you want to change.",
+    "zh": "请输入想要变更的分组名。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_MADX": {
+    "en": "Magic ATT",
+    "zh": "魔力"
+  },
+  "StringTable.img/SID_HOME_RESETALL_TILE_ALERT": {
+    "en": "All of your home's platforms will be removed and any\\nfloor furniture on them will be placed in storage.\\nAre you sure you want to reset?",
+    "zh": "将清除亲自设置的所有踏板\\n及相应踏板上的所有地板家具。\\n确定要初始化吗？"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_GATHER": {
+    "en": "Character presets are unavailable while harvesting.",
+    "zh": "采集时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_BLOCK_ITEM_MOVE": {
+    "en": "Cannot move while resetting Potential.",
+    "zh": "重新设置潜能时，无法移动。"
+  },
+  "StringTable.img/SID_MOVE_BOSSWAITINGFIELD_ERR_DEAD": {
+    "en": "You cannot move when dead.",
+    "zh": "死亡状态下无法移动。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_PAUSE": {
+    "en": "You can't use this item right now.",
+    "zh": "当前无法使用该道具。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_STAT_NO_DESC": {
+    "en": "Check the Scroll tooltip",
+    "zh": "查看卷轴提示条"
+  },
+  "StringTable.img/SID_BEAUTY_CHOICE_COLOR_LENS": {
+    "en": "Select the eye color you want from the following:\\n(When you click the confirmation button, your character's eye color\\nwill be changed to the color you selected.)",
+    "zh": "请在以下眼睛颜色中任选一种。\\n点击确定按钮后，\\n角色的眼睛颜色将变更为所选颜色。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_EXTRACT_TEXT": {
+    "en": "Extract",
+    "zh": "提取"
+  },
+  "StringTable.img/SID_LOGINTHEME_FAIL_SERVERVALUE_BLOCK": {
+    "en": "This is temporarily unavailable.",
+    "zh": "该服务已暂时中断。"
+  },
+  "StringTable.img/SID_WORLD_ARCHIVE_HIDDEN_NOTICE_TEXT_NORMAL": {
+    "en": "(Special Entry)",
+    "zh": "的特别调查记录"
+  },
+  "StringTable.img/SID_DICE_BUFF_3": {
+    "en": "Attack Power: +%d",
+    "zh": "攻击力增加%d"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_PROB_PLUS_FEVER_TIME": {
+    "en": "Fever Time has increased the success rate by %.1f%% (additive).",
+    "zh": "成功率因热力时间效果增加%.1f%%p。"
+  },
+  "StringTable.img/SID_CASHSHOP_TOOLTIP_ACTION_PLAY": {
+    "en": "You can see the equipped item's graphic by attacking.",
+    "zh": "摆出攻击动作时，可以查看装备图片。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_TRADED_COUNT": {
+    "en": "Final Quantity",
+    "zh": "缔结数量"
+  },
+  "StringTable.img/SID_PREMIUM_SPECIAL_DESC": {
+    "en": "- Grants %d%% bonus EXP when logging in from the Premium PC Cafe.\\r\\n\\r\\n#cUse Period\\r\\n- MM/DD/YYYY (Day) HH:MM AM/PM - MM/DD/YYYY HH:MM AM/PM UTC#",
+    "zh": "- 在专属网吧登录时，应用%d%%额外经验值\\r\\n\\r\\n#c访问时间\\r\\n- 2025年10月23日维护后 ~10月26日23点59分#"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_HUB_TARGET_USER_NOT_EXIST": {
+    "en": "This character's information could not be found. Please try again later.",
+    "zh": "当前无法确认该角色的信息。请稍后再试。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_FIGURE": {
+    "en": "Increase",
+    "zh": "增加"
+  },
+  "StringTable.img/SID_GACHA_EQUIP_POTENTIAL_FAILED_BLOCK_FIELD": {
+    "en": "You cannot do that here.",
+    "zh": "无法在这里使用。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_VESTIGE": {
+    "en": "This item can't be added.",
+    "zh": "无法添加该道具。"
+  },
+  "StringTable.img/SID_TOOLTIP_SETLIST_NOT_EQUIPPED": {
+    "en": "Not Equipped",
+    "zh": "未穿戴"
+  },
+  "StringTable.img/SID_HOME_NOT_AVAILABLE_IN_HUB": {
+    "en": "You cannot enter the home from here.",
+    "zh": "无法从这里进入。"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_RETURN_NO_STAT": {
+    "en": "There are no changed stats",
+    "zh": "未变更选项"
+  },
+  "StringTable.img/SID_BOSSENTER_FAILTYPE_LIVEVALUE_BLOCK": {
+    "en": "Entry to this boss is currently restricted.",
+    "zh": "当前无法进入。"
+  },
+  "StringTable.img/SID_BEAUTY_ROOM_SLOT_COUNT_TOOLTIP": {
+    "en": "<Slot Expansion Status>\\nCurrently Expanded Slots / Max Expandable Slots",
+    "zh": "<栏位扩展现状>\\n当前扩展栏位/可扩展栏位上限"
+  },
+  "StringTable.img/SID_HOME_ENTER_PHOTOMODE": {
+    "en": "Press the Esc button to exit Photo Mode.",
+    "zh": "按下ESC键可结束照片模式。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_ENCHANT_MAX": {
+    "en": "You cannot enhance past the final rank.",
+    "zh": "已达到最终阶段，无法强化。"
+  },
+  "StringTable.img/SID_EVENTLIST_EMPTY_HELPSCRIPT": {
+    "en": "Sorry, there is no guide for this event.",
+    "zh": "没有该活动的介绍。"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_INSUFFICIENTSLOTPOINT": {
+    "en": "You don't have enough slots.",
+    "zh": "栏位点数不足。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_SPEND_MESO_RIDING": {
+    "en": "Cannot teleport while on your current mount.",
+    "zh": "当前所用骑宠不支持该操作。"
+  },
+  "StringTable.img/SID_MANNEQUIN_HAIR_SAVE_QUESTION_EX": {
+    "en": "\\n#r#e#fs15#[Caution] This hair hasn't been saved to the Beauty Salon.#n#fs12# \\n#kIf you continue, your #rcurrent hair of %s will #edisappear.#n\\n%s #fs12##n#b\\nIf you'd still like to use '%s'#k x1 to change the hair of %s,\\r\\nplease enter #b#e%s#n#k in the box below.",
+    "zh": "\\n#r#e#fs15#[警告]该“发型”未保存在模特上。#n#fs12# \\n#k继续操作后，#r当前%s的发型#e将消失。#n\\n%s #fs12##n#b\\n若您想消耗相应数量的'%s'#k，变更%s的发型，你确认要继续吗？"
+  },
+  "StringTable.img/SID_LOGINTHEME_REGISTER_FAIL_SLOT_MAX": {
+    "en": "No available theme slots.",
+    "zh": "没有可保存的主题栏位。"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_ENCHANT": {
+    "en": "Character presets are unavailable while enhancing.",
+    "zh": "强化时，无法使用角色预设。"
+  },
+  "StringTable.img/SID_TOOLTIP_BOSS_MESO_WORTH_COIN": {
+    "en": "#%d party member(s)#, \\rincluding yourself, obtained a soul crystal of \\r#%s#",
+    "zh": "与包含自己的\\r#%d名队员#一起获得的\\r#%s#的灵魂结晶"
+  },
+  "StringTable.img/SID_WORLDMAP_BLOCKED_TUTORIAL_FIELD": {
+    "en": "The World Map is not available\\nat your current location.",
+    "zh": "当前所在地不支持\\n查看世界地图。"
+  },
+  "StringTable.img/SID_MANNEQUIN_HAIR_UNUSED_NAMETAG": {
+    "en": "%s can be saved.",
+    "zh": "%s可以保存"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_FAIL_2": {
+    "en": "Looks like I'm going to win this time!",
+    "zh": "这次赢的会是我~"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_JOB": {
+    "en": "No more than two characters of the same Job can be Champions at once.",
+    "zh": "为联盟冠军登记的相同职业角色不得超过2个。"
+  },
+  "StringTable.img/SID_CHARACTERBOUND_ADDITIONALEPIC_ALERT2": {
+    "en": "If the #fcFFE4FF00#Bonus Potential#fcFFFFFFFF# of items with a\\n#fcFFE4FF00#Mark of Binding#fcFFFFFFFF# is Epic or higher,\\nthe rank increase guarantee and\\nrank increase chance won't be applied upon reset.\\n\\nDo you really want to reset the %s item's\\n#fcFFE4FF00#Bonus Potential#fcFFFFFFFF#?",
+    "zh": "应用#fcFFE4FF00#绑定标记#fcFFFFFFFF#的道具\\n如果#fcFFE4FF00#附加潜能#fcFFFFFFFF#为A级及以上，\\n重设时不应用等级提升保障次数\\n和品级提升概率。\\n\\n确定要重设%s道具的\\n#fcFFE4FF00#附加潜能#fcFFFFFFFF#吗？"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_PADX": {
+    "en": "Attack Power",
+    "zh": "攻击力"
+  },
+  "StringTable.img/SID_EPICDUNGEON_COMMON_MITRA_MORPH_SETTING": {
+    "en": "Use to change into or change back from Mitra.",
+    "zh": "普通状态下使用时，将变身为密特拉，密特拉状态下使用时，解除变身。"
+  },
+  "StringTable.img/SID_PREMIUM_FEVER_TIME": {
+    "en": "프리미엄 PC방에서 접속하셨습니다. 주문의 흔적 피버 타임이 적용되어 주문의 흔적 강화 성공률이 상승합니다.",
+    "zh": "已登录专属网吧。咒语痕迹热力时间生效，咒语痕迹强化成功率上升。"
+  },
+  "StringTable.img/SID_BUFFBOOKMARK_ALREADY_REGISTER_ALERT": {
+    "en": "This skill has already been added.",
+    "zh": "已添加该技能。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_TIP_BOSS": {
+    "en": "In the Azmothian Guardians stage, stamina is recovered based on clear time and progression.",
+    "zh": "在阿兹摩斯的守护者关卡里，会根据通关时间/进度来恢复抵抗力。"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_RECEIVE_SELL_MAPLE_POINT_FORMAT": {
+    "en": "You claimed %s Maple Points. (Final amount)",
+    "zh": "已领取%s抵用券。（成交金额）"
+  },
+  "StringTable.img/SID_CASH_SHOP_PAYBACK_AVAILABLE": {
+    "en": "%d%% of the purchase price available for rebate",
+    "zh": "可返还购买金额的%d%%"
+  },
+  "StringTable.img/SID_SOUL_STEAL_3": {
+    "en": "Absorbs %d%% of damage taken",
+    "zh": "吸收所受伤害的%d%%"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_DAILY_GIFT": {
+    "en": "MAPLE Daily Gift",
+    "zh": "冒险岛每日礼物"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_CHECK_CONDITION": {
+    "en": "You cannot use this, because you have not met the required skill or item conditions.",
+    "zh": "使用技能或道具的条件不足，无法使用。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_Event": {
+    "en": "MapleStory M Event Rewards",
+    "zh": "冒险岛M活动奖励"
+  },
+  "StringTable.img/SID_CASHSHOP_PURCHASE_CONFIRM_MULTIPLEBUY": {
+    "en": "Leaving the Cash Shop while attempting\\nto purchase multiple items will interrupt your purchase.\\nPlease complete all purchases before leaving the Cash Shop.\\nIf your purchase is interrupted, only the NX required for the items\\nplaced in your Cash Inventory will be deducted.",
+    "zh": "同时购买多个道具过程时，\\n若中途退出商场，将暂停交易。\\n请完成购买，\\n并将所有放入保管箱后再退出商城。\\n购买中断时，仅能按购买后\\n放入商城保管箱的道具金额持有现金。"
+  },
+  "StringTable.img/SID_HOME_VISIT_20CHANNEL": {
+    "en": "%s is in an Ages 20+ channel and cannot enter a Maple Home.",
+    "zh": "%s位于20岁以上频道，无法进入冒险岛小屋。"
+  },
+  "StringTable.img/SID_BOSSENTER_ENTER_YESNO_MISSION_WARNING_2": {
+    "en": "#fcFFF9BA05#%s#fcFFFFFFFF# \\nis progressing in the #fcFFF9BA05#[Genesis Weapon] After the Destined Battle quest. \\nIf you defeat the Black Mage (Extreme) \\n #fcFFF9BA05#you can't start the\\nGenesis Weapon Awakening Mission this month.\\n\\n#fcFFFFFFFF#Are you sure you want to enter?",
+    "zh": "#fcFFF9BA05#%s#fcFFFFFFFF#正在进行 \\n#fcFFF9BA05#[创世武器]命运决战之后\\n#fcFFFFFFFF#任务。\\n消灭黑魔法师（极限）后\\n无法开始#fcFFF9BA05#本月的\\n创世武器解放任务。\\n\\n#fcFFFFFFFF#确定要进入吗？"
+  },
+  "StringTable.img/SID_BOSSENTER_BOSS_STORY": {
+    "en": "Story",
+    "zh": "剧情"
+  },
+  "StringTable.img/SID_HOME_SEARCH_SPECIALCHARACTER": {
+    "en": "You have entered an invalid character name.",
+    "zh": "角色名错误。"
+  },
+  "StringTable.img/SID_SHOP_BUYLIMIT_CHAR": {
+    "en": "Can only be purchased #c%d times per character#.",
+    "zh": "#c每个角色只能购买%d次#。"
+  },
+  "StringTable.img/SID_HOME_EXIT_1": {
+    "en": "Are you sure you want to leave this Maple Home?",
+    "zh": "确定要退出我的小屋吗？"
+  },
+  "StringTable.img/SID_NOT_USABLE_QUICK_MENU_HEXA": {
+    "en": "Available after completing the 6th Job Advancement.",
+    "zh": "达成6次转职后可使用。"
+  },
+  "StringTable.img/SID_GUILD_RENAME_FAIL_PROHIBITEDWORDS": {
+    "en": "This name can't be used as the guild name.",
+    "zh": "该名称无法用作家族名。"
+  },
+  "StringTable.img/SID_INVENTORY_SHOP_BLOCK_ALERT": {
+    "en": "You cannot open a shop menu while another task is in process.",
+    "zh": "在进行其他工作时无法打开商店UI。"
+  },
+  "StringTable.img/SID_MAPLESCHEDULER_SYMBOL_MAXLEVEL_ALERT": {
+    "en": "You already have the max level %s equipped.\\nAre you sure you want to accept this reward?",
+    "zh": "你已装备最高等级的%s。\\n确定要领取该奖励吗？"
+  },
+  "StringTable.img/SID_SUU_REMASTER_BOSS_CLEAR_EVENT_MSG": {
+    "en": "Greetings, %s!\\nYou've been entered into a drawing for #rToward the Black Heaven Special Mission 2#k!\\nWinners will be announced on our website at a later date.",
+    "zh": "你好，%s你已登记为\\n#r前往黑色天堂 - 特殊任务2#k的抽奖对象。\\n中奖者将在之后通过主页进行公布。"
+  },
+  "StringTable.img/SID_HOME_ENTER_VISIT_MAX": {
+    "en": "The Maple Home you wished to visit has exceeded its maximum guest capacity.",
+    "zh": "访问人数超过所选冒险岛小屋的限制，无法访问。"
+  },
+  "StringTable.img/SID_MONSTER_LIFE_INC_POINT_ERROR_MAXPOINT": {
+    "en": "You cannot harvest more Waru than the maximum.",
+    "zh": "超过可持有最大限制之外的屋币无法收获。"
+  },
+  "StringTable.img/SID_HOME_SHORTCUT_BACK_FURNITURE_LAYER": {
+    "en": "Furniture has been reordered by the reversion.",
+    "zh": "已通过还原变更家具顺序。"
+  },
+  "StringTable.img/SID_CHECK_PET_WEAR_CONFIRM": {
+    "en": "Do you want to move the equipped pet equipment to the Cash Inventory?",
+    "zh": "是否要将正在装备的宠物装备也移动到商城保管箱？"
+  },
+  "StringTable.img/SID_SYNCROID_EARSENSOR_CLIP_BLOCK": {
+    "en": "Ear Sensor Clips cannot be used by Syncroids.",
+    "zh": "同频机器人无法使用耳部传感器。"
+  },
+  "StringTable.img/SID_TOOLTIP_BLACKLIST_CHARACTER": {
+    "en": "Added Character:",
+    "zh": "登记角色："
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_DEFAULT": {
+    "en": "Cannot teleport in your current condition.",
+    "zh": "当前无法使用传送世界地图。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_TOOLTIP": {
+    "en": "#cChange Default Face: %s#",
+    "zh": "#c基本表情变更：%s#"
+  },
+  "StringTable.img/SID_RUNE_EARTHQUAKE_DISAPPEAR": {
+    "en": "The Giants' Potion's duration has expired and will disappear.",
+    "zh": "巨人秘药的持续时间已过，道具将消失。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_SECURITY_UNTITLED_PC_NAME": {
+    "en": "Nameless PC Notice",
+    "zh": "未命名的PC通知"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_INSUFFICIENTARTIFACTPOINT": {
+    "en": "You don't have enough Artifact Points.",
+    "zh": "神器点数不足。"
+  },
+  "StringTable.img/SID_MQTYPE_HAIR": {
+    "en": "Hair",
+    "zh": "发型"
+  },
+  "StringTable.img/SID_TOOLTIP_PET_STAT": {
+    "en": "Level: %d\\nFullness: %d\\nCloseness: %d",
+    "zh": "等级：%d\\n饱腹感：%d\\n亲密度：%d"
+  },
+  "StringTable.img/SID_EMOTICON_EDIT_MODE_TOOLTIP": {
+    "en": "Delete or change the order of chat emoticon groups. \\r\\nYou can change the order of your Favorites list.",
+    "zh": "可以删除聊天表情分组或更改排列顺序，\\r\\n也可以更改收藏排列顺序。"
+  },
+  "StringTable.img/SID_MACHINEHEARTPASSDOWN_TRADABLE": {
+    "en": "Only untradable items can be added.",
+    "zh": "仅可添加无法交换的道具。"
+  },
+  "StringTable.img/SID_JOBFREECHANGE_FAIL_UNIONCHAMPION": {
+    "en": "Legion Champion characters cannot\\nparticipate in Open Advancement.\\n\\nRevoke the character's Champion status, then try again.",
+    "zh": "隶属联盟冠军的角色\\n无法自由转职。\\n\\n请解除冠军状态后再试。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_REWARD_MVP": {
+    "en": "MVP Rewards",
+    "zh": "MVP奖励"
+  },
+  "StringTable.img/SID_MOVE_BOSSWAITINGFIELD_ERR_FIELDLIMIT": {
+    "en": "You cannot move from the current map.",
+    "zh": "当前地图中无法移动。"
+  },
+  "StringTable.img/SID_QUEST_CAN_COMPLETE": {
+    "en": "Can Complete",
+    "zh": "[可完成]"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_CONTENT_FRIEND_REQUEST": {
+    "en": "New Friend Request",
+    "zh": "新好友申请"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_CANNOT_USE2": {
+    "en": "고객 센터에 문의해 주세요.",
+    "zh": "请咨询客服中心。"
+  },
+  "StringTable.img/SID_MANNEQUIN_EXCHANGE_BEFOR": {
+    "en": "#b#e[Character]#n\\n%s#r%s#k",
+    "zh": "#b#e[角色]#n\\n%s#r%s#k"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_TEXT_NO_ITEM_EXCHANGE": {
+    "en": "Are you sure you don't want to receive this item?",
+    "zh": "确定不获取道具吗？"
+  },
+  "StringTable.img/SID_NOTICE_NAVIGATION_FIND_PATH_FAIL": {
+    "en": "Failed to find navigation path.",
+    "zh": "探索导航路径失败"
+  },
+  "StringTable.img/SID_MANNEQUIN_SELECT_FAILED": {
+    "en": "Because you didn't enter the correct Beauty Room name,\\nthe mannequin use was canceled.",
+    "zh": "未输入合适的美容室名称，\\n已取消使用模特！"
+  },
+  "StringTable.img/SID_BOSS_LIMBO_USE_GAUGE_PHASE1_A": {
+    "en": "Reduces the erosion built up when switching spaces by enveloping you in the power of Spirit Purification, and prevents erosion from building further even in eroded areas.",
+    "zh": "净化气息笼罩全身，切换空间时增加的侵蚀数值减少，侵蚀区域中的侵蚀数值也不会增加。"
+  },
+  "StringTable.img/SID_SKILLSEQUENCE_UNDERTHREE_SAVE": {
+    "en": "[Sequence %d] Must have three or more skills.",
+    "zh": "[序列%d]中登记的技能不满3个以上，无法保存。"
+  },
+  "StringTable.img/SID_HUB_BOSS_GUILD_POPUP_NO_GUILD": {
+    "en": "Cannot be used because you're not in a guild.",
+    "zh": "尚未加入家族，无法使用。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_SERIALCODE_MODIFIED1": {
+    "en": "로그인한 #c넥슨플레이의 시리얼번호가 일치하지 않습니다.#",
+    "zh": "登录的#c序号不一致。#"
+  },
+  "StringTable.img/SID_BOSSREWARD_GETALL_FAIL_ALERT_1": {
+    "en": "There are no items that can be moved to your inventory.",
+    "zh": "没有可移动到道具栏的道具。"
+  },
+  "StringTable.img/SID_NOTICE_OFFLINEMODE": {
+    "en": "In the event of server maintenance, your recent login date may be\\r\\nvisible in the Guild UI, even when using Invisible Login.",
+    "zh": "在服务器维护时，即使隐身登录，\\r\\n家族界面中也会公开显示最近登录日期。"
+  },
+  "StringTable.img/SID_SYNCROID_BEAUTY_BLOCK": {
+    "en": "Cannot be used by Syncroids.",
+    "zh": "同频机器人无法使用。"
+  },
+  "StringTable.img/SID_LINKED_SKILL_LINK_COST_FAIL": {
+    "en": "You need %s Mesos\\nto activate this Link Skill.\\n(Today's transfer count: %d)",
+    "zh": "需要\\n%s金币才可以接受技能的传授。\\n（今日累积传授次数：%d次）"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_RESET_ALERT_NOSAVE": {
+    "en": "The Stat Node wasn't saved.\\nAre you sure you want to reset?",
+    "zh": "尚未保存属性核心。\\n确定要初始化吗？"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_CANNOT_USE_TRACE": {
+    "en": "Spell Traces cannot be used on this equipment.",
+    "zh": "该装备无法使用咒语痕迹"
+  },
+  "StringTable.img/SID_UI_FRIEND_REJECT_ALL_NO_REQUEST": {
+    "en": "No pending friend requests.",
+    "zh": "未收到好友申请。"
+  },
+  "StringTable.img/SID_EMOTION_CHANGE_ALREADY_EMOTION_APPLY": {
+    "en": "This item has the %s expression equipped.\\nDo you want to remove the Change Default Face feature?\\n\\nPress #eYes# to remove the fused expression and restore the original face accessory.\\n\\nPress #eNo# to proceed and fuse the new expression, thereby removing the previously fused expression.",
+    "zh": "应用%s表情的道具。\\n要删除基本表情变更功能吗？\\n\\n点击#e是#n键后，就将删除合成的表情，恢复原本的脸饰。\\n\\n点击#e否#n键后，将进行新的表情脸饰和合成，删除原先合成的表情。"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_DEX": {
+    "en": "DEX",
+    "zh": "敏捷"
+  },
+  "StringTable.img/SID_CHARACTER_PRESET_ERROR_DEAD": {
+    "en": "Character presets can't be used while incapacitated.",
+    "zh": "死亡后，无法使用角色预设。"
+  },
+  "StringTable.img/SID_SYNCROID_COSTUME_COUPON_BLOCK": {
+    "en": "You cannot change the face, hair, or skin for Syncroids.",
+    "zh": "同频机器人无法变更整形、发型、皮肤。"
+  },
+  "StringTable.img/SID_UNION_CHAMPION_REGISTER_ALERT_DUPLICATE": {
+    "en": "This character is already a Champion.",
+    "zh": "该角色已登记为冠军。"
+  },
+  "StringTable.img/SID_CASHTRADING_MSG_CASHSHOP_RANDOMITEM_TRADEBLOCK": {
+    "en": "Double-click this item in the cash inventory to use it. Boxes cannot be traded.\\nRewards obtained from boxes are untradable.",
+    "zh": "可在商城保管箱中双击使用，箱子无法交换。\\n从箱子中获得的奖励品无法与他人交换。"
+  },
+  "StringTable.img/SID_EPICDUNGEON3_COMPLETE": {
+    "en": "You cleared Nightmare Paradise this week.\\r\\nCharacter: %s (%s)",
+    "zh": "本周已通关噩梦仙境。\\r\\n通关的角色：%s(%s)"
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_LUK": {
+    "en": "LUK",
+    "zh": "运气"
+  },
+  "StringTable.img/SID_ENCHANT_SCROLL_PROB_PLUS_GUILD_SKILL": {
+    "en": "Enhancement Mastery has increased the success rate by %.1f%% (additive).",
+    "zh": "成功率因强化达人效果增加%.1f%%p。"
+  },
+  "StringTable.img/SID_MSG_NEXON_OTP_INVALID_INPUT2": {
+    "en": "다시 시도해 주세요.",
+    "zh": "请重新尝试。"
+  },
+  "StringTable.img/SID_SHOP_CONFIRMBUY_TIMELIMITED": {
+    "en": "This items has a #ctime limit restriction#.",
+    "zh": "该道具的#c使用时间存在限制#。"
+  },
+  "StringTable.img/SID_TELEPORT_FAIL_TARGET_MAP": {
+    "en": "Cannot teleport to this location.",
+    "zh": "无法通过传送世界地图前往该地区。"
+  },
+  "StringTable.img/SID_SKIN_PRISM_ERR_INVALID_SKIN_ANDROID": {
+    "en": "Skin Prisms can only be applied to custom skins. Please check the skin currently equipped to the android.",
+    "zh": "仅能在自定义皮肤上使用皮肤棱镜。请查看智能机器人当前“应用中”的皮肤。"
+  },
+  "StringTable.img/SID_MAPLE_NOTICE_CONTENT_ACHIEVEMENT_SYNC": {
+    "en": "Maple Achievement Update Required!",
+    "zh": "冒险岛成就更新请求"
+  },
+  "StringTable.img/SID_CHAT_CMD_EMPTY": {
+    "en": "No chat shortcut or message provided.",
+    "zh": "找不到输入的聊天缩略语及信息。"
+  },
+  "StringTable.img/SID_CONFIG_RESOLUTION_EXCEED_TOOLTIP": {
+    "en": "A resolution larger than your current monitor is in use.\\r\\nPlease select a different resolution.",
+    "zh": "正在应用的分辨率比当前的显示器要高。\\r\\n请变更为其他分辨率。"
+  },
+  "StringTable.img/SID_LOGINTHEME_FAIL_UNKNOWN": {
+    "en": "Failed due to an unknown issue.",
+    "zh": "由于未知原因失败。"
+  },
+  "StringTable.img/SID_MYSTIC_SEAL_UNLOCK_5": {
+    "en": "Do you want to use #fcFFE4FF00#5 Sealing Wands#k\\nto open the barrier?\r\n\r\n\\n\\nYou can obtain Arcane Cores based on\\na fixed probability.",
+    "zh": "确定使用#fcFFE4FF00#5个结界操纵杆#k\\n解除结界？\r\n\r\n\\n\\n可按既定概率获得结界之核。"
+  },
+  "StringTable.img/SID_EQUIP_ENCHANT_FAILED_ANOTHER_WORKING": {
+    "en": "Cannot be used during a different enhancement.",
+    "zh": "进行其他强化时，无法使用。"
+  },
+  "StringTable.img/SID_LOGINTHEME_REMOVE_FAIL_EXTRACT_BLOCK": {
+    "en": "This theme cannot be extracted.",
+    "zh": "无法提取该主题。"
+  },
+  "StringTable.img/SID_MIDNIGHT_CHASTER_STEP_SUCCESS_3": {
+    "en": "I won't get caught next time.",
+    "zh": "我下次绝不会再被人发现了。"
+  },
+  "StringTable.img/SID_CHAR_INFO_FAILED_TARGET_USER_NOT_EXIST": {
+    "en": "The character cannot currently be found.",
+    "zh": "当前找不到相应角色。"
+  },
+  "StringTable.img/SID_AZMOTHCANYON_UI_TEXT_RESET": {
+    "en": "If you challenge again, #e#fcFFFFEA00#all progress made will be reset#n#fcffc7dfe0#\\nand you will return to the start.\\nAre you sure?",
+    "zh": "重新挑战时，将#e#fcFFFFEA00#重置前进的所有区域#n#fcffc7dfe0#，\\n并返回开始地点。\\n确定要重新挑战吗？"
+  },
+  "StringTable.img/SID_BOSSENTER_PRACTICESETTING_ALERT_SPECIALPOTION_FULL": {
+    "en": "You've already selected #call 2# Boost Potions to use.",
+    "zh": "已选择全部要使用的#c2个#秘药道具。"
+  },
+  "StringTable.img/SID_EPICDUNGEON_PLAYING_STAGE_TOOLTIP": {
+    "en": "Challenging Character: %s (%s)",
+    "zh": "正在挑战的角色 : %s(%s)"
+  },
+  "StringTable.img/SID_GLOBAL_MESO_MARKET_MAPLE_POINT": {
+    "en": "Points",
+    "zh": "点数"
+  },
+  "StringTable.img/SID_MESSENGER_NORAML_MODE_EMOTICON": {
+    "en": "\"Emoticon: %s\"",
+    "zh": "\"表情：%s\""
+  },
+  "StringTable.img/SID_HEXASTAT_STAT_NAME_INDIESTAT_INT": {
+    "en": "INT",
+    "zh": "智力"
+  },
+  "StringTable.img/SID_UNIONARTIFACT_MSG_REQUESTRESULT_ALREADYMAXSLOTLEVEL": {
+    "en": "The slot is already max level, and cannot be enhanced further.",
+    "zh": "栏位等级已达到最大值。无法再强化。"
+  }
+}
